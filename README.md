@@ -7,9 +7,9 @@ original panel, keyboard, pointing stick and chassis.
 
 | Directory | Board | Revision | Size | Layers |
 | --- | --- | --- | --- | --- |
-| `cm5-carrier/` | CM5 carrier: Compute Module 5, M.2 2230 NVMe, battery charger and host power, HDMI, USB 2 hub | R1N-R105DNP123 | 124 × 52 mm | 6 |
-| `combined-io/` | Combined I/O: display and backlight, keyboard and pointing stick, two USB-C ports, battery supervision | C6-J5OFF123 | 74.9 × 65.4 mm | 8 |
-| `rh-port-board/` | Right-hand port board: two external USB-C sockets fed from the carrier | RH-A21.8 | 81.55 × 19.8 mm | 4 |
+| `cm5-carrier/` | CM5 carrier: Compute Module 5, M.2 2230 NVMe, USB 3 host port, microSD, HDMI over FFC, 40-pin link to the I/O board | R1N-R105DNP123 | 124 × 52 mm | 6 |
+| `combined-io/` | Combined I/O: LVDS display bridge and backlight, keyboard and pointing stick controller, USB-C PD input and battery charger, USB 2 hub | C6-J5OFF123 | 74.9 × 65.4 mm | 8 |
+| `rh-port-board/` | Right-hand port board: two external USB-C host sockets on a 12-pin USB 2 link | RH-A21.8 | 81.55 × 19.8 mm | 4 |
 | `battery-test-board/` | Bench battery board: charger, power path and Sony pack interface, used to prove the battery circuit before it was merged into C6 | SV-Test A7.4 | 74 × 92 mm | 4 |
 
 The carrier, combined I/O board and port board are the three boards that go
