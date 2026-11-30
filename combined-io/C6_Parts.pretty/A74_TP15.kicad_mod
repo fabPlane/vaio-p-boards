@@ -1,0 +1,79 @@
+(footprint "A74_TP15"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "SMD pad as test Point, diameter 1.0mm")
+  (tags "test point SMD pad")
+  (property "Reference" "A74_TP15"
+    (at 0 -1.448 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "71b30b1d-05d2-4c2d-8153-3429edd80c73")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "negotiated VBUS"
+    (at 0 1.55 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "5510b908-dac6-49c5-bca0-7419c90561b4")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "17bf909d-d20b-4f68-9a75-404fb4f790ee")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "839991e9-ea50-4ae8-a50b-4d4f955d3494")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_circle
+    (center 0 0)
+    (end 0 0.7)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "7d7f2c12-64fb-49e9-b436-2f1233b4e355"))
+  (fp_circle
+    (center 0 0)
+    (end 1 0)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "76c692a7-541b-4867-ab1d-b13cd5ef02fb"))
+  (fp_text user "${REFERENCE}"
+    (at 0 -1.45 0)
+    (layer "F.Fab")
+    (uuid "c30bee1c-e6dd-4c88-b2a1-b75650a87d55")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" smd circle
+    (at 0 0 0)
+    (size 1 1)
+    (layers "F.Cu" "F.Mask")
+    (uuid "9121daa2-bd37-4105-9dd6-0c22e5edd4ee"))
+  (embedded_fonts no))

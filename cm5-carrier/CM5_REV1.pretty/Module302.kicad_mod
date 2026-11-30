@@ -1,0 +1,902 @@
+(footprint "Module302"
+  (version 20261018)
+  (generator "pcbnew")
+  (locked yes)
+  (layer "F.Cu")
+  (descr "Raspberry Pi 5 Compute Module")
+  (tags "Raspberry Pi 5 Compute Module")
+  (property "Reference" "Module302"
+    (at 3.4 -1.6 -180)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "10164227-1001A1RLF"
+    (at -72.729999 55.439995 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.amphenol-cs.com/product-series/bergstak-04mm.html"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "CM5 motherboard connector, 100-position 0.4 mm pitch receptacle"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Field4" "Amphenol"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field5" "10164227-1001A1RLF"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field6" "10164227-1001A1RLF"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field7" "Amphenol ICC"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Part Description" "	100 Position Connector Receptacle, Center Strip Contacts Surface Mount Gold"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC Part" "C6782225"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Availability" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Check_prices" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATA-RATE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATASHEET-URL" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description_1" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LED" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MF" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MOUNT" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MP" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PART-NUMBER" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "POE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PORTS" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Price" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "SnapEDA_Link" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "USB" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (clearance 0.127)
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start 31.61 -32.899996)
+    (end 31.61 -10.099996)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 31.61 -10.099996)
+    (end 35.39 -10.099996)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 35.39 -32.899996)
+    (end 31.61 -32.899996)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 35.39 -10.099996)
+    (end 35.39 -32.899996)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (pad "101" smd rect
+    (at 31.96 -31.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB_OTG_ID_101")
+    (pintype "input+no_connect"))
+  (pad "102" smd rect
+    (at 35.04 -31.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_nCLKREQ_102")
+    (pintype "input"))
+  (pad "103" smd rect
+    (at 31.96 -30.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB2_N_103")
+    (pintype "passive"))
+  (pad "104" smd rect
+    (at 35.04 -30.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIE_nWAKE_104")
+    (pintype "input"))
+  (pad "105" smd rect
+    (at 31.96 -30.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB2_P_105")
+    (pintype "passive"))
+  (pad "106" smd rect
+    (at 35.04 -30.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIE_PWR_EN_106")
+    (pintype "output"))
+  (pad "107" smd rect
+    (at 31.96 -30.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_107")
+    (pintype "power_in"))
+  (pad "108" smd rect
+    (at 35.04 -30.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_108")
+    (pintype "power_in"))
+  (pad "109" smd rect
+    (at 31.96 -29.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_nRST_109")
+    (pintype "output"))
+  (pad "110" smd rect
+    (at 35.04 -29.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_CLK_P_110")
+    (pintype "output"))
+  (pad "111" smd rect
+    (at 31.96 -29.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "VBUS_EN_111")
+    (pintype "output+no_connect"))
+  (pad "112" smd rect
+    (at 35.04 -29.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_CLK_N_112")
+    (pintype "output")
+    (die_length 0.01))
+  (pad "113" smd rect
+    (at 31.96 -28.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_113")
+    (pintype "power_in"))
+  (pad "114" smd rect
+    (at 35.04 -28.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_114")
+    (pintype "power_in"))
+  (pad "115" smd rect
+    (at 31.96 -28.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D0_N_115")
+    (pintype "passive")
+    (die_length 0.01))
+  (pad "116" smd rect
+    (at 35.04 -28.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_RX_P_116")
+    (pintype "input")
+    (die_length 0.84))
+  (pad "117" smd rect
+    (at 31.96 -28.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D0_P_117")
+    (pintype "passive")
+    (die_length 0.02))
+  (pad "118" smd rect
+    (at 35.04 -28.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_RX_N_118")
+    (pintype "input")
+    (die_length 0.84))
+  (pad "119" smd rect
+    (at 31.96 -27.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_119")
+    (pintype "power_in"))
+  (pad "120" smd rect
+    (at 35.04 -27.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_120")
+    (pintype "power_in"))
+  (pad "121" smd rect
+    (at 31.96 -27.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D1_N_121")
+    (pintype "passive")
+    (die_length 0.4))
+  (pad "122" smd rect
+    (at 35.04 -27.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_TX_P_122")
+    (pintype "output")
+    (die_length 3.71))
+  (pad "123" smd rect
+    (at 31.96 -26.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D1_P_123")
+    (pintype "passive")
+    (die_length 0.4))
+  (pad "124" smd rect
+    (at 35.04 -26.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PCIe_TX_N_124")
+    (pintype "output")
+    (die_length 3.72))
+  (pad "125" smd rect
+    (at 31.96 -26.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_125")
+    (pintype "power_in"))
+  (pad "126" smd rect
+    (at 35.04 -26.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_126")
+    (pintype "power_in"))
+  (pad "127" smd rect
+    (at 31.96 -26.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_C_N_127")
+    (pintype "passive")
+    (die_length 0.78))
+  (pad "128" smd rect
+    (at 35.04 -26.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-0-RX_N_128")
+    (pintype "input"))
+  (pad "129" smd rect
+    (at 31.96 -25.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_C_P_129")
+    (pintype "passive")
+    (die_length 0.78))
+  (pad "130" smd rect
+    (at 35.04 -25.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-0-RX_P_130")
+    (pintype "input"))
+  (pad "131" smd rect
+    (at 31.96 -25.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_131")
+    (pintype "power_in"))
+  (pad "132" smd rect
+    (at 35.04 -25.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_132")
+    (pintype "power_in"))
+  (pad "133" smd rect
+    (at 31.96 -24.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D2_N_133")
+    (pintype "passive")
+    (die_length 0.04))
+  (pad "134" smd rect
+    (at 35.04 -24.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-0-D_P_134")
+    (pintype "passive"))
+  (pad "135" smd rect
+    (at 31.96 -24.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D2_P_135")
+    (pintype "passive")
+    (die_length 0.03))
+  (pad "136" smd rect
+    (at 35.04 -24.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-0-D_N_136")
+    (pintype "passive"))
+  (pad "137" smd rect
+    (at 31.96 -24.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_137")
+    (pintype "power_in"))
+  (pad "138" smd rect
+    (at 35.04 -24.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_138")
+    (pintype "power_in"))
+  (pad "139" smd rect
+    (at 31.96 -23.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D3_N_139")
+    (pintype "passive"))
+  (pad "140" smd rect
+    (at 35.04 -23.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-0-TX_N_140")
+    (pintype "output"))
+  (pad "141" smd rect
+    (at 31.96 -23.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI0_D3_P_141")
+    (pintype "passive"))
+  (pad "142" smd rect
+    (at 35.04 -23.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-0-TX_P_142")
+    (pintype "output"))
+  (pad "143" smd rect
+    (at 31.96 -22.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_HOTPLUG_143")
+    (pintype "input+no_connect"))
+  (pad "144" smd rect
+    (at 35.04 -22.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_144")
+    (pintype "power_in"))
+  (pad "145" smd rect
+    (at 31.96 -22.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_SDA_145")
+    (pintype "bidirectional+no_connect"))
+  (pad "146" smd rect
+    (at 35.04 -22.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_TX2_P_146")
+    (pintype "output+no_connect"))
+  (pad "147" smd rect
+    (at 31.96 -22.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_SCL_147")
+    (pintype "open_collector+no_connect"))
+  (pad "148" smd rect
+    (at 35.04 -22.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_TX2_N_148")
+    (pintype "output+no_connect"))
+  (pad "149" smd rect
+    (at 31.96 -21.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_CEC_149")
+    (pintype "open_collector+no_connect"))
+  (pad "150" smd rect
+    (at 35.04 -21.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_150")
+    (pintype "power_in"))
+  (pad "151" smd rect
+    (at 31.96 -21.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_CEC_151")
+    (pintype "open_collector"))
+  (pad "152" smd rect
+    (at 35.04 -21.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_TX1_P_152")
+    (pintype "output+no_connect")
+    (die_length 5.18))
+  (pad "153" smd rect
+    (at 31.96 -20.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_HOTPLUG_153")
+    (pintype "passive"))
+  (pad "154" smd rect
+    (at 35.04 -20.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_TX1_N_154")
+    (pintype "output+no_connect")
+    (die_length 5.18))
+  (pad "155" smd rect
+    (at 31.96 -20.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_155")
+    (pintype "power_in"))
+  (pad "156" smd rect
+    (at 35.04 -20.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_156")
+    (pintype "power_in"))
+  (pad "157" smd rect
+    (at 31.96 -20.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-1-RX_N_157")
+    (pintype "input+no_connect"))
+  (pad "158" smd rect
+    (at 35.04 -20.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_TX0_P_158")
+    (pintype "output+no_connect")
+    (die_length 4.75))
+  (pad "159" smd rect
+    (at 31.96 -19.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-1-RX_P_159")
+    (pintype "input+no_connect"))
+  (pad "160" smd rect
+    (at 35.04 -19.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_TX0_N_160")
+    (pintype "output+no_connect")
+    (die_length 4.76))
+  (pad "161" smd rect
+    (at 31.96 -19.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_161")
+    (pintype "power_in"))
+  (pad "162" smd rect
+    (at 35.04 -19.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_162")
+    (pintype "power_in"))
+  (pad "163" smd rect
+    (at 31.96 -18.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-1-D_P_163")
+    (pintype "passive"))
+  (pad "164" smd rect
+    (at 35.04 -18.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_CLK_P_164")
+    (pintype "output+no_connect")
+    (die_length 2.99))
+  (pad "165" smd rect
+    (at 31.96 -18.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-1-D_N_165")
+    (pintype "passive"))
+  (pad "166" smd rect
+    (at 35.04 -18.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI1_CLK_N_166")
+    (pintype "output+no_connect")
+    (die_length 2.99))
+  (pad "167" smd rect
+    (at 31.96 -18.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_167")
+    (pintype "power_in"))
+  (pad "168" smd rect
+    (at 35.04 -18.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_168")
+    (pintype "power_in"))
+  (pad "169" smd rect
+    (at 31.96 -17.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-1-TX_N_169")
+    (pintype "output+no_connect"))
+  (pad "170" smd rect
+    (at 35.04 -17.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_TX2_P_170")
+    (pintype "output")
+    (die_length 0.25))
+  (pad "171" smd rect
+    (at 31.96 -17.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "USB3-1-TX_P_171")
+    (pintype "output+no_connect"))
+  (pad "172" smd rect
+    (at 35.04 -17.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_TX2_N_172")
+    (pintype "output")
+    (die_length 0.25))
+  (pad "173" smd rect
+    (at 31.96 -16.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_173")
+    (pintype "power_in"))
+  (pad "174" smd rect
+    (at 35.04 -16.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_174")
+    (pintype "power_in"))
+  (pad "175" smd rect
+    (at 31.96 -16.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D0_N_175")
+    (pintype "output+no_connect"))
+  (pad "176" smd rect
+    (at 35.04 -16.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_TX1_P_176")
+    (pintype "output")
+    (die_length 5.18))
+  (pad "177" smd rect
+    (at 31.96 -16.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D0_P_177")
+    (pintype "output+no_connect"))
+  (pad "178" smd rect
+    (at 35.04 -16.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_TX1_N_178")
+    (pintype "output")
+    (die_length 5.18))
+  (pad "179" smd rect
+    (at 31.96 -15.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_179")
+    (pintype "power_in"))
+  (pad "180" smd rect
+    (at 35.04 -15.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_180")
+    (pintype "power_in"))
+  (pad "181" smd rect
+    (at 31.96 -15.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D1_N_181")
+    (pintype "output+no_connect")
+    (die_length 1.06))
+  (pad "182" smd rect
+    (at 35.04 -15.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_TX0_P_182")
+    (pintype "output")
+    (die_length 0.18))
+  (pad "183" smd rect
+    (at 31.96 -14.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D1_P_183")
+    (pintype "output+no_connect")
+    (die_length 1.05))
+  (pad "184" smd rect
+    (at 35.04 -14.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_TX0_N_184")
+    (pintype "output")
+    (die_length 0.18))
+  (pad "185" smd rect
+    (at 31.96 -14.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_185")
+    (pintype "power_in"))
+  (pad "186" smd rect
+    (at 35.04 -14.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_186")
+    (pintype "power_in"))
+  (pad "187" smd rect
+    (at 31.96 -14.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_C_N_187")
+    (pintype "output+no_connect")
+    (die_length 1.28))
+  (pad "188" smd rect
+    (at 35.04 -14.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_CLK_P_188")
+    (pintype "output")
+    (die_length 0.91))
+  (pad "189" smd rect
+    (at 31.96 -13.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_C_P_189")
+    (pintype "output+no_connect")
+    (die_length 1.27))
+  (pad "190" smd rect
+    (at 35.04 -13.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_CLK_N_190")
+    (pintype "output")
+    (die_length 0.91))
+  (pad "191" smd rect
+    (at 31.96 -13.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_191")
+    (pintype "power_in"))
+  (pad "192" smd rect
+    (at 35.04 -13.299996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_192")
+    (pintype "power_in"))
+  (pad "193" smd rect
+    (at 31.96 -12.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D2_N_193")
+    (pintype "output+no_connect")
+    (die_length 0.83))
+  (pad "194" smd rect
+    (at 35.04 -12.899996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D3_N_194")
+    (pintype "output+no_connect")
+    (die_length 3.79))
+  (pad "195" smd rect
+    (at 31.96 -12.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D2_P_195")
+    (pintype "output+no_connect")
+    (die_length 0.84))
+  (pad "196" smd rect
+    (at 35.04 -12.499996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "MIPI1_D3_P_196")
+    (pintype "output+no_connect")
+    (die_length 3.79))
+  (pad "197" smd rect
+    (at 31.96 -12.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_197")
+    (pintype "power_in"))
+  (pad "198" smd rect
+    (at 35.04 -12.099996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_198")
+    (pintype "power_in"))
+  (pad "199" smd rect
+    (at 31.96 -11.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_SDA_199")
+    (pintype "bidirectional"))
+  (pad "200" smd rect
+    (at 35.04 -11.699996 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "HDMI0_SCL_200")
+    (pintype "open_collector"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/B2_MODELS.3dshapes/10164227-1001a1rlf.stp"
+    (offset
+      (xyz 33.5 21.5 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 90))))

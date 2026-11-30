@@ -1,0 +1,2307 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (uuid "d921ee8f-aa31-4f2b-a608-b862125f9b5d")
+  (paper "A2")
+  (title_block
+    (title "VBUS controlled USB recovery - CANDIDATE")
+    (rev "R1 PROTOTYPE"))
+  (lib_symbols
+    (symbol "CM5R1_usb_microsd:power__PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "power__PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "power__PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_recovery_isolation:TPS259480LYWP"
+    (pin_names
+      (offset 0.5))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 15 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TPS259480LYWPR"
+      (at 0 -15 0)
+      (effects
+        (font
+          (size 1 1))))
+    (symbol "TPS259480LYWP_1_1"
+      (rectangle
+        (start -12.7 8.89)
+        (end 12.7 -8.89)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin input line
+        (at -15.24 6.35 0)
+        (length 2.54)
+        (name "EN/UVLO"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "1"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin input line
+        (at -15.24 3.8099999999999996 0)
+        (length 2.54)
+        (name "OVLO"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "2"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin open_collector line
+        (at -15.24 1.2699999999999996 0)
+        (length 2.54)
+        (name "SPLYGD"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "3"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin open_collector line
+        (at -15.24 -1.2700000000000005 0)
+        (length 2.54)
+        (name "~{FLT}"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "4"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin power_in line
+        (at -15.24 -3.8100000000000005 0)
+        (length 2.54)
+        (name "IN"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "5"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin passive line
+        (at -15.24 -6.35 0)
+        (length 2.54)
+        (name "OUT"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "6"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin passive line
+        (at 15.24 6.35 180)
+        (length 2.54)
+        (name "DVDT"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "7"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin power_in line
+        (at 15.24 3.8099999999999996 180)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "8"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin passive line
+        (at 15.24 1.2699999999999996 180)
+        (length 2.54)
+        (name "ILM"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "9"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin passive line
+        (at 15.24 -1.2700000000000005 180)
+        (length 2.54)
+        (name "ITIMER"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "10"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin passive line
+        (at 15.24 -3.8100000000000005 180)
+        (length 2.54)
+        (name "OUT"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "11"
+          (effects
+            (font
+              (size 0.8 0.8)))))
+      (pin power_in line
+        (at 15.24 -6.35 180)
+        (length 2.54)
+        (name "IN"
+          (effects
+            (font
+              (size 0.65 0.65))))
+        (number "12"
+          (effects
+            (font
+              (size 0.8 0.8)))))))
+    (symbol "CM5R1_usb_recovery_isolation:CarrierRev1__TS3USB221A"
+      (pin_names
+        (offset .7))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TS3USB221A"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "CarrierRev1__TS3USB221A_0_1"
+        (rectangle
+          (start -12.7 7.62)
+          (end 12.7 -7.62)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "CarrierRev1__TS3USB221A_1_1"
+        (pin bidirectional line
+          (at -17.78 5.08 0)
+          (length 5.08)
+          (name "1D+"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "1"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -17.78 2.54 0)
+          (length 5.08)
+          (name "1D-"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "2"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -17.78 0 0)
+          (length 5.08)
+          (name "2D+"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "3"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -17.78 -2.54 0)
+          (length 5.08)
+          (name "2D-"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "4"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at -17.78 -5.079999999999999 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "5"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 17.78 5.08 180)
+          (length 5.08)
+          (name "OE_N"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "6"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 17.78 2.54 180)
+          (length 5.08)
+          (name "D-"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "7"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 17.78 0 180)
+          (length 5.08)
+          (name "D+"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "8"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 17.78 -2.54 180)
+          (length 5.08)
+          (name "S"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "9"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at 17.78 -5.079999999999999 180)
+          (length 5.08)
+          (name "VCC"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "10"
+            (effects
+              (font
+                (size 0.7 0.7)))))))
+    (symbol "CM5R1_usb_recovery_isolation:74xGxx__74LVC1G14"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "74LVC1G14"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Description" "Single Schmitt NOT Gate, Low-Voltage CMOS"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "Single Gate NOT Schmitt LVC CMOS"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "SOT?23* SOT?553*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "74xGxx__74LVC1G14_0_1"
+        (polyline
+          (pts
+            (xy -7.62 6.35)
+            (xy -7.62 -6.35)
+            (xy 5.08 0)
+            (xy -7.62 6.35))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "74xGxx__74LVC1G14_1_1"
+        (polyline
+          (pts
+            (xy -3.81 -1.27)
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 -1.27)
+            (xy -2.54 1.27)
+            (xy 0 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin no_connect line
+          (at -7.62 5.08 180)
+          (length 5.08)
+          (hide yes)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 0 0)
+          (length 7.62)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -5.08 -10.16 90)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output inverted
+          (at 12.7 0 180)
+          (length 7.62)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -5.08 10.16 270)
+          (length 5.08)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_recovery_isolation:Device__R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Device__R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Device__R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_recovery_isolation:Device__C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Device__C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Device__C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (wire
+    (pts
+      (xy 83.82 96.52)
+      (xy 78.74 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1c79e7ca-4acd-414a-adfa-7cf676fbb89c"))
+  (global_label "RECOVERY_DP"
+    (shape bidirectional)
+    (at 78.74 96.52 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "262023b9-93ac-4034-8fa5-4dd3d2fc4e95"))
+  (wire
+    (pts
+      (xy 83.82 99.05999999999999)
+      (xy 78.74 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b052679c-273d-4ffd-9f6a-18a7df69afe9"))
+  (global_label "RECOVERY_DM"
+    (shape bidirectional)
+    (at 78.74 99.06 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "cfc6a66e-2eb3-4d44-85e8-9fd4ec89b8b1"))
+  (no_connect
+    (at 83.82 101.6)
+    (uuid "559e4461-8bbf-4fbb-a0ae-30df402a9bdd"))
+  (no_connect
+    (at 83.82 104.14)
+    (uuid "009833ba-0003-40cc-91bf-884bd2e55c46"))
+  (wire
+    (pts
+      (xy 83.82 106.67999999999999)
+      (xy 78.74 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "02fc6cae-2796-42c7-82dd-e7f14b85a817"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 78.74 106.68 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "eb3db2d4-b9e0-4752-b37b-a00b4f759b98"))
+  (wire
+    (pts
+      (xy 119.38 96.52)
+      (xy 124.46 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3c918313-0d1e-43eb-9933-c50e0b2d27fd"))
+  (global_label "RECOVERY_OE_N"
+    (shape bidirectional)
+    (at 124.46 96.52 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "55074bc6-e361-4a85-b91a-013abf3d0ecf"))
+  (wire
+    (pts
+      (xy 119.38 99.05999999999999)
+      (xy 124.46 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "72b41925-ee7b-441d-b07a-3538189b4efc"))
+  (global_label "RECOVERY_CONN_DM"
+    (shape bidirectional)
+    (at 124.46 99.06 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "4bd6ceb2-6679-40f9-96ef-c970fe1d5f5c"))
+  (wire
+    (pts
+      (xy 119.38 101.6)
+      (xy 124.46 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "57a1e53f-f6ef-4aef-80bf-c257ec0c4d6b"))
+  (global_label "RECOVERY_CONN_DP"
+    (shape bidirectional)
+    (at 124.46 101.6 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "3de18de4-9fd4-47ee-bdb5-384d0669e7c7"))
+  (wire
+    (pts
+      (xy 119.38 104.14)
+      (xy 124.46 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c6ceeb8c-7f7f-49e4-aa41-f159b75d81fd"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 124.46 104.14 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "9dabfe0a-2db1-4ef6-97ce-1e445f9eddd4"))
+  (wire
+    (pts
+      (xy 119.38 106.67999999999999)
+      (xy 124.46 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d0f5e353-d30d-484e-a634-318f4c2d955c"))
+  (global_label "+3V3_PI"
+    (shape bidirectional)
+    (at 124.46 106.68 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "3e35f6eb-2544-465a-b1ed-214e76f5b55e"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:CarrierRev1__TS3USB221A")
+    (at 101.6 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "809a0f00-7193-4fb7-b5f3-91b1271e5ea1")
+    (property "Reference" "UREC1"
+      (at 107.94999999999999 86.36 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TS3USB221ARSER"
+      (at 107.94999999999999 90.16999999999999 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:UREC1"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "UREC1")
+          (unit 1))))
+    (pin "1"
+      (uuid "82aa3ed1-7a38-4a5d-8d50-d965a0d00804"))
+    (pin "2"
+      (uuid "5ee68626-5110-44da-9a1d-189b14337c1c"))
+    (pin "3"
+      (uuid "81483e92-45ce-4c85-b9ea-858b428e6617"))
+    (pin "4"
+      (uuid "c56c1800-bf43-4143-9af7-f5adf4499b70"))
+    (pin "5"
+      (uuid "ccaefd6e-c585-45fe-9b60-78d48b2cc75d"))
+    (pin "6"
+      (uuid "faebf3cb-2027-40f2-b765-1e770af9bbd3"))
+    (pin "7"
+      (uuid "b1ac871e-c243-4105-a550-599621181418"))
+    (pin "8"
+      (uuid "d3e05d62-e846-4274-bcfe-9ce4af2fb911"))
+    (pin "9"
+      (uuid "4a68a0f4-b497-4e9e-abca-dbd3c4a5b852"))
+    (pin "10"
+      (uuid "38d948c7-81b3-4dfb-9a23-af6574d7a796"))
+    (property "MPN" "TS3USB221ARSER"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/ts3usb221a.pdf"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Part Description" "TS3USB221ARSER UQFN10 RSE"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (no_connect
+    (at 220.98 96.52)
+    (uuid "28e33e48-af41-476e-b14f-832e6a4d3f0a"))
+  (wire
+    (pts
+      (xy 213.35999999999999 101.6)
+      (xy 208.28 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0976acf7-f325-4c15-aef1-7f2a501c747d"))
+  (global_label "RECOVERY_VBUS_SENSE"
+    (shape bidirectional)
+    (at 208.28 101.6 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "b958d0cf-5907-47ec-88b6-f319d23e814c"))
+  (wire
+    (pts
+      (xy 223.51999999999998 111.75999999999999)
+      (xy 223.52 116.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aef86fc2-c2ea-408a-ae24-2494ee79014d"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 223.52 116.84 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "83bbaa2b-9d4c-4de1-a32e-3fc89cadbf15"))
+  (wire
+    (pts
+      (xy 241.29999999999998 101.6)
+      (xy 246.38 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8dc06a4c-2eff-4890-9ec4-308c3eca4cc2"))
+  (global_label "RECOVERY_OE_N"
+    (shape bidirectional)
+    (at 246.38 101.6 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "02ee10d3-9bc3-40d2-8fe9-4c79dbd2244a"))
+  (wire
+    (pts
+      (xy 223.51999999999998 91.44)
+      (xy 223.52 86.36))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "587c6dc7-87ed-4e89-a4d4-a77c121ca0d7"))
+  (global_label "+3V3_PI"
+    (shape bidirectional)
+    (at 223.52 86.36 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "3cd7784a-3f16-4bf9-bcef-e5605e9e66a0"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:74xGxx__74LVC1G14")
+    (at 228.6 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bdb9b39c-ad81-47cc-b838-577ac8a5f35d")
+    (property "Reference" "UREC2"
+      (at 234.95 86.36 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "SN74LVC1G14DCKR"
+      (at 234.95 90.16999999999999 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:UREC2"
+      (at 228.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "UREC2")
+          (unit 1))))
+    (pin "1"
+      (uuid "794bcad5-e5b1-4938-a92d-7025664de907"))
+    (pin "2"
+      (uuid "61903218-f5f9-427b-b891-5518ccd5a461"))
+    (pin "3"
+      (uuid "a2fedb04-7335-4922-9ff3-a9a316e3cb1d"))
+    (pin "4"
+      (uuid "d762d79c-7918-4dcc-9918-46464aa8dac1"))
+    (pin "5"
+      (uuid "69d2e371-5889-4050-b5bd-5a0e1df13ab7"))
+    (property "MPN" "SN74LVC1G14DCKR"
+      (at 228.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 228.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf"
+      (at 228.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Part Description" "SN74LVC1G14DCKR SC70-5 DCK"
+      (at 228.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 50.8 173.99)
+      (xy 50.8 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0e38b15d-2296-4958-8d4f-09b5bab50969"))
+  (global_label "J101_VBUS"
+    (shape bidirectional)
+    (at 50.8 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "7606f1ff-3820-4bf2-b6ce-6de971ab9ef5"))
+  (wire
+    (pts
+      (xy 50.8 181.61)
+      (xy 50.8 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3c977288-06ce-402c-9c56-e953b3e0945e"))
+  (global_label "RECOVERY_VBUS_SENSE"
+    (shape bidirectional)
+    (at 50.8 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "db511d1b-7969-4401-93af-6dd58715ddaa"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 50.8 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3794bb2c-db12-4555-b3f7-320cf2632d4b")
+    (property "Reference" "RREC1"
+      (at 57.15 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k"
+      (at 57.15 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:RREC1"
+      (at 50.8 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "RREC1")
+          (unit 1))))
+    (pin "1"
+      (uuid "ea65d7fb-085a-42c7-b43b-ffea615c973f"))
+    (pin "2"
+      (uuid "89335511-c191-49b7-ae70-b77778bcb953")))
+  (wire
+    (pts
+      (xy 101.6 173.99)
+      (xy 101.6 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f9734690-f929-45da-8312-147e963c342d"))
+  (global_label "RECOVERY_VBUS_SENSE"
+    (shape bidirectional)
+    (at 101.6 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "2188f5f3-d127-4596-a2b4-3443fcdaaecc"))
+  (wire
+    (pts
+      (xy 101.6 181.61)
+      (xy 101.6 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e890ba91-1f2a-47ed-9929-08a9355d7e2c"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 101.6 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "ba629847-195d-4899-bf67-6f2dad822cb3"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 101.6 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "26129637-434a-4b47-83bd-9667b5bbd4a5")
+    (property "Reference" "RREC2"
+      (at 107.94999999999999 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100k"
+      (at 107.94999999999999 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:RREC2"
+      (at 101.6 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "RREC2")
+          (unit 1))))
+    (pin "1"
+      (uuid "6e92f901-9908-451f-8b40-934d118f9af0"))
+    (pin "2"
+      (uuid "d6c8c7da-ecbb-42d7-be98-62ea981c723c")))
+  (wire
+    (pts
+      (xy 152.4 173.99)
+      (xy 152.4 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d5ce930f-3d81-40e0-8ca3-5f3baf2b6349"))
+  (global_label "+3V3_PI"
+    (shape bidirectional)
+    (at 152.4 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "314ceacc-f7ae-4064-aab7-9b103cb3c38e"))
+  (wire
+    (pts
+      (xy 152.4 181.61)
+      (xy 152.4 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8a862c04-6ee6-498a-bf31-a26581f8d187"))
+  (global_label "RECOVERY_OE_N"
+    (shape bidirectional)
+    (at 152.4 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "81928710-f4ad-4e4e-a319-1b37510898f0"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 152.4 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "46a356f4-9be2-4a63-b706-56eca2134a4f")
+    (property "Reference" "RREC3"
+      (at 158.75 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100k"
+      (at 158.75 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:RREC3"
+      (at 152.4 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "RREC3")
+          (unit 1))))
+    (pin "1"
+      (uuid "ce26eb7e-b18d-40f8-a07a-b9aa52eaf7be"))
+    (pin "2"
+      (uuid "f7310859-4195-44f3-b22a-dafbaacdc7bd")))
+  (wire
+    (pts
+      (xy 228.6 173.99)
+      (xy 228.6 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "43fc8ea2-b6d7-4410-ba91-6c7b8d9452ca"))
+  (global_label "+3V3_PI"
+    (shape bidirectional)
+    (at 228.6 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "9a8fbfa0-1cff-43a0-823c-4f4ea8322a35"))
+  (wire
+    (pts
+      (xy 228.6 181.61)
+      (xy 228.6 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9a5a4fc7-55f9-48dc-8673-f22e672b63ce"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 228.6 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "c7b19247-dfd1-46a5-b943-00dc64d52965"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__C")
+    (at 228.6 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ffcee218-d518-43c1-9599-090b8f604cfa")
+    (property "Reference" "CREC1"
+      (at 234.95 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 234.95 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CREC1"
+      (at 228.6 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "CREC1")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 228.6 177.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 228.6 177.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 228.6 177.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "ee163852-3c2e-41b6-9f9a-af34156db48c"))
+    (pin "2"
+      (uuid "447919c1-6e23-4b14-9ab1-db1c5060597a")))
+  (wire
+    (pts
+      (xy 279.4 173.99)
+      (xy 279.4 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bee778ec-d18b-4cc9-b435-cd609f8ab8f9"))
+  (global_label "+3V3_PI"
+    (shape bidirectional)
+    (at 279.4 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "fd768c2c-f9fe-4425-bbf5-c57bf466dbfa"))
+  (wire
+    (pts
+      (xy 279.4 181.61)
+      (xy 279.4 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "328d7499-da76-43cf-9abe-4a4cf9786cc0"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 279.4 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "a5115dbc-594b-4640-ab89-6d14e428a227"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__C")
+    (at 279.4 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "723f0d6b-eb73-4b24-979b-64e21177d5ae")
+    (property "Reference" "CREC2"
+      (at 285.75 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 285.75 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CREC2"
+      (at 279.4 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "CREC2")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 279.4 177.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 279.4 177.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 279.4 177.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "571ee961-d4da-4866-8712-bc8eedede456"))
+    (pin "2"
+      (uuid "7e72278a-4dc3-40fc-a842-9c2bf3dbb41e")))
+  (text "J101 VBUS is sensed only. No host supply connection. Fixed UFP Rd; no PD budget inference."
+    (at 220 25.4 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "db1289fc-5714-4c9d-830d-114559e3ec87"))
+  (text "S=0; OE_N high disconnects both USB lines whenever external VBUS is absent."
+    (at 220 33.02 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "3d709a98-22a0-44e9-b0fa-1cdad77b09a5"))
+  (text "Partial-power-down inverter and switch Ioff prevent recovery-port phantom power."
+    (at 220 40.64 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "b2a3bce9-a486-41c0-9621-ff67db35d75a"))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:TPS259480LYWP")
+    (at 25.4 212.09 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3e08a352-6f19-4547-95b2-db5e142e8892")
+    (property "Reference" "U110"
+      (at 31.75 210.82 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TPS259480LYWPR"
+      (at 31.75 213.36 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:U110"
+      (at 25.4 212.09 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (pin "1"
+      (uuid "8f3d39f5-3a4f-43b9-b5c1-63a256f275bb"))
+    (pin "2"
+      (uuid "0b9c19e4-eec1-4bed-b669-abc28588a3a9"))
+    (pin "3"
+      (uuid "2c17e0c9-3a6e-491b-adb5-eab31df794c6"))
+    (pin "4"
+      (uuid "4e3a512a-1148-46c3-a558-69704954c730"))
+    (pin "5"
+      (uuid "8c0db087-a9a8-42c6-9214-5d1188f7c2d9"))
+    (pin "6"
+      (uuid "4b81176a-06c6-4c0c-b0fe-9b81c5d397cb"))
+    (pin "7"
+      (uuid "f1be53e2-1b86-4364-b0c4-5a454dd0f995"))
+    (pin "8"
+      (uuid "ae641c39-e34b-46c3-998d-80291cacfcaf"))
+    (pin "9"
+      (uuid "f4c260f8-ad30-4fb2-895c-589c72a7856c"))
+    (pin "10"
+      (uuid "c6e21edc-3696-4f0d-98c8-b3660dbd4c7c"))
+    (pin "11"
+      (uuid "ef2f9ea2-b400-4daf-b6b8-1f97c12a26ab"))
+    (pin "12"
+      (uuid "19a42184-7a1a-4684-80bc-2f568504a993"))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "U110")
+          (unit 1)))))
+  (global_label "J101_PWR_EN"
+    (shape passive)
+    (at 10.16 205.74 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "d0b6b379-e496-4f3f-8774-5cb42e76f4c8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 10.16 205.74 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_PWR_OV"
+    (shape passive)
+    (at 10.16 208.28 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "83425efa-3084-4243-a752-124fda8521c0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 10.16 208.28 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_VBUS"
+    (shape passive)
+    (at 10.16 215.9 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "79d60ef4-9f9d-4b06-b102-661b2ceccb94")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 10.16 215.9 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_VBUS"
+    (shape passive)
+    (at 40.64 218.44 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "ca5a6e07-f451-48b0-820f-6e3b63f69f6d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 218.44 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "+5V"
+    (shape passive)
+    (at 10.16 218.44 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "b6ba7129-185d-4854-af26-dc4d693d519b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 10.16 218.44 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "+5V"
+    (shape passive)
+    (at 40.64 215.9 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "41ea1b5e-1179-4bc3-9e8e-b6f6de32039b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 215.9 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_PWR_DVDT"
+    (shape passive)
+    (at 40.64 205.74 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "f0c3c44b-afa3-470a-b4c2-e9ea00e33dbc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 205.74 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 40.64 208.28 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "0f5dce78-20d6-4406-918d-3a73ea609ea6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 208.28 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_PWR_ILM"
+    (shape passive)
+    (at 40.64 210.82 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "cb35a523-abfa-46cc-8256-56f6edb1bb51")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 210.82 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_PWR_ITIMER"
+    (shape passive)
+    (at 40.64 213.36 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "c05978f6-8daf-4079-9ff5-427b1b4eecdd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 213.36 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 25.4 243.84 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "54aa2682-a573-4910-8f13-d47374a08ef8")
+    (property "Reference" "R110"
+      (at 31.75 242.57 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "105k 1%"
+      (at 31.75 245.11 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:R110"
+      (at 25.4 243.84 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "R110")
+          (unit 1))))
+    (property "MPN" "0402WGF1053TCE"
+      (at 25.4 243.84 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL"
+      (at 25.4 243.84 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "ba4f2337-5f17-48bf-be54-630ab0596cdf"))
+    (pin "2"
+      (uuid "96686f5f-1820-4ad3-9e38-f502a279505a")))
+  (global_label "J101_VBUS"
+    (shape passive)
+    (at 25.4 240.03 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "60f1bd8b-2f23-468a-9037-d08d59a108fb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 240.03 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_PWR_EN"
+    (shape passive)
+    (at 25.4 247.65 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "c29f940c-f48c-49d8-8d73-f2977bf7c83c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 247.65 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 25.4 273.05 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1db15735-15ab-49d6-befb-eb77b53ee28c")
+    (property "Reference" "R111"
+      (at 31.75 271.78 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10.7k 1%"
+      (at 31.75 274.32 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:R111"
+      (at 25.4 273.05 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "R111")
+          (unit 1))))
+    (property "MPN" "0402WGF1072TCE"
+      (at 25.4 273.05 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL"
+      (at 25.4 273.05 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "cd5becd2-7e8c-4890-aaaa-8913770e96eb"))
+    (pin "2"
+      (uuid "a82f12b0-098b-4ab6-aeac-95b0a2b900c6")))
+  (global_label "J101_PWR_EN"
+    (shape passive)
+    (at 25.4 269.24 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "07da054f-f150-4e38-8188-9dcce7cbc352")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 269.24 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "J101_PWR_OV"
+    (shape passive)
+    (at 25.4 276.86 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "22550f1f-7396-430d-ad61-540c465e948f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 276.86 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 25.4 302.26 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c62b6e42-b182-4338-b22b-f17ae9530729")
+    (property "Reference" "R112"
+      (at 31.75 300.99 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "30.9k 1%"
+      (at 31.75 303.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:R112"
+      (at 25.4 302.26 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "R112")
+          (unit 1))))
+    (property "MPN" "0402WGF3092TCE"
+      (at 25.4 302.26 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL"
+      (at 25.4 302.26 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "54b916b2-566c-4292-a498-6e69eeb7781f"))
+    (pin "2"
+      (uuid "991a30d0-95c0-4eda-bb35-c84338e78fbd")))
+  (global_label "J101_PWR_OV"
+    (shape passive)
+    (at 25.4 298.45 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "6665ec93-b5d1-4d94-9922-aefa9953af66")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 298.45 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 25.4 306.07 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "5f01ecfa-e35f-459a-af8f-21a05b261990")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 306.07 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__R")
+    (at 25.4 331.47 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5e1f2c68-f939-4906-a341-7eb279de938b")
+    (property "Reference" "R113"
+      (at 31.75 330.2 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1.62k 1%"
+      (at 31.75 332.74 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:R113"
+      (at 25.4 331.47 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "R113")
+          (unit 1))))
+    (property "MPN" "0402WGF1621TCE"
+      (at 25.4 331.47 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL"
+      (at 25.4 331.47 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "20f0abeb-34c4-4e22-a0fc-57f37ef2c35d"))
+    (pin "2"
+      (uuid "6db7ae96-a75d-408b-9126-ff6d78aeee65")))
+  (global_label "J101_PWR_ILM"
+    (shape passive)
+    (at 25.4 327.66 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "34643f40-9bee-4b91-aa82-744c01b8557f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 327.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 25.4 335.28 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "8fb43a3e-3bfd-4344-b40c-cf29af184fba")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 335.28 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__C")
+    (at 25.4 360.68 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d5c0b9e3-775a-472c-8870-01ca9b568cc3")
+    (property "Reference" "C110"
+      (at 31.75 359.41 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10nF C0G"
+      (at 31.75 361.95 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:C110"
+      (at 25.4 360.68 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "C110")
+          (unit 1))))
+    (property "LCSC" "C3855387"
+      (at 25.4 360.68 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "GRM1555C1E103JE01D"
+      (at 25.4 360.68 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 25.4 360.68 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "17facbf9-7544-4e30-8a25-17c9252c7340"))
+    (pin "2"
+      (uuid "369488dd-da81-40cf-aab0-e38552db4ed1")))
+  (global_label "J101_PWR_DVDT"
+    (shape passive)
+    (at 25.4 356.87 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "f42e04e9-5754-4035-b10a-3bcc2416ba0c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 356.87 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 25.4 364.49 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "933461b0-0e83-4ed7-b927-613391337918")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 364.49 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__C")
+    (at 25.4 389.89 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2da89cd6-8089-41b7-886e-d2c9e84b738d")
+    (property "Reference" "C111"
+      (at 31.75 388.62 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10nF C0G"
+      (at 31.75 391.16 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:C111"
+      (at 25.4 389.89 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "C111")
+          (unit 1))))
+    (property "LCSC" "C3855387"
+      (at 25.4 389.89 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "GRM1555C1E103JE01D"
+      (at 25.4 389.89 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 25.4 389.89 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "08c67124-fc1e-4159-9aa8-f59e1222cf37"))
+    (pin "2"
+      (uuid "52418e51-be0e-457d-9464-c5946cdf4402")))
+  (global_label "J101_PWR_ITIMER"
+    (shape passive)
+    (at 25.4 386.08 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "74fc4cbb-7591-4e63-9772-d9e56b7a5da9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 386.08 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 25.4 393.7 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "65cda37d-6979-464a-b30a-ba7fb42c0c31")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 393.7 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__C")
+    (at 25.4 419.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "09804cb4-9607-4cfe-ac72-9be6890b1e57")
+    (property "Reference" "C112"
+      (at 31.75 417.83 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1uF 25V X5R"
+      (at 31.75 420.37 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:C112"
+      (at 25.4 419.1 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "C112")
+          (unit 1))))
+    (property "LCSC" "C52923"
+      (at 25.4 419.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05A105KA5NQNC"
+      (at 25.4 419.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 25.4 419.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "7f03e0d7-e3ab-4451-9c26-d73b5e06076b"))
+    (pin "2"
+      (uuid "b016b554-9a68-43ca-974a-ce448a058a0e")))
+  (global_label "J101_VBUS"
+    (shape passive)
+    (at 25.4 415.29 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "ea1691fb-1e64-424b-bd75-3bde0a62731d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 415.29 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 25.4 422.91 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "608825c8-8c93-4596-8898-24ce6fce9d54")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 422.91 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (no_connect
+    (at 10.16 210.82)
+    (uuid "f1afd4a6-c177-43a4-a9d7-31fb6a63dfe4"))
+
+  (symbol
+    (lib_id "CM5R1_usb_recovery_isolation:Device__C")
+    (at 25.4 448.31 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c9cf9ad4-2040-4363-99e6-8be8badfbe40")
+    (property "Reference" "C113"
+      (at 31.75 447.04 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "4.7uF 10V X5R"
+      (at 31.75 449.58 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:C112"
+      (at 25.4 448.31 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "C113")
+          (unit 1))))
+    (property "LCSC" "C23733"
+      (at 25.4 448.31 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05A475MP5NRNC"
+      (at 25.4 448.31 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 25.4 448.31 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "30fa9c54-2968-412e-be34-166461f7a48d"))
+    (pin "2"
+      (uuid "450cbfa6-6138-48e2-a39a-04ea6c107159")))
+  (global_label "+5V"
+    (shape passive)
+    (at 25.4 444.5 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "6d2395b2-90c1-4b65-bb4a-c45a5aee585e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 444.5 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 25.4 452.12 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "9ae5bd28-36e2-4cba-aad3-e6f4ac293c3a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 452.12 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:power__PWR_FLAG")
+    (at 25.4 204.47 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0ab1d284-fdfe-4e85-9b1e-2e7c9fde3979")
+    (property "Reference" "#FLG_REC1"
+      (at 31.75 203.20 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "PWR_FLAG"
+      (at 31.75 205.74 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 25.4 204.47 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/d921ee8f-aa31-4f2b-a608-b862125f9b5d"
+          (reference "#FLG_REC1")
+          (unit 1))))
+    (pin "1"
+      (uuid "f38a86d6-079b-4570-88d6-5293d84eac42")))
+  (global_label "J101_VBUS"
+    (shape passive)
+    (at 25.4 204.47 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "330310e7-43b6-4e27-b89a-06c00b91f472")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 204.47 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GPIO22"
+    (shape passive)
+    (at 10.16 213.36 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left))
+    (uuid "332e768e-211e-403d-8b42-e1d161045a5a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 10.16 213.36 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+)

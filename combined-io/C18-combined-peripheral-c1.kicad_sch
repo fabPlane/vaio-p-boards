@@ -1,0 +1,215 @@
+(kicad_sch
+  (version 20260830)
+  (generator "eeschema")
+  (generator_version "10.99")
+  (title_block
+    (title "Combined I/O C1.8 - Overview")
+    (date "2026-09-12")
+    (rev "C1.8")
+    (comment 1 "Prototype fabrication and assembly")
+    (comment 2 "Powered and physical commissioning after assembly"))
+  (uuid "f559a183-745d-5a5b-a845-a4adfdca1472")
+  (paper "A3")
+  (lib_symbols)
+  (text "C1.8 - PROTOTYPE FABRICATION AND ASSEMBLY\nSame 40-pin Samtec allocation as B2.25 / catalog A2.\nSource DRC/ERC and routing checks pass.\nPowered and physical commissioning deferred until boards exist."
+    (exclude_from_sim no)
+    (at 35 125 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left))
+    (uuid "d59dfa43-5e76-5b83-969a-a112a8251fa2"))
+  (sheet
+    (at 35 55)
+    (size 65 45)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "7b63922d-c54a-5a97-8ca8-d31a7d2decb1")
+    (property "Sheetname" "IO"
+      (at 35 54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C18-io.kicad_sch"
+      (at 35 101 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5"
+          (page "2")))))
+  (sheet
+    (at 35 150)
+    (size 65 30)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (stroke
+      (width 0)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "83b60b54-be4f-55d9-a3d1-f2e9a464a441")
+    (property "Sheetname" "BACKLIGHT"
+      (at 35 149 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C18-backlight.kicad_sch"
+      (at 35 181 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5"
+          (page "5")))))
+  (sheet
+    (at 185 55)
+    (size 65 45)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "bdd66aa2-d538-5d53-a863-711464f716c6")
+    (property "Sheetname" "LCD"
+      (at 185 54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C18-lcd.kicad_sch"
+      (at 185 101 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5"
+          (page "4")))))
+  (sheet
+    (at 120 150)
+    (size 65 30)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (stroke
+      (width 0)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "d35c6f73-dd88-5b7a-a551-0db9aa3f85dc")
+    (property "Sheetname" "INTERCONNECT"
+      (at 120 149 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C18-interconnect.kicad_sch"
+      (at 120 181 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5"
+          (page "6")))))
+  (sheet
+    (at 110 55)
+    (size 65 45)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "e8cfc288-2837-589a-8270-a5e5a17eb4bf")
+    (property "Sheetname" "KEYBOARD"
+      (at 110 54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C18-keyboard.kicad_sch"
+      (at 110 101 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5"
+          (page "3")))))
+  (embedded_fonts no)
+  (sheet
+    (at 265 150)
+    (size 65 30)
+    (stroke
+      (width 0)
+      (type default))
+    (fill
+      (color 0 0 0 0))
+    (uuid "223cfb81-27e3-565b-9c57-29781b2ae1f2")
+    (property "Sheetname" "PANEL POWER"
+      (at 265 149 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C18-power-control.kicad_sch"
+      (at 265 181 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5"
+          (page "7"))))))

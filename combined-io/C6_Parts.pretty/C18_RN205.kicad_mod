@@ -1,0 +1,223 @@
+(footprint "C18_RN205"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Chip Resistor Network, ROHM MNR14 (see mnr_g.pdf)")
+  (tags "resistor array")
+  (property "Reference" "C18_RN205"
+    (at 0 -2.8 0)
+    (layer "F.SilkS")
+    (uuid "1c725172-e05c-43fe-a3e5-853be1756cdb")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "47"
+    (at 0 2.8 0)
+    (layer "F.Fab")
+    (uuid "a4c5f4b1-fb7c-44c2-8f65-77b3ec304058")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.lcsc.com/datasheet/C425204.pdf"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "a28f8857-baf7-4dde-8294-93ece374004a")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "4 resistor network, parallel topology"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "5dea580e-c944-46b3-b5b1-3c71c71a5a8e")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "LCSC" "C425204"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d939ba9b-62c1-4d5e-aca5-c455646e9901")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "MPN" "4D03WGF470JT5E"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "4bb04259-f057-47c7-86df-cd7c4de4d047")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "6bc8f448-f9f4-4548-8af2-bd6ac2c9c370")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "0603x4"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "a7bf838b-a4a0-4956-856d-6fd9169f6dd5")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex*")
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start 0.5 -1.68)
+    (end -0.5 -1.68)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "d05657d5-3571-49e1-9e67-165a7462ff26"))
+  (fp_line
+    (start 0.5 1.68)
+    (end -0.5 1.68)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "b28364a9-9469-4a46-a03a-35eadffea47f"))
+  (fp_line
+    (start -1.55 -1.85)
+    (end -1.55 1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "ea61c47f-b5bd-4a0b-9380-a0eff187aad6"))
+  (fp_line
+    (start -1.55 -1.85)
+    (end 1.55 -1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "f5c9814f-c7fe-4ee6-82a1-a9b793a5a43a"))
+  (fp_line
+    (start 1.55 1.85)
+    (end -1.55 1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "0e166e31-cfc3-453f-9af4-448f41ea0207"))
+  (fp_line
+    (start 1.55 1.85)
+    (end 1.55 -1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "0b1ad0b0-b519-41a6-9a72-a2d3d8cfe0b9"))
+  (fp_line
+    (start -0.8 -1.6)
+    (end 0.8 -1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "42524c9c-7aab-475b-809a-c75fdbec1607"))
+  (fp_line
+    (start -0.8 1.6)
+    (end -0.8 -1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "743723a5-cb76-490c-baf8-0a7874ea9f3c"))
+  (fp_line
+    (start 0.8 -1.6)
+    (end 0.8 1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "26572a80-1b13-44ba-a99f-8dce582289af"))
+  (fp_line
+    (start 0.8 1.6)
+    (end -0.8 1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "91564823-c6fd-47b0-b98f-14415eeba4fd"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "72e8195f-f020-4fce-bac4-1298f1064a3a")
+    (effects
+      (font
+        (size 0.5 0.5)
+        (thickness 0.075))))
+  (pad "1" smd rect
+    (at -0.9 -1.2 0)
+    (size 0.8 0.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "15de6859-e316-4b51-bd69-d5cff5bf9c85"))
+  (pad "2" smd rect
+    (at -0.9 -0.4 0)
+    (size 0.8 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "c76cdfb9-2186-493a-a6c0-33b4c52e6207"))
+  (pad "3" smd rect
+    (at -0.9 0.4 0)
+    (size 0.8 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "f5d3dd31-6806-4fbc-9bee-4600e6b72bb1"))
+  (pad "4" smd rect
+    (at -0.9 1.2 0)
+    (size 0.8 0.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "0ce07da7-91d2-478b-9884-a079db75263a"))
+  (pad "5" smd rect
+    (at 0.9 1.2 0)
+    (size 0.8 0.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "67babee9-82ae-4566-936d-2089bc9db240"))
+  (pad "6" smd rect
+    (at 0.9 0.4 0)
+    (size 0.8 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "b0f92e72-6c37-4694-a00f-6f8ae5025c80"))
+  (pad "7" smd rect
+    (at 0.9 -0.4 0)
+    (size 0.8 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "a0fbbb51-b64d-4665-a988-a712a3e2b657"))
+  (pad "8" smd rect
+    (at 0.9 -1.2 0)
+    (size 0.8 0.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "560051dc-f59a-49b7-9ed8-af476c61fa81"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/kicad/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

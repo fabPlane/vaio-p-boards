@@ -1,0 +1,159 @@
+(footprint "C18_U201"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "TI TPS62821 Rev C DLC0008B example board layout; 0.5 mm pitch, 0.6 x 0.25 lands")
+  (property "Reference" "C18_U201"
+    (at 3.5 -2 0)
+    (layer "F.SilkS")
+    (uuid "a5fa14f9-a371-449d-a909-d602f30facbc")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "TPS62822DLCR"
+    (at 0 2 0)
+    (layer "F.Fab")
+    (uuid "ca093dff-8e62-44b9-a35a-7eaa43e71c15")
+    (effects
+      (font
+        (size 0.65 0.65)
+        (thickness 0.1))))
+  (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps62821.pdf"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "b4474a73-acef-4863-b6ba-4f7819895b8d")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "TPS62822 2A DLC8, 3.7A maximum peak limit; panel budget remains 300mA; L201 TFM201610ALM-R47MTAA"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "1ccae38b-85ae-4fc0-a3a3-e252e12e1a64")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Manufacturer" "Texas Instruments"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "6698f752-caef-4b26-80c5-c9d2ea517ffc")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MPN" "TPS62822DLCR"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "cacc6593-0f48-412e-936c-48f468f6dd93")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C473385"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "c36f6406-f21e-4b90-acf3-0981809d95de")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "VSON-8(1.5x2)"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "1185b09b-1fb0-4312-ba45-57c6e42a9b90")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_circle
+    (center -1.4 -0.75)
+    (end -1.3 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "4b4def79-19d2-49c7-ae9f-d150bfe7c9cd"))
+  (fp_rect
+    (start -1.25 -1.3)
+    (end 1.25 1.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "85eaf3d1-03cd-481d-9ae4-939847fcb0e3"))
+  (fp_rect
+    (start -0.75 -1)
+    (end 0.75 1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "b05cd0a5-935a-420c-9652-1301365641e1"))
+  (pad "1" smd roundrect
+    (at -0.65 -0.75 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "58badb59-1044-4786-bb0f-c500edcd9ee4"))
+  (pad "2" smd roundrect
+    (at -0.65 -0.25 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "fd8203f0-e463-41fe-a706-77c599710c41"))
+  (pad "3" smd roundrect
+    (at -0.65 0.25 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "7ddacd4a-e1e4-4378-b31d-b14831905cba"))
+  (pad "4" smd roundrect
+    (at -0.65 0.75 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "82bc1300-48b8-4539-9399-b3540eb03d4f"))
+  (pad "5" smd roundrect
+    (at 0.65 0.75 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "50117960-370a-4e26-bab3-7bb62ec0c04e"))
+  (pad "6" smd roundrect
+    (at 0.65 0.25 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "ac3b2381-9e2f-4be6-82e6-f790920dd3ae"))
+  (pad "7" smd roundrect
+    (at 0.65 -0.25 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "c3bd917f-3568-4cbd-b729-45e4f6e9928c"))
+  (pad "8" smd roundrect
+    (at 0.65 -0.75 0)
+    (size 0.6 0.25)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "190c3a3e-87ff-4980-973c-9b7c067b464c"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/dimensioned/TI_DLC0008B_1.5x2mm.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

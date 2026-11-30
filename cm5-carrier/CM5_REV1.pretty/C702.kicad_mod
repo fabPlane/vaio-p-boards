@@ -1,0 +1,334 @@
+(footprint "C702"
+  (version 20261018)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "Tantalum Capacitor SMD Kemet-D (7343-31 Metric), IPC_7351 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf), generated with kicad-footprint-generator")
+  (tags "capacitor tantalum")
+  (property "Reference" "C702"
+    (at 3.35 -3.7 90)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "T520D107M010ATE055"
+    (at 34.499999 -36.599999 360)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://search.kemet.com/download/specsheet/T520D107M010ATE055"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Field4" "LCSC"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field5" "C116741"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Part Description" "KEMET T520 polymer tantalum 100uF 10V 55mΩ"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field7" "KEMET"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC Part" "C116741"
+    (at 0 0 360)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "MF" "KEMET"
+    (at 0 0 360)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Manufacturer" "KEMET"
+    (at 0 0 360)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Availability" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Check_prices" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATA-RATE" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATASHEET-URL" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description_1" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LED" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MOUNT" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MP" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PART-NUMBER" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "POE" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PORTS" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Price" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "SnapEDA_Link" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "USB" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property ki_fp_filters "CP_*")
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -4.4 -2.4)
+    (end 4.4 -2.399997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -4.4 2.399997)
+    (end -4.4 -2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 4.4 -2.399997)
+    (end 4.4 2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 4.4 2.4)
+    (end -4.4 2.399997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -4.41 -2.26)
+    (end -4.41 2.259997)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -4.41 2.259997)
+    (end 3.649998 2.26)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -3.65 1.149997)
+    (end -2.65 2.149998)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -3.649998 -2.15)
+    (end -3.65 1.149997)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.65 2.149998)
+    (end 3.649998 2.15)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 3.649998 2.15)
+    (end 3.65 -2.149998)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 3.65 -2.259998)
+    (end -4.41 -2.26)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 3.65 -2.149998)
+    (end -3.649998 -2.15)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_text user "${REFERENCE}"
+    (at 34.499999 -33.5 360)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" smd roundrect
+    (at -3.1125 0 360)
+    (size 2.075 2.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.120482)
+    (pintype "passive"))
+  (pad "2" smd roundrect
+    (at 3.1125 0 360)
+    (size 2.075 2.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.120482)
+    (pintype "passive"))
+  (embedded_fonts no))

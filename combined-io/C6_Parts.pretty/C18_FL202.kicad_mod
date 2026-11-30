@@ -1,0 +1,169 @@
+(footprint "C18_FL202"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (property "Reference" "C18_FL202"
+    (at -0.099999 -1.7 0)
+    (unlocked yes)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "86becb38-a2e0-498e-a967-6804ebc44fb0")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify right)))
+  (property "Value" "DLP2ADN900HL4L"
+    (at 0 1.7 0)
+    (unlocked yes)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "62368f35-592b-4566-86c0-ac37d4ee4527")
+    (effects
+      (font
+        (size 0.9144 0.9144)
+        (thickness 0.1524))))
+  (property "Datasheet" "https://www.lcsc.com/datasheet/C91592.pdf"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "1cf95992-d7f0-464e-acc9-e5af04874322")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "EMI 4-inductor filter"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "7b6a7df7-90df-40d3-b6f0-f463c74a11cd")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "LCSC" "C91592"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3cb2ca02-3990-4c5b-ae0c-ea2601eef048")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "MPN" "DLP2ADN900HL4L"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "abf2cb88-07aa-46e0-8100-aacc15830b86")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "Murata Electronics"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "1dd40254-12c5-4eac-917b-341d09447c33")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "SMD-8P,2x1mm"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "c8b7e96d-22e5-4363-ada7-ff22ad4972a4")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property ki_fp_filters "L* L_CommonMode*")
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -1.125 -0.725)
+    (end -1.125 0.774999)
+    (stroke
+      (width 0.2)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "830ddadf-1e78-4193-b4f2-28fc7ff4deb8"))
+  (fp_line
+    (start 1.1249 -0.724999)
+    (end 1.1249 0.775)
+    (stroke
+      (width 0.2)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "b6db727f-72b9-4cb4-8369-dde045623f1f"))
+  (pad "1" smd rect
+    (at -0.7501 -0.475 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "c9912cab-9bf9-46d4-8aa4-1038c9b3b98b"))
+  (pad "2" smd rect
+    (at -0.7501 0.474999 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "f807ac8c-0808-4223-b260-eac051ef6700"))
+  (pad "3" smd rect
+    (at -0.249899 -0.475 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "a504d5de-0b54-4e6b-ac0f-3ea0484712b7"))
+  (pad "4" smd rect
+    (at -0.2499 0.474999 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "acf824bc-f373-4edf-ab45-59ba1a792909"))
+  (pad "5" smd rect
+    (at 0.2499 -0.474999 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "b35e813f-c701-40d2-afca-4c3a06bb62ba"))
+  (pad "6" smd rect
+    (at 0.249899 0.475 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "ed6c25e7-d542-48bf-b023-4f5f1c575940"))
+  (pad "7" smd rect
+    (at 0.7501 -0.474999 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "bfad9003-98a0-4075-bf7f-b7ca92601d63"))
+  (pad "8" smd rect
+    (at 0.7501 0.475 0)
+    (size 0.25 0.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (solder_mask_margin 0.0508)
+    (thermal_bridge_angle 0)
+    (uuid "7ba29ea2-597a-4f5f-b8ed-5ad021944f6e"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/Murata_DLP2ADN_HL4_drawing.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0)))
+  (attr))

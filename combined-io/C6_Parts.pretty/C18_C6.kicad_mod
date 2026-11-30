@@ -1,0 +1,159 @@
+(footprint "C18_C6"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "capacitor")
+  (property "Reference" "C18_C6"
+    (at 0 -1.93 0)
+    (layer "F.SilkS")
+    (uuid "a5ea63c7-564f-4012-bbb1-0bffe0d51852")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "18pF"
+    (at 0 1.43 0)
+    (layer "F.Fab")
+    (uuid "218c711f-4cde-435e-97ff-c179a21e94c0")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.lcsc.com/datasheet/C1647.pdf"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "c1fcce72-661d-47c9-9c01-dc421de172c4")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "DNP: FE1.1s has internal crystal load capacitors; optional tuning only after frequency/startup measurements"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d890f2aa-39ce-4b92-a6c4-d57c7ac28a26")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "6a63e717-dc51-400b-8aef-548d3ecc2d45")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C1647"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "a691f937-2519-4584-b878-ef5435797e50")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "MPN" "CL10C180JB8NNNC"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "4fb3e522-df6b-457a-b481-8d77b9734f43")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "Samsung Electro-Mechanics"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "db256162-e4dc-4640-8796-08db1766ba72")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "0603"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "71aea3ce-2b65-4bee-9281-df947cb1f1cd")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Assembly" "DNP - optional tuning/test header"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "27e962f6-73cb-43c2-b469-4e4cfefd588c")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd exclude_from_bom dnp)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.14058 -0.51)
+    (end 0.14058 -0.51)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "eab66deb-6adc-4f23-bef6-7825944ab293"))
+  (fp_line
+    (start -0.14058 0.51)
+    (end 0.14058 0.51)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "6ac95862-894b-40f4-8f12-9891d5402cf1"))
+  (fp_rect
+    (start -1.48 0.73)
+    (end 1.48 -0.73)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "a54dacf5-3040-46e4-b84f-6b056970cc8b"))
+  (fp_rect
+    (start -0.8 0.4)
+    (end 0.8 -0.4)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "ae77358b-ade4-4dd2-8758-1df1f071dbdc"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "c9f31018-e281-4bee-a09a-707ceffb1f11")
+    (effects
+      (font
+        (size 0.4 0.4)
+        (thickness 0.06))))
+  (pad "1" smd roundrect
+    (at -0.775 0 0)
+    (size 0.9 0.95)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "a73bfca5-aa32-45d8-9952-288604294c30"))
+  (pad "2" smd roundrect
+    (at 0.775 0 0)
+    (size 0.9 0.95)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "f13370bf-b463-4a18-b966-316b4cab70de"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "filename": "C5.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.123,
+        "min_through_hole_diameter": 0.2,
+        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.15,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.3,
+        "min_microvia_diameter": 0.275,
+        "min_microvia_drill": 0.1
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.15,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_1000",
+        "clearance": 0.1,
+        "track_width": 1.0,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 1.0,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_800",
+        "clearance": 0.1,
+        "track_width": 0.8,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.8,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_600",
+        "clearance": 0.1,
+        "track_width": 0.6,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.6,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_500",
+        "clearance": 0.1,
+        "track_width": 0.5,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.5,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_300",
+        "clearance": 0.1,
+        "track_width": 0.3,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.3,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_200",
+        "clearance": 0.1,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "USB90",
+        "clearance": 0.1,
+        "track_width": 0.123,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.123,
+        "diff_pair_gap": 0.125
+      },
+      {
+        "name": "LVDS100",
+        "clearance": 0.1,
+        "track_width": 0.123,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.123,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_LCD5_3313",
+        "clearance": 0.1,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_LOGIC_3313",
+        "clearance": 0.1,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "PWR_LCD33_3313",
+        "clearance": 0.1,
+        "track_width": 0.3,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.3,
+        "diff_pair_gap": 0.2
+      },
+      {
+        "name": "LVDS100_RX1",
+        "clearance": 0.1,
+        "track_width": 0.123,
+        "via_diameter": 0.5,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.123,
+        "diff_pair_gap": 0.225
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "PWR_1000",
+        "pattern": "a74::5V0"
+      },
+      {
+        "netclass": "PWR_1000",
+        "pattern": "a74::BUCK_SW"
+      },
+      {
+        "netclass": "PWR_1000",
+        "pattern": "a74::CHG_PMID"
+      },
+      {
+        "netclass": "PWR_1000",
+        "pattern": "a74::CHG_VBUS"
+      },
+      {
+        "netclass": "PWR_1000",
+        "pattern": "a74::VBUS_IN"
+      },
+      {
+        "netclass": "PWR_800",
+        "pattern": "C6_HOST_5V"
+      },
+      {
+        "netclass": "PWR_800",
+        "pattern": "a74::CHG_SW1"
+      },
+      {
+        "netclass": "PWR_800",
+        "pattern": "a74::CHG_SW2"
+      },
+      {
+        "netclass": "PWR_800",
+        "pattern": "a74::SYS"
+      },
+      {
+        "netclass": "PWR_600",
+        "pattern": "a74::BAT_CHG"
+      },
+      {
+        "netclass": "PWR_600",
+        "pattern": "a74::PACK_PLUS"
+      },
+      {
+        "netclass": "PWR_600",
+        "pattern": "a74::VBUS_OUT"
+      },
+      {
+        "netclass": "PWR_600",
+        "pattern": "c18::IO_VBUS_IN"
+      },
+      {
+        "netclass": "PWR_500",
+        "pattern": "c18::IO_VBUS_5V"
+      },
+      {
+        "netclass": "PWR_300",
+        "pattern": "c18::BL_5V"
+      },
+      {
+        "netclass": "PWR_300",
+        "pattern": "c18::BL_SW"
+      },
+      {
+        "netclass": "PWR_300",
+        "pattern": "c18::LCD_5V_FUSED"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::KB_+1V1"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::KB_+3V3"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::KB_VBUS"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::LCD_+2V5"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::LCD_+2V5_RAW"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::LCD_BUCK_SW"
+      },
+      {
+        "netclass": "PWR_200",
+        "pattern": "c18::LCD_VAD"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "c18::IO_USB_C_DP"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "c18::IO_USB_C_DN"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "c18::KB_USB_DP"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "c18::KB_USB_DN"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "Net-(C18_U101-USB_DP)"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "Net-(C18_U101-USB_DM)"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "a74::USB_DP"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "a74::USB_DM"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "a74::USB_CONN_DP"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "a74::USB_CONN_DM"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "c18::IO_USB_A_DP"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "c18::IO_USB_A_DN"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "c18::LCD_RX0+"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "c18::LCD_RX0-"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "c18::LCD_RX2+"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "c18::LCD_RX2-"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "c18::LCD_RXCLK+"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "c18::LCD_RXCLK-"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-Y0P)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-Y0M)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-Y1P)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-Y1M)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-Y2P)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-Y2M)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-CLCKOUTP)"
+      },
+      {
+        "netclass": "LVDS100",
+        "pattern": "Net-(C18_IC201-CLCKOUTM)"
+      },
+      {
+        "netclass": "PWR_LCD5_3313",
+        "pattern": "c18::LCD_+5V"
+      },
+      {
+        "netclass": "PWR_LOGIC_3313",
+        "pattern": "c18::IO_HUB_3V3"
+      },
+      {
+        "netclass": "PWR_LOGIC_3313",
+        "pattern": "c18::IO_HUB_1V8"
+      },
+      {
+        "netclass": "PWR_LCD33_3313",
+        "pattern": "c18::LCD_+3V3"
+      },
+      {
+        "netclass": "LVDS100_RX1",
+        "pattern": "c18::LCD_RX1+"
+      },
+      {
+        "netclass": "LVDS100_RX1",
+        "pattern": "c18::LCD_RX1-"
+      }
+    ]
+  }
+}

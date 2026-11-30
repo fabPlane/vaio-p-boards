@@ -1,0 +1,97 @@
+(kicad_sch
+  (version 20260830)
+  (generator "eeschema")
+  (generator_version "10.99")
+  (uuid "b3e4658a-853e-89d9-40f1-039eea512c73")
+  (paper "A3")
+  (title_block
+    (title "C6 — original C1.8 + A7.4 functions")
+    (date "2026-11-06")
+    (rev "C6 circuit integration"))
+  (lib_symbols)
+  (sheet
+    (at 35 55)
+    (size 100 50)
+    (stroke
+      (width 0)
+      (type default))
+    (fill
+      (color 0 0 0 0))
+    (uuid "230d7503-fd49-ae10-2d34-93b8f5f611b5")
+    (property "Sheetname" "C1.8 original circuit"
+      (at 35 53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Sheetfile" "C18-combined-peripheral-c1.kicad_sch"
+      (at 35 107 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73"
+          (page "2")))))
+  (sheet
+    (at 155 55)
+    (size 100 50)
+    (stroke
+      (width 0)
+      (type default))
+    (fill
+      (color 0 0 0 0))
+    (uuid "db266583-149a-83f8-1f96-b1221878a685")
+    (property "Sheetname" "A7.4 original circuit"
+      (at 155 53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Sheetfile" "A74-sv-test-battery-a7.4.kicad_sch"
+      (at 155 107 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73"
+          (page "9")))))
+  (text "C6 original-function integrated prototype circuit:309circuit components.\n271original parts plus38interface/support and known ROM-isolation parts.\nPlacement/routing and installed fit remain open. Prototype operating limitations are retained."
+    (at 35 130 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left))
+    (uuid "641546d9-377e-40ed-8424-be2ce2c8fdbd"))
+  (sheet_instances
+    (path "/"
+      (page "1")))
+  (embedded_fonts no)
+  (sheet
+    (at 160 170)
+    (size 65 30)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "60cc7983-45f1-4d2f-88a8-69823d8ef521")
+    (property "Sheetname" "C6 integration"
+      (at 160 169.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "C6-integration.kicad_sch"
+      (at 160 200.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73"
+          (page "20"))))))

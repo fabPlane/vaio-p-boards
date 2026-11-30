@@ -1,0 +1,271 @@
+(footprint "A74_J3"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf")
+  (tags "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120")
+  (property "Reference" "A74_J3"
+    (at 0 -5.5 0)
+    (unlocked yes)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "c49931c8-7e10-4922-a9f0-83f38d382741")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "USB-C IN PD"
+    (at 0 5 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "f3798656-94f1-4575-a8e7-e408936d5514")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "e0fb9fc7-97c5-4950-b15a-8a9c1e33bb78")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "USB-PD 5-15 V charge/power input plus MCU USB data"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "bf4c0334-f8af-4fdc-81dd-ce28e04e9ea8")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -4.67 -0.1)
+    (end -4.67 -1.8)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "3a0ccc3c-4c8c-4431-b7f8-b8bc1300c8b4"))
+  (fp_line
+    (start 4.67 -0.1)
+    (end 4.67 -1.8)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "9a46907a-108e-4db9-ba0a-31fc1307b36f"))
+  (fp_line
+    (start 5 3.675)
+    (end -5 3.675)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "Dwgs.User")
+    (uuid "dfb877ef-2197-4f4c-92be-78f1386c4335"))
+  (fp_rect
+    (start -5.32 -4.76)
+    (end 5.32 4.18)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "8ded27c0-46be-4414-aee2-dde699be0021"))
+  (fp_rect
+    (start -4.47 -3.675)
+    (end 4.47 3.675)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "222befe9-2b7a-4a98-b539-1fad1d303aaa"))
+  (fp_text user "PCB Edge"
+    (at 0 3.1 0)
+    (unlocked yes)
+    (layer "Dwgs.User")
+    (uuid "c0219750-5707-4698-af8f-74325940b8b2")
+    (effects
+      (font
+        (size 0.5 0.5)
+        (thickness 0.1))))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (uuid "46524f96-15c2-4293-84bf-4f264ef3d8e2")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "" np_thru_hole circle
+    (at -2.89 -2.605 0)
+    (size 0.65 0.65)
+    (drill 0.65)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f78b9a96-1a05-4342-820c-a65c70766ad8"))
+  (pad "" np_thru_hole circle
+    (at 2.89 -2.605 0)
+    (size 0.65 0.65)
+    (drill 0.65)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d69108ab-55f1-4466-850f-b43576dfc3ad"))
+  (pad "A1" smd roundrect
+    (at -3.2 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "c02eb34d-9622-4f8a-b8c9-df564c6e1312"))
+  (pad "A4" smd roundrect
+    (at -2.4 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "91078faf-4040-4bb7-97e4-cab3b3179ec4"))
+  (pad "A5" smd roundrect
+    (at -1.25 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "b00eb241-36af-4e76-8eaa-2d503068e30c"))
+  (pad "A6" smd roundrect
+    (at -0.25 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "20a497ee-69e2-4815-a52a-c3d3ca93e580"))
+  (pad "A7" smd roundrect
+    (at 0.25 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "45d2ace7-f5c8-4caa-a5bb-a5ae9dfdad80"))
+  (pad "A8" smd roundrect
+    (at 1.25 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "be56e5a4-ad3e-432c-b4eb-afe2a1101f61"))
+  (pad "A9" smd roundrect
+    (at 2.4 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "2dbe4b3b-60ba-4a8e-ad9a-091f292d7e9e"))
+  (pad "A12" smd roundrect
+    (at 3.2 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "b8a964cf-5f8e-4b08-bc55-81e06ae9a9c1"))
+  (pad "B1" smd roundrect
+    (at 3.2 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "f58bd41b-8c0c-4b9e-9ac7-bb2d79f5fe25"))
+  (pad "B4" smd roundrect
+    (at 2.4 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "494eb515-6370-4af2-b31b-2276690796f0"))
+  (pad "B5" smd roundrect
+    (at 1.75 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "cdb143cc-2563-440a-a5da-cc3d881a324f"))
+  (pad "B6" smd roundrect
+    (at 0.75 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "e98e63dd-fd2a-4faa-8ef7-140a8fff5d20"))
+  (pad "B7" smd roundrect
+    (at -0.75 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "dfad8cbf-37b4-46c1-a211-3f2887afc136"))
+  (pad "B8" smd roundrect
+    (at -1.75 -3.68 0)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "69696cf5-78ca-4481-a142-67544b2f6ac2"))
+  (pad "B9" smd roundrect
+    (at -2.4 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "61a98ed7-cc86-4c30-92d6-c99ee973d2f3"))
+  (pad "B12" smd roundrect
+    (at -3.2 -3.68 0)
+    (size 0.6 1.15)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "417d359e-6185-4ca1-9975-a83c2c4aa4ef"))
+  (pad "SH" thru_hole oval
+    (at -4.32 -3.105 0)
+    (size 1 2.1)
+    (drill oval 0.6 1.7)
+    (property pad_prop_mechanical)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers no)
+    (uuid "bf31131b-de85-470b-9c4f-9bc73561248e"))
+  (pad "SH" thru_hole oval
+    (at -4.32 1.075 0)
+    (size 1 1.8)
+    (drill oval 0.6 1.4)
+    (property pad_prop_mechanical)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers no)
+    (uuid "576b3a8c-4007-45c5-810d-05eb6f204b73"))
+  (pad "SH" thru_hole oval
+    (at 4.32 -3.105 0)
+    (size 1 2.1)
+    (drill oval 0.6 1.7)
+    (property pad_prop_mechanical)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers no)
+    (uuid "849ad663-0cc6-4922-b81e-90074d3543b0"))
+  (pad "SH" thru_hole oval
+    (at 4.32 1.075 0)
+    (size 1 1.8)
+    (drill oval 0.6 1.4)
+    (property pad_prop_mechanical)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers no)
+    (uuid "40171f29-4d2d-47ca-8940-86a0e3be5928"))
+  (embedded_fonts no)
+  (model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0)))
+  (property "LCSC" "C5184243"
+    (at 39.37 190.5 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab"))
+  (property "MPN" "USB4105-GF-A-120"
+    (at 39.37 190.5 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab")))

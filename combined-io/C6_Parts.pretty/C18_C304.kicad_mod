@@ -1,0 +1,150 @@
+(footprint "C18_C304"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "capacitor")
+  (property "Reference" "C18_C304"
+    (at 0 -2.3 0)
+    (layer "F.Fab")
+    (uuid "3c33989c-e75e-444d-a10e-1c8bd47217f3")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "10uF 50V X7R"
+    (at 0 2.3 0)
+    (layer "F.Fab")
+    (uuid "ac1edf36-be8a-4edc-8281-f6f27516cc00")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H106K250AC"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "631cfccf-a500-4ba4-8450-b48307da9c32")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "a329562c-263f-4b67-bc56-84e1d8cad343")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "47f90078-c8b5-4541-87d3-54e7939a508d")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C432929"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "29908db5-87c0-47d9-b0de-00373f32448b")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "Manufacturer" "TDK"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "631cfccf-a500-4ba4-8450-b48307da9c32")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "MPN" "C3225X7R1H106KT000E"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "631cfccf-a500-4ba4-8450-b48307da9c32")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "1210"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "b7a2a441-c52a-4314-b172-33c67392d1c9")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.711252 -1.36)
+    (end 0.711252 -1.36)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "d7696ed2-dc4c-4ed2-a7c3-0f395e3e3a0b"))
+  (fp_line
+    (start -0.711252 1.36)
+    (end 0.711252 1.36)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "63d813de-dedb-4499-80ee-a73a631602e8"))
+  (fp_rect
+    (start -2.3 -1.6)
+    (end 2.3 1.6)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "e62a64f2-650f-436a-8abd-5726bb01cedc"))
+  (fp_rect
+    (start -1.6 -1.25)
+    (end 1.6 1.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "9d1e9cba-60f4-42e5-affd-72732fe0ae41"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "82a6ad19-244a-41bf-913e-98563048009e")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (pad "1" smd roundrect
+    (at -1.475 0 0)
+    (size 1.15 2.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.217391)
+    (uuid "6dfb8f57-7e8b-4239-a6d4-d88b865cb6a8"))
+  (pad "2" smd roundrect
+    (at 1.475 0 0)
+    (size 1.15 2.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.217391)
+    (uuid "c32bd2df-a7aa-4582-8e4d-b5d5fbb2b0fc"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/kicad/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

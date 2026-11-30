@@ -1,0 +1,908 @@
+(footprint "Module301"
+  (version 20261018)
+  (generator "pcbnew")
+  (locked yes)
+  (layer "F.Cu")
+  (descr "Raspberry Pi 5 Compute Module")
+  (tags "Raspberry Pi 5 Compute Module")
+  (property "Reference" "Module301"
+    (at 0 0 -180)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "10164227-1001A1RLF"
+    (at 63.269999 55.439997 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.amphenol-cs.com/product-series/bergstak-04mm.html"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "CM5 motherboard connector, 100-position 0.4 mm pitch receptacle"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Field4" "Amphenol"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field5" "10164227-1001A1RLF"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field6" "10164227-1001A1RLF"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field7" "Amphenol ICC"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Part Description" "	100 Position Connector Receptacle, Center Strip Contacts Surface Mount Gold"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC Part" "C6782225"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Availability" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Check_prices" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATA-RATE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATASHEET-URL" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description_1" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LED" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MF" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MOUNT" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MP" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PART-NUMBER" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "POE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PORTS" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Price" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "SnapEDA_Link" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "USB" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -2.309996 -32.9)
+    (end -2.309996 -10.1)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.309996 -10.1)
+    (end 1.39 -10.1)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 1.39 -32.9)
+    (end -2.309996 -32.9)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 1.39 -10.1)
+    (end 1.39 -32.9)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -1.859996 -31.9)
+    (end -1.859996 -32.9)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -1.859996 -11.1)
+    (end -1.859996 -10.1)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 0.94 -32.9)
+    (end -1.859996 -32.9)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 0.94 -31.9)
+    (end 0.94 -32.9)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 0.94 -11.1)
+    (end 0.94 -10.1)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 0.94 -10.1)
+    (end -1.859996 -10.1)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (pad "1" smd rect
+    (at -2.039996 -31.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_1")
+    (pintype "power_in"))
+  (pad "2" smd rect
+    (at 1.04 -31.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_2")
+    (pintype "power_in"))
+  (pad "3" smd rect
+    (at -2.039996 -30.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair3_P_3")
+    (pintype "passive"))
+  (pad "4" smd rect
+    (at 1.04 -30.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair1_P_4")
+    (pintype "passive"))
+  (pad "5" smd rect
+    (at -2.039996 -30.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair3_N_5")
+    (pintype "passive"))
+  (pad "6" smd rect
+    (at 1.04 -30.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair1_N_6")
+    (pintype "passive"))
+  (pad "7" smd rect
+    (at -2.039996 -30.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_7")
+    (pintype "power_in"))
+  (pad "8" smd rect
+    (at 1.04 -30.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_8")
+    (pintype "power_in"))
+  (pad "9" smd rect
+    (at -2.039996 -29.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair2_N_9")
+    (pintype "passive"))
+  (pad "10" smd rect
+    (at 1.04 -29.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair0_N_10")
+    (pintype "passive"))
+  (pad "11" smd rect
+    (at -2.039996 -29.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair2_P_11")
+    (pintype "passive"))
+  (pad "12" smd rect
+    (at 1.04 -29.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_Pair0_P_12")
+    (pintype "passive"))
+  (pad "13" smd rect
+    (at -2.039996 -28.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_13")
+    (pintype "power_in"))
+  (pad "14" smd rect
+    (at 1.04 -28.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_14")
+    (pintype "power_in"))
+  (pad "15" smd rect
+    (at -2.039996 -28.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_nLED3(3.3v)_15")
+    (pintype "output"))
+  (pad "16" smd rect
+    (at 1.04 -28.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "FAN_TACHO_16")
+    (pintype "passive"))
+  (pad "17" smd rect
+    (at -2.039996 -28.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_nLED2(3.3v)_17")
+    (pintype "output"))
+  (pad "18" smd rect
+    (at 1.04 -28.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "Ethernet_SYNC_OUT(3.3v)_18")
+    (pintype "input+no_connect"))
+  (pad "19" smd rect
+    (at -2.039996 -27.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "FAN_PWM_19")
+    (pintype "output"))
+  (pad "20" smd rect
+    (at 1.04 -27.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "EEPROM_nWP_20")
+    (pintype "passive"))
+  (pad "21" smd rect
+    (at -2.039996 -27.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "LED_nACT_21")
+    (pintype "open_collector"))
+  (pad "22" smd rect
+    (at 1.04 -27.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_22")
+    (pintype "power_in"))
+  (pad "23" smd rect
+    (at -2.039996 -26.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_23")
+    (pintype "power_in"))
+  (pad "24" smd rect
+    (at 1.04 -26.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO26_24")
+    (pintype "passive"))
+  (pad "25" smd rect
+    (at -2.039996 -26.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO21_25")
+    (pintype "passive"))
+  (pad "26" smd rect
+    (at 1.04 -26.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO19_26")
+    (pintype "passive"))
+  (pad "27" smd rect
+    (at -2.039996 -26.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO20_27")
+    (pintype "passive"))
+  (pad "28" smd rect
+    (at 1.04 -26.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO13_28")
+    (pintype "passive"))
+  (pad "29" smd rect
+    (at -2.039996 -25.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO16_29")
+    (pintype "passive"))
+  (pad "30" smd rect
+    (at 1.04 -25.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO6_30")
+    (pintype "passive"))
+  (pad "31" smd rect
+    (at -2.039996 -25.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO12_31")
+    (pintype "passive"))
+  (pad "32" smd rect
+    (at 1.04 -25.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_32")
+    (pintype "power_in"))
+  (pad "33" smd rect
+    (at -2.039996 -24.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_33")
+    (pintype "power_in"))
+  (pad "34" smd rect
+    (at 1.04 -24.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO5_34")
+    (pintype "passive"))
+  (pad "35" smd rect
+    (at -2.039996 -24.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "ID_SC_35")
+    (pintype "passive"))
+  (pad "36" smd rect
+    (at 1.04 -24.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "ID_SD_36")
+    (pintype "passive"))
+  (pad "37" smd rect
+    (at -2.039996 -24.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO7_37")
+    (pintype "passive"))
+  (pad "38" smd rect
+    (at 1.04 -24.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO11_38")
+    (pintype "passive"))
+  (pad "39" smd rect
+    (at -2.039996 -23.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO8_39")
+    (pintype "passive"))
+  (pad "40" smd rect
+    (at 1.04 -23.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO9_40")
+    (pintype "passive"))
+  (pad "41" smd rect
+    (at -2.039996 -23.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO25_41")
+    (pintype "passive"))
+  (pad "42" smd rect
+    (at 1.04 -23.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_42")
+    (pintype "power_in"))
+  (pad "43" smd rect
+    (at -2.039996 -22.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_43")
+    (pintype "power_in"))
+  (pad "44" smd rect
+    (at 1.04 -22.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO10_44")
+    (pintype "passive"))
+  (pad "45" smd rect
+    (at -2.039996 -22.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO24_45")
+    (pintype "passive"))
+  (pad "46" smd rect
+    (at 1.04 -22.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO22_46")
+    (pintype "passive"))
+  (pad "47" smd rect
+    (at -2.039996 -22.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO23_47")
+    (pintype "passive"))
+  (pad "48" smd rect
+    (at 1.04 -22.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO27_48")
+    (pintype "passive"))
+  (pad "49" smd rect
+    (at -2.039996 -21.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO18_49")
+    (pintype "passive"))
+  (pad "50" smd rect
+    (at 1.04 -21.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO17_50")
+    (pintype "passive"))
+  (pad "51" smd rect
+    (at -2.039996 -21.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO15_51")
+    (pintype "passive"))
+  (pad "52" smd rect
+    (at 1.04 -21.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_52")
+    (pintype "power_in"))
+  (pad "53" smd rect
+    (at -2.039996 -20.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_53")
+    (pintype "power_in"))
+  (pad "54" smd rect
+    (at 1.04 -20.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO4_54")
+    (pintype "passive"))
+  (pad "55" smd rect
+    (at -2.039996 -20.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO14_55")
+    (pintype "passive"))
+  (pad "56" smd rect
+    (at 1.04 -20.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO3_56")
+    (pintype "passive"))
+  (pad "57" smd rect
+    (at -2.039996 -20.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_CLK_57")
+    (pintype "passive"))
+  (pad "58" smd rect
+    (at 1.04 -20.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO2_58")
+    (pintype "passive"))
+  (pad "59" smd rect
+    (at -2.039996 -19.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_59")
+    (pintype "power_in"))
+  (pad "60" smd rect
+    (at 1.04 -19.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_60")
+    (pintype "power_in"))
+  (pad "61" smd rect
+    (at -2.039996 -19.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT3_61")
+    (pintype "passive"))
+  (pad "62" smd rect
+    (at 1.04 -19.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_CMD_62")
+    (pintype "passive"))
+  (pad "63" smd rect
+    (at -2.039996 -18.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT0_63")
+    (pintype "passive"))
+  (pad "64" smd rect
+    (at 1.04 -18.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT5_64")
+    (pintype "passive+no_connect"))
+  (pad "65" smd rect
+    (at -2.039996 -18.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_65")
+    (pintype "power_in"))
+  (pad "66" smd rect
+    (at 1.04 -18.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_66")
+    (pintype "power_in"))
+  (pad "67" smd rect
+    (at -2.039996 -18.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT1_67")
+    (pintype "passive"))
+  (pad "68" smd rect
+    (at 1.04 -18.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT4_68")
+    (pintype "passive+no_connect"))
+  (pad "69" smd rect
+    (at -2.039996 -17.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT2_69")
+    (pintype "passive"))
+  (pad "70" smd rect
+    (at 1.04 -17.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT7_70")
+    (pintype "passive+no_connect"))
+  (pad "71" smd rect
+    (at -2.039996 -17.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_71")
+    (pintype "power_in"))
+  (pad "72" smd rect
+    (at 1.04 -17.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_DAT6_72")
+    (pintype "passive+no_connect"))
+  (pad "73" smd rect
+    (at -2.039996 -16.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_VDD_Override_73")
+    (pintype "input+no_connect"))
+  (pad "74" smd rect
+    (at 1.04 -16.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_74")
+    (pintype "power_in"))
+  (pad "75" smd rect
+    (at -2.039996 -16.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SD_PWR_ON_75")
+    (pintype "output"))
+  (pad "76" smd rect
+    (at 1.04 -16.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "VBAT_76")
+    (pintype "passive+no_connect"))
+  (pad "77" smd rect
+    (at -2.039996 -16.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+5v_(Input)_77")
+    (pintype "power_in"))
+  (pad "78" smd rect
+    (at 1.04 -16.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GPIO_VREF(1.8v/3.3v_Input)_78")
+    (pintype "power_in"))
+  (pad "79" smd rect
+    (at -2.039996 -15.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+5v_(Input)_79")
+    (pintype "power_in"))
+  (pad "80" smd rect
+    (at 1.04 -15.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SCL0_80")
+    (pintype "passive"))
+  (pad "81" smd rect
+    (at -2.039996 -15.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+5v_(Input)_81")
+    (pintype "power_in"))
+  (pad "82" smd rect
+    (at 1.04 -15.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SDA0_82")
+    (pintype "passive"))
+  (pad "83" smd rect
+    (at -2.039996 -14.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+5v_(Input)_83")
+    (pintype "power_in"))
+  (pad "84" smd rect
+    (at 1.04 -14.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+3.3v_(Output)_84")
+    (pintype "power_out"))
+  (pad "85" smd rect
+    (at -2.039996 -14.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+5v_(Input)_85")
+    (pintype "power_in"))
+  (pad "86" smd rect
+    (at 1.04 -14.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+3.3v_(Output)_86")
+    (pintype "passive"))
+  (pad "87" smd rect
+    (at -2.039996 -14.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+5v_(Input)_87")
+    (pintype "power_in"))
+  (pad "88" smd rect
+    (at 1.04 -14.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+1.8v_(Output)_88")
+    (pintype "power_out"))
+  (pad "89" smd rect
+    (at -2.039996 -13.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "WiFi_nDisable_89")
+    (pintype "input+no_connect"))
+  (pad "90" smd rect
+    (at 1.04 -13.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "+1.8v_(Output)_90")
+    (pintype "passive"))
+  (pad "91" smd rect
+    (at -2.039996 -13.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "BT_nDisable_91")
+    (pintype "input+no_connect"))
+  (pad "92" smd rect
+    (at 1.04 -13.3 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PWR_BUT_92")
+    (pintype "passive"))
+  (pad "93" smd rect
+    (at -2.039996 -12.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "nRPIBOOT_93")
+    (pintype "passive"))
+  (pad "94" smd rect
+    (at 1.04 -12.9 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CC1_94")
+    (pintype "passive"))
+  (pad "95" smd rect
+    (at -2.039996 -12.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "LED_nPWR_95")
+    (pintype "output"))
+  (pad "96" smd rect
+    (at 1.04 -12.5 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CC2_96")
+    (pintype "passive"))
+  (pad "97" smd rect
+    (at -2.039996 -12.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CAM_GPIO0_97")
+    (pintype "passive"))
+  (pad "98" smd rect
+    (at 1.04 -12.1 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_98")
+    (pintype "power_in"))
+  (pad "99" smd rect
+    (at -2.039996 -11.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PMIC_ENABLE_99")
+    (pintype "passive"))
+  (pad "100" smd rect
+    (at 1.04 -11.7 -90)
+    (size 0.2 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CAM_GPIO1_100")
+    (pintype "passive"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/B2_MODELS.3dshapes/10164227-1001a1rlf.stp"
+    (offset
+      (xyz -0.5 21.5 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 90))))

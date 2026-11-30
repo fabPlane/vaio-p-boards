@@ -1,0 +1,212 @@
+(footprint "C18_Y101"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "SMD Crystal SERIES SMD3225/4 http://www.txccrystal.com/images/pdf/7m-accuracy.pdf, 3.2x2.5mm^2 package")
+  (tags "SMD SMT crystal")
+  (property "Reference" "C18_Y101"
+    (at -2.7 0 0)
+    (layer "F.Fab")
+    (uuid "16a07359-8526-437f-9a32-4f88b8279e92")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "ABM8-272-T3"
+    (at 0.1 2.45 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "fd1d9f1b-2884-4424-a739-0281ec14b045")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.lcsc.com/datasheet/C20625731.pdf"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "66486531-6e00-49c0-83e3-1cd9b3b8ac46")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "Four pin crystal, GND on pins 2 and 4"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "a648d60f-306a-44a8-b17f-d5bce0176617")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "LCSC" "C20625731"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "2ff815aa-06a1-4bfe-8854-697cb7b4b559")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "MPN" "ABM8-272-T3"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "ce51918a-0ce3-4ce4-b53e-150ddb2c5ffc")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "Abracon LLC"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "8020787d-f6b3-48e8-9de7-0953e09e60e1")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "SMD3225-4P"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d43f917f-3b6b-4668-97e9-d13a09fbf2e7")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property ki_fp_filters "Crystal*")
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -2 -1.65)
+    (end -2 1.65)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "ad579549-5de3-487b-b0b1-b58c4a0ec509"))
+  (fp_line
+    (start -2 1.65)
+    (end 2 1.65)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "07e3db7e-8e45-4173-ac8e-7eaa38f21f4a"))
+  (fp_line
+    (start -2.1 -1.7)
+    (end -2.1 1.7)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "f3bc4e1f-8936-456c-9773-60c8f314a92f"))
+  (fp_line
+    (start -2.1 1.7)
+    (end 2.1 1.7)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "e1e512da-f16a-4b59-8991-4b576f3b9783"))
+  (fp_line
+    (start 2.1 -1.7)
+    (end -2.1 -1.7)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "55f850ea-9d04-479a-b8ab-e87a6a4615cb"))
+  (fp_line
+    (start 2.1 1.7)
+    (end 2.1 -1.7)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "45f48f47-c600-4f14-be3a-a555333ece83"))
+  (fp_line
+    (start -1.6 -1.25)
+    (end -1.6 1.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "3dc6517d-2437-4209-8c22-8d9c8f29c7f8"))
+  (fp_line
+    (start -1.6 0.25)
+    (end -0.6 1.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "e529b834-4bb1-4f39-8276-575f6190dd04"))
+  (fp_line
+    (start -1.6 1.25)
+    (end 1.6 1.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "cd0e1094-fe0d-4174-b337-1acdebeb36c3"))
+  (fp_line
+    (start 1.6 -1.25)
+    (end -1.6 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "d74255a2-c5ae-4ed9-bd71-57d2e381078f"))
+  (fp_line
+    (start 1.6 1.25)
+    (end 1.6 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "991f4564-4875-453a-b210-5e447f51c373"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "0427b171-a907-4f28-b19a-c8bed39a0e62")
+    (effects
+      (font
+        (size 0.7 0.7)
+        (thickness 0.105))))
+  (pad "1" smd rect
+    (at -1.1 0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "6f5c3ba7-27d9-499b-87fb-7be1beb5be50"))
+  (pad "2" smd rect
+    (at 1.1 0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "52020535-f818-4cb9-a5d3-cdcf6380d4d3"))
+  (pad "3" smd rect
+    (at 1.1 -0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "b03fa197-59aa-413a-90d1-119bae1e9079"))
+  (pad "4" smd rect
+    (at -1.1 -0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "77cac6b4-8c29-4440-90fd-05efabe4a5cf"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/kicad/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

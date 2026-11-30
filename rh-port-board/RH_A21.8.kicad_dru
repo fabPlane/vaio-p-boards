@@ -1,0 +1,9 @@
+(version 1)
+
+# The official C456013 footprint places each locating NPTH 0.1555 mm from its
+# adjacent shell tab.  Preserve the manufacturer's geometry and scope the
+# exception to the two identical connectors instead of weakening the
+# board-wide constraint.
+(rule "TYPE-C 24P QCHT manufacturer hole clearance"
+    (condition "A.Reference == 'J5' || B.Reference == 'J5' || A.Reference == 'J8' || B.Reference == 'J8'")
+    (constraint hole_clearance (min 0.15mm)))

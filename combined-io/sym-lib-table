@@ -1,0 +1,14 @@
+(sym_lib_table
+  (version 7)
+  (lib
+    (name "OriginalSymbols")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/OriginalSymbols.kicad_sym")
+    (options "")
+    (descr "Exact original embedded symbol geometry and pins; source libraries renamed for portability"))
+  (lib
+    (name "C6Integration")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/C6Integration.kicad_sym")
+    (options "")
+    (descr "C6 pin-bound integration parts")))

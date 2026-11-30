@@ -1,0 +1,1501 @@
+(kicad_sch
+  (version 20260830)
+  (generator "eeschema")
+  (generator_version "10.99")
+  (uuid "c95ffdc1-d08d-4963-a827-b7013670abf8")
+  (paper "A4")
+  (lib_symbols
+    (symbol "CM5R1_usb_microsd:power__PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "power__PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "power__PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no))
+    (symbol "CM5R1_USB:Transistor_FET__2N7002"
+    (pin_names
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (duplicate_pin_numbers_are_jumpers no)
+    (property "Reference" "Q"
+      (at 5.08 1.905 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2N7002"
+      (at 5.08 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 5.08 -1.905 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)))
+    (property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+      (at 5.08 -3.81 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "N-Channel Switching MOSFET"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_fp_filters" "SOT?23*"
+      (at 0 0 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (hide yes)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol "Transistor_FET__2N7002_0_1"
+      (polyline
+        (pts
+          (xy -239.796 96.605))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -239.796 94.7))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -239.288 96.986))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -239.288 95.208))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -239.288 93.43))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -239.288 92.922)
+          (xy -236.748 92.922))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -239.034 94.7)
+          (xy -238.018 95.081))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (circle
+        (center -238.399 94.7)
+        (radius 2.794)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -237.51 97.24))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center -237.51 96.478)
+        (radius 0.254)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (circle
+        (center -237.51 92.922)
+        (radius 0.254)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (polyline
+        (pts
+          (xy -237.51 92.16))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -237.129 95.081))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -236.748 95.081)
+          (xy -237.129 94.446))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Transistor_FET__2N7002_1_1"
+      (pin input line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "G"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "D"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+    (symbol "CM5R1_usb_sequence:UEN1"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TPS22919DCKR"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:UEN1"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22919.pdf"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "UEN1_0_1"
+        (rectangle
+          (start -5.08 5.08)
+          (end 5.08 -5.08)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "UEN1_1_1"
+        (pin power_in line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "IN"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin power_in line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "ON"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "3"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin no_connect line
+          (at 7.62 -2.54 180)
+          (length 2.54)
+          (name "NC"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "4"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "QOD"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "5"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin power_out line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name "OUT"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "6"
+            (effects
+              (font
+                (size 1 1))))))
+      (pin_names
+        (offset .508)))
+    (symbol "CM5R1_usb_sequence:UEN2"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TPS389001DSER"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:UEN2"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "UEN2_0_1"
+        (rectangle
+          (start -5.08 5.08)
+          (end 5.08 -5.08)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "UEN2_1_1"
+        (pin input line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "SENSE"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin power_in line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin input line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "MR"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "3"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin power_in line
+          (at 7.62 -2.54 180)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "4"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "CT"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "5"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin open_collector line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name "RESET"
+            (effects
+              (font
+                (size .8 .8))))
+          (number "6"
+            (effects
+              (font
+                (size 1 1))))))
+      (pin_names
+        (offset .508)))
+    (symbol "CM5R1_usb_sequence:R715"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:R715"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "R715_0_1"
+        (rectangle
+          (start -1.016 2.54)
+          (end 1.016 -2.54)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R715_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))))
+    (symbol "CM5R1_usb_sequence:R716"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "3k 0.1% 10ppm"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:R716"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "R716_0_1"
+        (rectangle
+          (start -1.016 2.54)
+          (end 1.016 -2.54)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R716_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))))
+    (symbol "CM5R1_usb_sequence:R717"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1k 0.1% 10ppm"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:R717"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "R717_0_1"
+        (rectangle
+          (start -1.016 2.54)
+          (end 1.016 -2.54)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R717_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))))
+    (symbol "CM5R1_usb_sequence:C717"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10nF 5% 50V C0G"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:C717"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C717_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -1.016)
+            (xy 2.032 -1.016))
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 1.016)
+            (xy 2.032 1.016))
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C717_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))))
+    (symbol "CM5R1_usb_sequence:RSEQ1"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "39k"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:RSEQ1"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "RSEQ1_0_1"
+        (rectangle
+          (start -1.016 2.54)
+          (end 1.016 -2.54)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "RSEQ1_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))))
+    (symbol "CM5R1_usb_sequence:CSEQ1"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:CSEQ1"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "CSEQ1_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -1.016)
+            (xy 2.032 -1.016))
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 1.016)
+            (xy 2.032 1.016))
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "CSEQ1_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1)))))))
+    (symbol "CM5R1_usb_sequence:CSEQ2"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1uF 16V X7R"
+        (at 0 -8 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "CM5_REV1:CSEQ2"
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "CSEQ2_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -1.016)
+            (xy 2.032 -1.016))
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 1.016)
+            (xy 2.032 1.016))
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "CSEQ2_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1 1))))
+          (number "2"
+            (effects
+              (font
+                (size 1 1))))))))
+
+
+
+  (no_connect
+    (at 67.31 62.23)
+    (uuid "212c6f94-108a-49c0-b225-5d67bca0e45b"))
+
+
+
+
+
+
+
+
+
+
+  (global_label "USB3_3V3"
+    (shape passive)
+    (at 44.45 88.9 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "92d3a96b-0c5d-4488-8409-5529d1deb3dd"))
+  (global_label "+3V3_PI"
+    (shape passive)
+    (at 44.45 101.6 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "d26b783a-5877-4e4f-918d-a53d8ba7a57d"))
+  (symbol
+    (lib_id "CM5R1_usb_sequence:R715")
+    (at 44.45 95.25 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6b69213a-6fa8-45ef-a31d-be25ed4f218d")
+    (property "Reference" "R715"
+      (at 48.260000000000005 92.71 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Value" "0R"
+      (at 48.260000000000005 97.79 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Footprint" "CM5_REV1:R715"
+      (at 49.53 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Datasheet" ""
+      (at 49.53 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "MPN" "0402WGF0000TCE"
+      (at 49.53 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Manufacturer" "UNI-ROYAL"
+      (at 49.53 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "LCSC" "C17168"
+      (at 44.45 95.25 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "12e8e7a1-a61d-4e1f-9594-4f480e2bf3c8"))
+    (pin "2"
+      (uuid "282cc123-c562-485a-971b-5f17dbca0a76"))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9f4499bc-5c98-4a03-bb88-0c6c5154c7f3"
+          (reference "R715")
+          (unit 1)))))
+  (global_label "USB3_EN_DELAY"
+    (shape passive)
+    (at 85.09 88.9 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "7cf9e435-d219-42a1-94f3-bdde78c9e5a7"))
+  (global_label "USB3_3V3"
+    (shape passive)
+    (at 85.09 101.6 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "d10259b7-2cae-4001-8635-315a5997c65a"))
+  (symbol
+    (lib_id "CM5R1_usb_sequence:R716")
+    (at 85.09 95.25 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a16bf838-b25a-4170-9056-3b3058e24a59")
+    (property "Reference" "R716"
+      (at 88.9 92.71 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Value" "330k"
+      (at 88.9 97.79 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Footprint" "CM5_REV1:R716"
+      (at 88.9 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Datasheet" ""
+      (at 88.9 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "MPN" "RC0402FR-07330KL"
+      (at 88.9 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Manufacturer" "YAGEO"
+      (at 88.9 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "LCSC" "C138006"
+      (at 85.09 95.25 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "d7e7c254-215f-4b12-83d7-56c2a3c07555"))
+    (pin "2"
+      (uuid "fb6407b8-bf49-47a8-9e6c-8b0a4e0f03ff"))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9f4499bc-5c98-4a03-bb88-0c6c5154c7f3"
+          (reference "R716")
+          (unit 1)))))
+  (global_label "USB3_EN_N"
+    (shape passive)
+    (at 124.46 88.9 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "97d96bc3-8c49-42de-bbc4-c228c80d767c"))
+  (global_label "+5V"
+    (shape passive)
+    (at 124.46 101.6 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "145fed5f-3707-4625-969e-d77e85b94cfd"))
+  (symbol
+    (lib_id "CM5R1_usb_sequence:R717")
+    (at 124.46 95.25 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b8ea246c-7f6a-4e11-bbf6-21c51a286374")
+    (property "Reference" "R717"
+      (at 128.26999999999998 92.71 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Value" "100k"
+      (at 128.26999999999998 97.79 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Footprint" "CM5_REV1:R717"
+      (at 129.54 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Datasheet" ""
+      (at 129.54 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 129.54 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Manufacturer" "UNI-ROYAL"
+      (at 129.54 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "LCSC" "C25741"
+      (at 124.46 95.25 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "b871fd28-414d-43e1-b424-73b12a9c600e"))
+    (pin "2"
+      (uuid "43091af7-dfe4-435e-986a-c0ee7739a226"))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9f4499bc-5c98-4a03-bb88-0c6c5154c7f3"
+          (reference "R717")
+          (unit 1)))))
+  (global_label "USB3_EN_DELAY"
+    (shape passive)
+    (at 165.1 88.9 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "f5c5e71c-5fcb-45da-8cb7-1bf824c9ad02"))
+  (global_label "GND"
+    (shape passive)
+    (at 165.1 101.6 180)
+    (effects
+      (font
+        (size 1 1))
+      (justify right))
+    (uuid "c4c0cac8-6d54-47a7-acab-e93e6829e6f1"))
+  (symbol
+    (lib_id "CM5R1_usb_sequence:C717")
+    (at 165.1 95.25 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cfa4bc6c-2f08-4c1d-aaaf-e545932e8fcd")
+    (property "Reference" "C717"
+      (at 168.91 92.71 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Value" "100nF 50V X7R 0805"
+      (at 168.91 97.79 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Footprint" "CM5_REV1:C717"
+      (at 168.91 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Datasheet" ""
+      (at 168.91 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "MPN" "0805B104K500CT"
+      (at 168.91 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Manufacturer" "Walsin"
+      (at 168.91 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "LCSC" "C83055"
+      (at 165.1 95.25 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "524bcbf9-e541-4bd6-8c95-31450a8c5651"))
+    (pin "2"
+      (uuid "be43694f-532f-4ecb-8d3d-c4dc5fc9e0af"))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9f4499bc-5c98-4a03-bb88-0c6c5154c7f3"
+          (reference "C717")
+          (unit 1)))))
+
+
+
+
+
+
+
+
+
+  (text "U704 ENn_CC is tied LOW. Qualify +5V before enabling VCC33.\n10nF CT: at least 8ms qualification delay; 5V must precede VCC33 by >=2ms.\nTPS22919 QOD pin 5 ties to OUT pin 6. No bootstrap from eMMC required."
+    (at 100 165 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "48654042-6323-4a66-b094-7a6bcc33486b"))
+  (wire
+    (pts
+      (xy 44.45 91.44)
+      (xy 44.45 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a723a6d4-f3bb-4297-84ab-ddd1a37cbb4e"))
+  (wire
+    (pts
+      (xy 44.45 99.06)
+      (xy 44.45 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2fb015e4-a639-4141-82f3-69110ee5c684"))
+  (wire
+    (pts
+      (xy 85.09 91.44)
+      (xy 85.09 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87ba9ae2-c4c1-488f-a552-154f0af172b5"))
+  (wire
+    (pts
+      (xy 85.09 99.06)
+      (xy 85.09 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2c481c8b-0d7b-48de-b5df-b080c6c4c89f"))
+  (wire
+    (pts
+      (xy 124.46 91.44)
+      (xy 124.46 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "84de7c1c-1e88-49f2-9764-299a76a8d730"))
+  (wire
+    (pts
+      (xy 124.46 99.06)
+      (xy 124.46 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2fb37dee-502c-42a1-a4a5-e78aed81946d"))
+  (wire
+    (pts
+      (xy 165.1 91.44)
+      (xy 165.1 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f29d0630-cbb7-42c9-a8e7-0ba599900247"))
+  (wire
+    (pts
+      (xy 165.1 99.06)
+      (xy 165.1 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ca37fb0e-718a-41d4-a07d-7c746aa2df0e"))
+
+
+
+
+
+
+  (symbol
+    (lib_id "CM5R1_USB:Transistor_FET__2N7002")
+    (at 25.4 190.4 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cdafad86-26a0-4535-8b54-89c30c1ba61f")
+    (property "Reference" "Q701"
+      (at 29.21 187.86 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Value" "2N7002"
+      (at 29.21 192.94 0)
+      (effects
+        (font
+          (size 1 1))
+        (justify left)))
+    (property "Footprint" "CM5_REV1:Q701"
+      (at 29.21 196.75 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Datasheet" ""
+      (at 29.21 196.75 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "MPN" "2N7002"
+      (at 29.21 196.75 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Manufacturer" "JSCJ"
+      (at 29.21 196.75 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (property "LCSC" "C8545"
+      (at 25.4 190.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "a30a4ade-d59b-4bbe-b921-9dc2f019be6b"))
+    (pin "2"
+      (uuid "77aa7ee5-3e14-4547-bc9e-c68f8fb048d9"))
+    (pin "3"
+      (uuid "112adcc7-b299-4487-aad0-3abb07dfbfb7"))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9f4499bc-5c98-4a03-bb88-0c6c5154c7f3"
+          (reference "Q701")
+          (unit 1)))))
+  (global_label "USB3_EN_DELAY"
+    (shape passive)
+    (at 20.32 190.4 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "e368a669-5ef1-4433-a552-eb220842ad6f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 20.32 190.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "GND"
+    (shape passive)
+    (at 27.94 195.48 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "f5ed2500-02bb-414e-9aa4-7ae3fc00865b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 27.94 195.48 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "USB3_EN_N"
+    (shape passive)
+    (at 27.94 185.32 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "e9c21716-abde-4e3b-9f14-31eac0825a7d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 27.94 185.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:power__PWR_FLAG")
+    (at 50.8 222.15 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fb8ffdc6-73f5-449f-9573-b87af6266178")
+    (property "Reference" "#FLG_SEQ1"
+      (at 57.15 220.88 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "PWR_FLAG"
+      (at 57.15 223.42 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 50.8 222.15 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9f4499bc-5c98-4a03-bb88-0c6c5154c7f3"
+          (reference "#FLG_SEQ1")
+          (unit 1))))
+    (pin "1"
+      (uuid "fcdcb684-3f41-4ea9-b6fa-b5ab851c9e54")))
+  (global_label "USB3_3V3"
+    (shape passive)
+    (at 50.8 222.15 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "2b3a3003-aae0-4b69-8171-b2d272d52d59")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 50.8 222.15 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+)

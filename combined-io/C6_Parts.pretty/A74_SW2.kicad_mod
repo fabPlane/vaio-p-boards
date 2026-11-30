@@ -1,0 +1,259 @@
+(footprint "A74_SW2"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "C&K Components, PTS 810 Series, Microminiature SMT Top Actuated, http://www.ckswitches.com/media/1476/pts810.pdf")
+  (tags "SPST Button Switch")
+  (property "Reference" "A74_SW2"
+    (at 0 -2.6 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "dcecdd1b-cfc0-4067-a74c-d1131cd3ffba")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "FUNC"
+    (at 0 2.6 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "52ce6d45-0ea0-4c52-a957-ce9578b36458")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "4b496c8c-4307-4e6d-83ca-72e5299a852d")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "MCU function/shutdown button"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d17735d8-1ed0-47ac-a4c2-0677d53fa25e")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -2.2 -1.7)
+    (end -2.2 -1.58)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "00949507-5a94-4a97-905e-aea92a201d4a"))
+  (fp_line
+    (start -2.2 -0.57)
+    (end -2.2 0.57)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "2aaaee1f-0ed4-4182-a28e-2fa1e4d14c76"))
+  (fp_line
+    (start -2.2 1.58)
+    (end -2.2 1.7)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "0586f307-9a42-4f8e-b45b-bcb8a35db1c7"))
+  (fp_line
+    (start -2.2 1.7)
+    (end 2.2 1.7)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "2e52b7ff-d764-4acd-b959-942be89d69f4"))
+  (fp_line
+    (start 2.2 -1.7)
+    (end -2.2 -1.7)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "a5355226-8c2e-46a6-a692-125fda5d22b4"))
+  (fp_line
+    (start 2.2 -1.58)
+    (end 2.2 -1.7)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "71212004-978f-4fec-8ff9-5ca6bbc86c8e"))
+  (fp_line
+    (start 2.2 0.57)
+    (end 2.2 -0.57)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "f7f88cff-c60a-426e-84fd-ede8d4614e1d"))
+  (fp_line
+    (start 2.2 1.7)
+    (end 2.2 1.58)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "e4127b76-d908-45e7-b148-43041de11026"))
+  (fp_line
+    (start -2.85 -1.85)
+    (end 2.85 -1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "1bbaa3bf-75ca-4789-91ba-d93eb3340d2d"))
+  (fp_line
+    (start -2.85 1.85)
+    (end -2.85 -1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "53e505a3-b185-49ab-b56a-6341b3ef4522"))
+  (fp_line
+    (start 2.85 -1.85)
+    (end 2.85 1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "20b74407-fbb3-4c65-a509-249720fbfc84"))
+  (fp_line
+    (start 2.85 1.85)
+    (end -2.85 1.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "7f232485-13cd-411b-992b-21c1109c1568"))
+  (fp_line
+    (start -2.1 -1.6)
+    (end -2.1 1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "91766b87-c8f9-41a2-b74f-2753fa3be00c"))
+  (fp_line
+    (start -2.1 1.6)
+    (end 2.1 1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "10670575-e5f2-48b5-8771-fd191b2a5d38"))
+  (fp_line
+    (start -0.4 -1.1)
+    (end 0.4 -1.1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "0e6e50d9-6306-48d8-a86b-318457845a28"))
+  (fp_line
+    (start 0.4 1.1)
+    (end -0.4 1.1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "43d4f8fe-75d5-4c54-b697-01efa686ffbe"))
+  (fp_line
+    (start 2.1 -1.6)
+    (end -2.1 -1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "7473f6e5-a2cc-4831-89ee-8c7a26a2cfdc"))
+  (fp_line
+    (start 2.1 1.6)
+    (end 2.1 -1.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "4ec2017f-23c7-4917-9540-58510b03112b"))
+  (fp_arc
+    (start -0.4 1.1)
+    (mid -1.5 0)
+    (end -0.4 -1.1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "d84fdba1-a287-45fe-988f-64aed30189cc"))
+  (fp_arc
+    (start 0.4 -1.1)
+    (mid 1.5 0)
+    (end 0.4 1.1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (uuid "dfdc5ce4-0368-4fdb-8e6d-aeab615e1d90"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "03a0aa9c-0581-4866-9e68-327fdc2b1931")
+    (effects
+      (font
+        (size 0.6 0.6)
+        (thickness 0.09))))
+  (pad "1" smd rect
+    (at -2.075 -1.075 0)
+    (size 1.05 0.65)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "a1c7069e-0410-4de2-8dfe-2eee156435e6"))
+  (pad "1" smd rect
+    (at 2.075 -1.075 0)
+    (size 1.05 0.65)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "a3760bda-8679-4077-bae3-252e9841e2de"))
+  (pad "2" smd rect
+    (at -2.075 1.075 0)
+    (size 1.05 0.65)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "9c5cb85d-b95b-478d-8950-14ff6812b0ec"))
+  (pad "2" smd rect
+    (at 2.075 1.075 0)
+    (size 1.05 0.65)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (uuid "c31a5fda-172c-4c36-96a7-0ffe84423665"))
+  (embedded_fonts no)
+  (model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_PTS810.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0)))
+  (property "LCSC" "C221895"
+    (at 275.59 505.46 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab"))
+  (property "MPN" "PTS810SJG250SMTRLFS"
+    (at 275.59 505.46 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab")))

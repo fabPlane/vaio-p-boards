@@ -1,0 +1,248 @@
+(version 2)
+
+(rule "AP3441 manufacturer land-pattern internal clearance"
+	# Diodes' U-DFN2020-8 Type E recommended layout uses a 1.00 x 1.80 mm
+	# exposed-pad land with 0.15 mm nominal gap.  KiCad's verified stock
+	# footprint resolves to 0.125 mm after tolerances, still above the board's
+	# 0.09 mm fabrication minimum.  Scope the exception to U702's lands and
+	# their first escape necks; this is required for the stock 0.4 mm-pitch
+	# package and does not relax clearance elsewhere on the board.
+	(condition "A.Reference == 'U702' || B.Reference == 'U702'")
+	(constraint clearance (min 0.125mm))
+	(severity error)
+)
+
+(rule "HD3SS3220 manufacturer fine-pitch fanout clearance"
+	# TI's 30-pin 0.40 mm-pitch RNH package requires a local neck-down at
+	# U704.  Keep the 0.09 mm fabrication minimum only where copper touches
+	# this footprint; the rest of the board retains its stricter netclass
+	# clearance.  This is a scoped dimensional rule, not a DRC exclusion.
+	(condition "A.Reference == 'U704' || B.Reference == 'U704'")
+	(constraint clearance (min 0.09mm))
+	(severity error)
+)
+
+(rule "Molex 1054500101 manufacturer hole clearance"
+	# Minimum hole-to-copper clearance for the two bottom-mounted Molex 1054500101 receptacles. Scope is limited to J101 and USB701.
+	(condition "A.Reference == 'J101' || B.Reference == 'J101' || A.Reference == 'USB701' || B.Reference == 'USB701'")
+	(constraint hole_clearance (min 0.19mm))
+	(severity error)
+)
+
+(rule "Molex 1054500101 shell-stake edge clearance"
+	# A3.4 bottom-mounted Molex 1054500101 receptacles are flush with the left Edge.Cuts. Limit the reduced 0.20 mm copper-to-edge rule to their SH shell-stake pads only; measured layout clearance is 0.21 mm. This is a scoped mechanical rule, not a DRC exclusion.
+	(condition "((A.Reference == 'J101' || A.Reference == 'USB701') && A.Pad_Number == 'SH') || ((B.Reference == 'J101' || B.Reference == 'USB701') && B.Pad_Number == 'SH')")
+	(constraint edge_clearance (min 0.2mm))
+	(severity error)
+)
+
+(rule "Hirose FH12 HDMI FFC land-pattern clearance"
+	# Hirose's 0.50 mm-pitch FH12 footprint has 0.20 mm copper between adjacent 0.30 mm lands. Keep this manufacturer-scoped rule at error severity.
+	(condition "A.Reference == 'J501' || B.Reference == 'J501'")
+	(constraint clearance (min 0.20mm))
+	(severity error)
+)
+
+(rule "Hirose FH41 edge-mount shell-pad overhang"
+	# Hirose's shell lands intentionally extend 0.24 mm beyond Edge.Cuts when the connector body is flush. This remains an error-severity dimensional rule and applies only to shell pads 41-50.
+	(condition "(A.Reference == 'JDISP1' && A.Pad_Number >= '41' && A.Pad_Number <= '50') || (B.Reference == 'JDISP1' && B.Pad_Number >= '41' && B.Pad_Number <= '50')")
+	(constraint edge_clearance (min -0.25mm))
+	(severity error)
+)
+
+(rule "HD3SS3220 pad-to-neck manufacturing clearance"
+	# Evaluate last so this package-specific constraint takes priority over the
+	# board's generic netclass clearance for the first fanout neck only.
+	(condition "(A.Type == 'track' && B.Reference == 'U704') || (B.Type == 'track' && A.Reference == 'U704')")
+	(constraint clearance (min 0.09mm))
+	(severity error)
+)
+
+(rule "HD3SS3220 adjacent pad fanout clearance"
+	(condition "(A.Net == 'USB3_VBUS_DET' && B.Net == 'USB3_PORT_STRAP') || (B.Net == 'USB3_VBUS_DET' && A.Net == 'USB3_PORT_STRAP')")
+	(constraint clearance (min 0.09mm))
+	(severity error)
+)
+
+(rule "B2.28 HDMI ESD and J501 local 100ohm fanout clearance"
+	# The 0.50 mm-pitch D401/D402-to-J501 fanout needs a 0.13 mm local
+	# minimum at these land patterns.  This applies only when one object is
+	# at J501/D401/D402 and one belongs to the 100ohm class; unrelated copper
+	# retains its 0.20 mm netclass clearance.  It is not a DRC exclusion.
+	(condition "(A.NetClass == '100ohm' || B.NetClass == '100ohm') && (A.Reference == 'J501' || A.Reference == 'D401' || A.Reference == 'D402' || B.Reference == 'J501' || B.Reference == 'D401' || B.Reference == 'D402')")
+	(constraint clearance (min 0.13mm))
+	(severity error)
+)
+
+(rule "SS_PCIE_90R_OUTER geometry" (layer outer) (condition "A.NetClass == 'SS_PCIE_90R_OUTER'") (constraint track_width (opt 0.147mm)) (constraint diff_pair_gap (opt 0.165mm)))
+(rule "SS_PCIE_90R_OUTER outer layers only" (layer inner) (condition "A.NetClass == 'SS_PCIE_90R_OUTER'") (constraint disallow track))
+(rule "SS_PCIE_90R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'SS_PCIE_90R_OUTER' && B.NetName == 'GND') || (B.Type == 'Track' && B.NetClass == 'SS_PCIE_90R_OUTER' && A.NetName == 'GND')") (constraint clearance (min 0.5mm)))
+(rule "SS_PCIE_90R_OUTER coupled members" (layer outer) (condition "A.NetClass == 'SS_PCIE_90R_OUTER' && (AB.isCoupledDiffPair() || (A.NetName == '/USB/USB3_C_RX1_P' && B.NetName == '/USB/USB3_C_RX1_N') || (A.NetName == '/USB/USB3_C_RX1_N' && B.NetName == '/USB/USB3_C_RX1_P') || (A.NetName == '/USB/USB3_C_RX2_P' && B.NetName == '/USB/USB3_C_RX2_N') || (A.NetName == '/USB/USB3_C_RX2_N' && B.NetName == '/USB/USB3_C_RX2_P') || (A.NetName == '/CM5/PCIE_PI.CLK_P' && B.NetName == '/CM5/PCIE_PI.CLK_N') || (A.NetName == '/CM5/PCIE_PI.CLK_N' && B.NetName == '/CM5/PCIE_PI.CLK_P') || (A.NetName == '/CM5/PCIE_PI.RX_P' && B.NetName == '/CM5/PCIE_PI.RX_N') || (A.NetName == '/CM5/PCIE_PI.RX_N' && B.NetName == '/CM5/PCIE_PI.RX_P') || (A.NetName == '/CM5/PCIE_PI.TX_P' && B.NetName == '/CM5/PCIE_PI.TX_N') || (A.NetName == '/CM5/PCIE_PI.TX_N' && B.NetName == '/CM5/PCIE_PI.TX_P') || (A.NetName == 'USB3-0-RX_P' && B.NetName == 'USB3-0-RX_N') || (A.NetName == 'USB3-0-RX_N' && B.NetName == 'USB3-0-RX_P') || (A.NetName == 'USB3-0-TX_P' && B.NetName == 'USB3-0-TX_N') || (A.NetName == 'USB3-0-TX_N' && B.NetName == 'USB3-0-TX_P') || (A.NetName == '/USB/USB3_C_TX1_P' && B.NetName == '/USB/USB3_C_TX1_N') || (A.NetName == '/USB/USB3_C_TX1_N' && B.NetName == '/USB/USB3_C_TX1_P') || (A.NetName == '/USB/USB3_C_TX2_P' && B.NetName == '/USB/USB3_C_TX2_N') || (A.NetName == '/USB/USB3_C_TX2_N' && B.NetName == '/USB/USB3_C_TX2_P'))") (constraint clearance (min 0.165mm)))
+
+(rule "USB2_90R_OUTER geometry" (layer outer) (condition "A.NetClass == 'USB2_90R_OUTER'") (constraint track_width (opt 0.14mm)) (constraint diff_pair_gap (opt 0.148mm)))
+(rule "USB2_90R_OUTER outer layers only" (layer inner) (condition "A.NetClass == 'USB2_90R_OUTER'") (constraint disallow track))
+(rule "USB2_90R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'USB2_90R_OUTER' && B.NetName == 'GND') || (B.Type == 'Track' && B.NetClass == 'USB2_90R_OUTER' && A.NetName == 'GND')") (constraint clearance (min 0.5mm)))
+(rule "USB2_90R_OUTER coupled members" (layer outer) (condition "A.NetClass == 'USB2_90R_OUTER' && (AB.isCoupledDiffPair() || (A.NetName == 'RECOVERY_CONN_DP' && B.NetName == 'RECOVERY_CONN_DM') || (A.NetName == 'RECOVERY_CONN_DM' && B.NetName == 'RECOVERY_CONN_DP') || (A.NetName == 'USB3-1-D_P' && B.NetName == 'USB3-1-D_N') || (A.NetName == 'USB3-1-D_N' && B.NetName == 'USB3-1-D_P') || (A.NetName == '/CM5/USB2P.D_P' && B.NetName == '/CM5/USB2P.D_N') || (A.NetName == '/CM5/USB2P.D_N' && B.NetName == '/CM5/USB2P.D_P') || (A.NetName == 'RECOVERY_DP' && B.NetName == 'RECOVERY_DM') || (A.NetName == 'RECOVERY_DM' && B.NetName == 'RECOVERY_DP') || (A.NetName == 'RD_UP_DP' && B.NetName == 'RD_UP_DM') || (A.NetName == 'RD_UP_DM' && B.NetName == 'RD_UP_DP'))") (constraint clearance (min 0.148mm)))
+
+(rule "HDMI_100R_OUTER geometry" (layer outer) (condition "A.NetClass == 'HDMI_100R_OUTER'") (constraint track_width (opt 0.127mm)) (constraint diff_pair_gap (opt 0.217mm)))
+(rule "HDMI_100R_OUTER outer layers only" (layer inner) (condition "A.NetClass == 'HDMI_100R_OUTER'") (constraint disallow track))
+(rule "HDMI_100R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'HDMI_100R_OUTER' && B.NetName == 'GND') || (B.Type == 'Track' && B.NetClass == 'HDMI_100R_OUTER' && A.NetName == 'GND')") (constraint clearance (min 0.5mm)))
+(rule "HDMI_100R_OUTER coupled members" (layer outer) (condition "A.NetClass == 'HDMI_100R_OUTER' && (AB.isCoupledDiffPair() || (A.NetName == '/CM5/HDMI_PI.D2_P' && B.NetName == '/CM5/HDMI_PI.D2_N') || (A.NetName == '/CM5/HDMI_PI.D2_N' && B.NetName == '/CM5/HDMI_PI.D2_P') || (A.NetName == '/CM5/HDMI_PI.D1_P' && B.NetName == '/CM5/HDMI_PI.D1_N') || (A.NetName == '/CM5/HDMI_PI.D1_N' && B.NetName == '/CM5/HDMI_PI.D1_P') || (A.NetName == '/CM5/HDMI_PI.D0_P' && B.NetName == '/CM5/HDMI_PI.D0_N') || (A.NetName == '/CM5/HDMI_PI.D0_N' && B.NetName == '/CM5/HDMI_PI.D0_P') || (A.NetName == '/CM5/HDMI_PI.CK_P' && B.NetName == '/CM5/HDMI_PI.CK_N') || (A.NetName == '/CM5/HDMI_PI.CK_N' && B.NetName == '/CM5/HDMI_PI.CK_P'))") (constraint clearance (min 0.217mm)))
+
+(rule "SE_50R_OUTER geometry" (layer outer) (condition "A.NetClass == 'SE_50R_OUTER'") (constraint track_width (opt 0.155mm)) )
+(rule "SE_50R_OUTER outer layers only" (layer inner) (condition "A.NetClass == 'SE_50R_OUTER'") (constraint disallow track))
+(rule "SE_50R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'SE_50R_OUTER' && B.NetName == 'GND') || (B.Type == 'Track' && B.NetClass == 'SE_50R_OUTER' && A.NetName == 'GND')") (constraint clearance (min 0.5mm)))
+
+(rule "RD_UP CM5 escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'RD_UP_DP' || A.NetName == 'RD_UP_DM') && A.intersectsArea('RD_UP CM5 escape') && B.NetName == 'GND') || ((B.NetName == 'RD_UP_DP' || B.NetName == 'RD_UP_DM') && B.intersectsArea('RD_UP CM5 escape') && A.NetName == 'GND')") (constraint clearance (min 0.2mm)))
+
+(rule "RD_UP reader escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'RD_UP_DP' || A.NetName == 'RD_UP_DM') && A.intersectsArea('RD_UP reader escape') && B.NetName == 'GND') || ((B.NetName == 'RD_UP_DP' || B.NetName == 'RD_UP_DM') && B.intersectsArea('RD_UP reader escape') && A.NetName == 'GND')") (constraint clearance (min 0.2mm)))
+
+(rule "RD_DOWN reader escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'USB3-1-D_P' || A.NetName == 'USB3-1-D_N') && A.intersectsArea('RD_DOWN reader escape') && B.NetName == 'GND') || ((B.NetName == 'USB3-1-D_P' || B.NetName == 'USB3-1-D_N') && B.intersectsArea('RD_DOWN reader escape') && A.NetName == 'GND')") (constraint clearance (min 0.2mm)))
+
+(rule "RD_DOWN FFC escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'USB3-1-D_P' || A.NetName == 'USB3-1-D_N') && A.intersectsArea('RD_DOWN FFC escape') && B.NetName == 'GND') || ((B.NetName == 'USB3-1-D_P' || B.NetName == 'USB3-1-D_N') && B.intersectsArea('RD_DOWN FFC escape') && A.NetName == 'GND')") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH M2 landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH M2 landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.148mm)))
+(rule "BENCH M2 landing F.Cu inherited coupled escape" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH M2 landing F.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.148mm)))
+
+(rule "BENCH M2 landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH M2 landing B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.148mm)))
+(rule "BENCH M2 landing B.Cu inherited coupled escape" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH M2 landing B.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.148mm)))
+
+(rule "BENCH CM5 landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH CM5 landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH CM5 landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH CM5 landing B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH USB701 landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB701 landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH USB701 landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB701 landing B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH USB ESD escape F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB ESD escape F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH USB ESD escape B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB ESD escape B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH U704 escape F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH U704 escape F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.09mm)))
+(rule "BENCH U704 escape F.Cu inherited coupled escape" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH U704 escape F.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.09mm)))
+
+(rule "BENCH U704 escape B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH U704 escape B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.09mm)))
+(rule "BENCH U704 escape B.Cu inherited coupled escape" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH U704 escape B.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.09mm)))
+
+(rule "BENCH HDMI FFC landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI FFC landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH HDMI FFC landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI FFC landing B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH HDMI array escape F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI array escape F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.13mm)))
+(rule "BENCH HDMI array escape F.Cu inherited coupled escape" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI array escape F.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.13mm)))
+
+(rule "BENCH HDMI array escape B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI array escape B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.13mm)))
+(rule "BENCH HDMI array escape B.Cu inherited coupled escape" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI array escape B.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.13mm)))
+
+(rule "BENCH HDMI D0 tuning F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI D0 tuning F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+(rule "BENCH HDMI D0 tuning F.Cu inherited coupled escape" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI D0 tuning F.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.2mm)))
+
+(rule "BENCH HDMI D0 tuning B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI D0 tuning B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+(rule "BENCH HDMI D0 tuning B.Cu inherited coupled escape" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI D0 tuning B.Cu') && AB.isCoupledDiffPair()") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY Module landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY Module landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY Module landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY Module landing In2.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY mux landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY mux landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY mux landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY mux landing In2.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY ESD landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY ESD landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY ESD landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY ESD landing In2.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY TypeC landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY TypeC landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "RECOVERY TypeC landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY TypeC landing In2.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "Recovery inner pair coupling" (condition "A.NetClass == 'USB2_90R_INNER' && B.NetClass == 'USB2_90R_INNER'") (constraint clearance (min 0.148mm)))
+(rule "Recovery inner distant ground" (layer In2.Cu) (condition "A.NetClass == 'USB2_90R_INNER' && !A.intersectsArea('RECOVERY mux landing In2.Cu') && !A.intersectsArea('RECOVERY ESD landing In2.Cu') && !A.intersectsArea('RECOVERY TypeC landing In2.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.5mm)))
+
+(rule "SD reader landing F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD reader landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "SD reader landing B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD reader landing B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "SD signal array left F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array left F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.13mm)))
+
+(rule "SD signal array left B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array left B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.13mm)))
+
+(rule "SD signal array right F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array right F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.13mm)))
+
+(rule "SD signal array right B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array right B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.13mm)))
+
+(rule "SD card landing F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD card landing F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "SD card landing B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD card landing B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "CM5 package fanout F.Cu local ground return" (layer F.Cu) (condition "(A.NetClass == 'USB2_90R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'HDMI_100R_OUTER') && A.intersectsArea('CM5 package fanout F.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "CM5 package fanout B.Cu local ground return" (layer B.Cu) (condition "(A.NetClass == 'USB2_90R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'HDMI_100R_OUTER') && A.intersectsArea('CM5 package fanout B.Cu') && B.NetName == 'GND'") (constraint clearance (min 0.2mm)))
+
+(rule "Recovery inner power plane clearance" (layer In2.Cu) (condition "(A.NetClass == 'USB2_90R_INNER' && B.NetName == '+5V') || (B.NetClass == 'USB2_90R_INNER' && A.NetName == '+5V')") (constraint clearance (min 0.5mm)))
+
+# Match distant coplanar power copper to the same reviewed local clearances as ground.
+(rule "Power coplanar SS_PCIE_90R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'SS_PCIE_90R_OUTER' && B.NetName == '+5V') || (B.Type == 'Track' && B.NetClass == 'SS_PCIE_90R_OUTER' && A.NetName == '+5V')") (constraint clearance (min 0.5mm)))
+(rule "Power coplanar USB2_90R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'USB2_90R_OUTER' && B.NetName == '+5V') || (B.Type == 'Track' && B.NetClass == 'USB2_90R_OUTER' && A.NetName == '+5V')") (constraint clearance (min 0.5mm)))
+(rule "Power coplanar HDMI_100R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'HDMI_100R_OUTER' && B.NetName == '+5V') || (B.Type == 'Track' && B.NetClass == 'HDMI_100R_OUTER' && A.NetName == '+5V')") (constraint clearance (min 0.5mm)))
+(rule "Power coplanar SE_50R_OUTER distant coplanar ground" (layer outer) (condition "(A.Type == 'Track' && A.NetClass == 'SE_50R_OUTER' && B.NetName == '+5V') || (B.Type == 'Track' && B.NetClass == 'SE_50R_OUTER' && A.NetName == '+5V')") (constraint clearance (min 0.5mm)))
+(rule "Power coplanar RD_UP CM5 escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'RD_UP_DP' || A.NetName == 'RD_UP_DM') && A.intersectsArea('RD_UP CM5 escape') && B.NetName == '+5V') || ((B.NetName == 'RD_UP_DP' || B.NetName == 'RD_UP_DM') && B.intersectsArea('RD_UP CM5 escape') && A.NetName == '+5V')") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RD_UP reader escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'RD_UP_DP' || A.NetName == 'RD_UP_DM') && A.intersectsArea('RD_UP reader escape') && B.NetName == '+5V') || ((B.NetName == 'RD_UP_DP' || B.NetName == 'RD_UP_DM') && B.intersectsArea('RD_UP reader escape') && A.NetName == '+5V')") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RD_DOWN reader escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'USB3-1-D_P' || A.NetName == 'USB3-1-D_N') && A.intersectsArea('RD_DOWN reader escape') && B.NetName == '+5V') || ((B.NetName == 'USB3-1-D_P' || B.NetName == 'USB3-1-D_N') && B.intersectsArea('RD_DOWN reader escape') && A.NetName == '+5V')") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RD_DOWN FFC escape reviewed package escape" (layer F.Cu) (condition "((A.NetName == 'USB3-1-D_P' || A.NetName == 'USB3-1-D_N') && A.intersectsArea('RD_DOWN FFC escape') && B.NetName == '+5V') || ((B.NetName == 'USB3-1-D_P' || B.NetName == 'USB3-1-D_N') && B.intersectsArea('RD_DOWN FFC escape') && A.NetName == '+5V')") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH M2 landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH M2 landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.148mm)))
+(rule "Power coplanar BENCH M2 landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH M2 landing B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.148mm)))
+(rule "Power coplanar BENCH CM5 landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH CM5 landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH CM5 landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH CM5 landing B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH USB701 landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB701 landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH USB701 landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB701 landing B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH USB ESD escape F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB ESD escape F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH USB ESD escape B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH USB ESD escape B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH U704 escape F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH U704 escape F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.09mm)))
+(rule "Power coplanar BENCH U704 escape B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH U704 escape B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.09mm)))
+(rule "Power coplanar BENCH HDMI FFC landing F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI FFC landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH HDMI FFC landing B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI FFC landing B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH HDMI array escape F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI array escape F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.13mm)))
+(rule "Power coplanar BENCH HDMI array escape B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI array escape B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.13mm)))
+(rule "Power coplanar BENCH HDMI D0 tuning F.Cu inherited endpoint ground clearance" (layer F.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI D0 tuning F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar BENCH HDMI D0 tuning B.Cu inherited endpoint ground clearance" (layer B.Cu) (condition "(A.NetClass == 'HDMI_100R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'USB2_90R_OUTER') && A.intersectsArea('BENCH HDMI D0 tuning B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY Module landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY Module landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY Module landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY Module landing In2.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY mux landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY mux landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY mux landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY mux landing In2.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY ESD landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY ESD landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY ESD landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY ESD landing In2.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY TypeC landing F.Cu ground fanout" (layer F.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY TypeC landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar RECOVERY TypeC landing In2.Cu ground fanout" (layer In2.Cu) (condition "(A.NetName == 'RECOVERY_CONN_DP' || A.NetName == 'RECOVERY_CONN_DM' || A.NetName == 'RECOVERY_DP' || A.NetName == 'RECOVERY_DM') && A.intersectsArea('RECOVERY TypeC landing In2.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar Recovery inner distant ground" (layer In2.Cu) (condition "A.NetClass == 'USB2_90R_INNER' && !A.intersectsArea('RECOVERY mux landing In2.Cu') && !A.intersectsArea('RECOVERY ESD landing In2.Cu') && !A.intersectsArea('RECOVERY TypeC landing In2.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.5mm)))
+(rule "Power coplanar SD reader landing F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD reader landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar SD reader landing B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD reader landing B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar SD signal array left F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array left F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.13mm)))
+(rule "Power coplanar SD signal array left B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array left B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.13mm)))
+(rule "Power coplanar SD signal array right F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array right F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.13mm)))
+(rule "Power coplanar SD signal array right B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD signal array right B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.13mm)))
+(rule "Power coplanar SD card landing F.Cu local ground return" (layer F.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD card landing F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar SD card landing B.Cu local ground return" (layer B.Cu) (condition "A.NetClass == 'SE_50R_OUTER' && A.intersectsArea('SD card landing B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar CM5 package fanout F.Cu local ground return" (layer F.Cu) (condition "(A.NetClass == 'USB2_90R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'HDMI_100R_OUTER') && A.intersectsArea('CM5 package fanout F.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+(rule "Power coplanar CM5 package fanout B.Cu local ground return" (layer B.Cu) (condition "(A.NetClass == 'USB2_90R_OUTER' || A.NetClass == 'SS_PCIE_90R_OUTER' || A.NetClass == 'HDMI_100R_OUTER') && A.intersectsArea('CM5 package fanout B.Cu') && B.NetName == '+5V'") (constraint clearance (min 0.2mm)))
+
+# J701 has explicit 0.102mm mask expansion; leave >=0.09mm mask-to-unrelated
+# outer pour plus 0.038mm nominal margin. Preserve connector copper lands.
+(rule "J701 outer pour soldermask setback"
+ (layer F.Cu)
+ (condition "(A.Reference == 'J701' && B.Type == 'Zone') || (B.Reference == 'J701' && A.Type == 'Zone')")
+ (constraint clearance (min 0.23mm)))
+
+# Keep the repaired USB701 component-hole clearance enforceable.
+(rule "USB701 inner component hole manufacturing clearance"
+ (condition "A.Reference == 'USB701' || B.Reference == 'USB701'")
+ (constraint hole_clearance (min 0.30mm)))
+
+# Give the U704 pad31 thermal barrels full component-PTH clearance too.
+# No classification waiver: retain original copper lands and filled/capped drills.
+(rule "U704 thermal barrel manufacturing clearance"
+ (condition "(A.Reference == 'U704' && A.Pad_Number == '31') || (B.Reference == 'U704' && B.Pad_Number == '31')")
+ (constraint hole_clearance (min 0.30mm)))
+
+(rule "J501 HOQO catalog pad-pair clearance" (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J501') && B.memberOfFootprint('J501')") (constraint clearance (min 0.2mm)))

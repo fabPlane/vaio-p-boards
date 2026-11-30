@@ -1,0 +1,235 @@
+(footprint "JPWR1"
+  (version 20261018)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "JST SH series connector, SM02B-SRSS-TB (http://www.jst-mfg.com/product/pdf/eng/eSH.pdf)")
+  (tags "connector JST SH horizontal")
+  (property "Reference" "JPWR1"
+    (at 0 -0.05 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "POWER SW JST-SH-2"
+    (at -45.349999 -90.219999 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "External momentary power-switch landing; pin 1 PWR_BUT, pin 2 GND"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property ki_fp_filters "Connector*:*_1x??_*")
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -2.9 0.469997)
+    (end -2.5 0.469997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.9 3.279999)
+    (end -2.9 0.469997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.5 0.469997)
+    (end -2.499999 -2.18)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.499999 -2.18)
+    (end -1.299997 -2.18)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -1.299997 -3.28)
+    (end 1.3 -3.279999)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -1.299997 -2.18)
+    (end -1.299997 -3.28)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -0.69 3.08)
+    (end -0.69 3.28)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -0.69 3.28)
+    (end -2.9 3.279999)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 0.689997 3.08)
+    (end -0.69 3.08)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 0.689997 3.28)
+    (end 0.689997 3.08)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 1.3 -3.279999)
+    (end 1.3 -2.179999)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 1.3 -2.179999)
+    (end 2.5 -2.179999)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.5 -2.179999)
+    (end 2.5 0.47)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.5 0.47)
+    (end 2.9 0.47)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.899999 3.28)
+    (end 0.689997 3.28)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.9 0.47)
+    (end 2.899999 3.28)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2 2.574999)
+    (end 1.999997 2.575)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -1.999999 -1.675)
+    (end -2 2.574999)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -1.999999 -1.675)
+    (end 2 -1.674997)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -0.999997 -1.675)
+    (end -0.499997 -0.967893)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -0.499997 -0.967893)
+    (end 0 -1.675)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 2 -1.674997)
+    (end 1.999997 2.575)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_text user "${REFERENCE}"
+    (at -45.349999 -94.2 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" smd roundrect
+    (at -0.499997 -2)
+    (size 0.6 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "Pin_1_1")
+    (pintype "passive"))
+  (pad "2" smd roundrect
+    (at 0.5 -2)
+    (size 0.6 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "Pin_2_2")
+    (pintype "passive"))
+  (pad "MP" smd roundrect
+    (at -1.8 1.874999)
+    (size 1.2 1.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.208333)
+    (pinfunction "MOUNT_MP")
+    (pintype "passive+no_connect"))
+  (pad "MP" smd roundrect
+    (at 1.799999 1.875)
+    (size 1.2 1.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.208333)
+    (pinfunction "MOUNT_MP")
+    (pintype "passive+no_connect"))
+  (embedded_fonts no))

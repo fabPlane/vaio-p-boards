@@ -1,0 +1,53 @@
+(footprint "FIT_HC"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (property "Reference" "FIT_HC"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (uuid "0f732da8-3c21-4c73-ba12-4ff52b624081")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Value" "OEM M2 clearance 2.3mm"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "e55399c5-2c45-4ab1-bf53-e92f15503013")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3d511819-9bd0-4637-ba44-9aefc14d0b4e")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "9bcc243b-0d4b-4be8-bec5-d3dccd6cc08b")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_circle
+    (center 0 0)
+    (end 2 0)
+    (stroke
+      (width 0.05)
+      (type default))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "6ecb6587-5f81-4335-b3bc-a377ba8d8aaa"))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 2.3 2.3)
+    (drill 2.3)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d434a13d-b417-4214-bae2-0d36650b9596"))
+  (embedded_fonts no))

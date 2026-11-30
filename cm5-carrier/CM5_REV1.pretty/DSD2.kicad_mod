@@ -1,0 +1,129 @@
+(footprint "DSD2"
+  (version 20261018)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (property "Reference" "DSD2"
+    (at 2.2 -1.3 -90)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "PUSB3F96X"
+    (at -242.25 -77.579999 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "LCSC Part" "C478121"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_circle
+    (center -1.02 0.509997)
+    (end -0.92 0.509997)
+    (stroke
+      (width 0.2)
+      (type solid))
+    (fill no)
+    (layer "Cmts.User"))
+  (fp_circle
+    (center -1.25 0.499997)
+    (end -1.22 0.499997)
+    (stroke
+      (width 0.06)
+      (type solid))
+    (fill no)
+    (layer "F.Fab"))
+  (fp_text user "${REFERENCE}"
+    (at -242.25 -82.01 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" smd rect
+    (at -1 0.429997 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CH1_1")
+    (pintype "passive"))
+  (pad "2" smd rect
+    (at -0.5 0.429997 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CH2_2")
+    (pintype "passive"))
+  (pad "3" smd rect
+    (at 0 0.43 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_3")
+    (pintype "passive"))
+  (pad "4" smd rect
+    (at 0.499997 0.43 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CH3_4")
+    (pintype "passive"))
+  (pad "5" smd rect
+    (at 1 0.43 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "CH4_5")
+    (pintype "passive"))
+  (pad "6" smd rect
+    (at 1 -0.429997 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_6")
+    (pintype "passive"))
+  (pad "7" smd rect
+    (at 0.5 -0.429997 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_7")
+    (pintype "passive"))
+  (pad "8" smd rect
+    (at 0 -0.43 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_8")
+    (pintype "passive"))
+  (pad "9" smd rect
+    (at -0.499997 -0.43 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_9")
+    (pintype "passive"))
+  (pad "10" smd rect
+    (at -1 -0.43 0)
+    (size 0.25 0.68)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_10")
+    (pintype "passive"))
+  (embedded_fonts no))

@@ -1,0 +1,418 @@
+(footprint "LRD1"
+  (version 20261018)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "Inductor, Bourns, SRP5030T, 5.7mmx5.2mm (Script generated with StandardBox.py) (https://www.bourns.com/data/global/pdfs/SRP5030T.pdf)")
+  (tags "Inductor Bourns_SRP5030T")
+  (property "Reference" "LRD1"
+    (at -2.9 -4.95 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "SRP4020TA-2R2M"
+    (at 10.899999 5.900001 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Field6" "SRP4020TA-2R2M"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field7" "Bourns"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Part Description" "Shielded power inductor, 2.2 uH, 4 A Irms, 6 A Isat, 4.5 x 4.1 x 2.1 mm max"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field5" "SRP4020TA-2R2M"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC Part" "C719179"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Availability" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Check_prices" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATA-RATE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATASHEET-URL" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description_1" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LED" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MF" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MOUNT" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MP" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PART-NUMBER" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "POE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PORTS" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Price" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "SnapEDA_Link" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "USB" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -2.475 1.439997)
+    (end -2.192143 1.439997)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.474999 -1.44)
+    (end -2.475 1.439997)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.192143 2.279997)
+    (end -2.192143 1.439997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.192143 2.279997)
+    (end 2.19214 2.28)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.192142 -1.44)
+    (end -2.474999 -1.44)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.192142 -1.44)
+    (end -2.19214 -2.28)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.19214 -2.28)
+    (end 2.192143 -2.279997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.19214 2.28)
+    (end 2.192142 1.44)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.192142 1.44)
+    (end 2.474999 1.44)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.192143 -1.439997)
+    (end 2.192143 -2.279997)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.474999 1.44)
+    (end 2.475 -1.439997)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 2.475 -1.439997)
+    (end 2.192143 -1.439997)
+    (stroke
+      (width 0.05)
+      (type default))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -2.570807 1.379378)
+    (end -2.570807 2.375599)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.570807 2.375599)
+    (end -1.243196 2.375601)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.279193 2.084396)
+    (end -2.279193 1.379378)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.279193 2.084396)
+    (end 2.279191 2.084399)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.279192 -1.379382)
+    (end -2.279191 -2.084399)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.279191 -2.084399)
+    (end 2.279193 -2.084396)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.225 1.249227)
+    (end -1.444298 2.029998)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.224997 -2.03)
+    (end -2.225 1.249227)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -1.444298 2.029998)
+    (end 2.224997 2.03)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 2.224997 2.03)
+    (end 2.225 -2.029997)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 2.225 -2.029997)
+    (end -2.224997 -2.03)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 2.279191 2.084399)
+    (end 2.279192 1.379382)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 2.279193 -1.379378)
+    (end 2.279193 -2.084396)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_text user "${REFERENCE}"
+    (at 10.899997 9.5 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" smd roundrect
+    (at -1.85 0)
+    (size 1.5 2.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "1_1")
+    (pintype "passive"))
+  (pad "2" smd roundrect
+    (at 1.85 0)
+    (size 1.5 2.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "2_2")
+    (pintype "passive"))
+  (embedded_fonts no))

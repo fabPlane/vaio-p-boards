@@ -1,0 +1,3229 @@
+(kicad_sch
+  (version 20260830)
+  (generator "eeschema")
+  (generator_version "10.99")
+  (title_block
+    (title "Combined I/O C1.8 - Interconnect")
+    (date "2026-09-12")
+    (rev "C1.8")
+    (comment 1 "Prototype fabrication and assembly")
+    (comment 2 "Powered and physical commissioning after assembly"))
+  (uuid "56ebb4b8-c5e1-5a3b-b915-2f9951fa874d")
+  (paper "A3")
+  (lib_symbols
+    (symbol "OriginalSymbols:C18_interconnect_0_C401"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C401"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_interconnect_0_C401_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_interconnect_0_C401_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_interconnect_1_R401"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R401"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_interconnect_1_R401_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_interconnect_1_R401_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_interconnect_2_R402"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R402"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_interconnect_2_R402_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_interconnect_2_R402_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_interconnect_3_R403"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R403"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_interconnect_3_R403_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_interconnect_3_R403_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_interconnect_4_U401"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U401"
+        (at 0 -15.24 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TCA9538PWR"
+        (at 0 -12.7 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tca9538.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_interconnect_4_U401_0_1"
+        (rectangle
+          (start -10.16 11.43)
+          (end 10.16 -11.43)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_interconnect_4_U401_1_1"
+        (pin input line
+          (at -15.24 8.89 0)
+          (length 5.08)
+          (name "A0"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 6.35 0)
+          (length 5.08)
+          (name "A1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 3.81 0)
+          (length 5.08)
+          (name "~{RESET}"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 1.27 0)
+          (length 5.08)
+          (name "P0"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 -1.27 0)
+          (length 5.08)
+          (name "P1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 -3.81 0)
+          (length 5.08)
+          (name "P2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin output line
+          (at -15.24 -6.35 0)
+          (length 5.08)
+          (name "P3"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "7"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 -8.89 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "8"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin output line
+          (at 15.24 8.89 180)
+          (length 5.08)
+          (name "P4"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "9"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin bidirectional line
+          (at 15.24 6.35 180)
+          (length 5.08)
+          (name "P5"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "10"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin bidirectional line
+          (at 15.24 3.81 180)
+          (length 5.08)
+          (name "P6"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "11"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin bidirectional line
+          (at 15.24 1.27 180)
+          (length 5.08)
+          (name "P7"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "12"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin open_collector line
+          (at 15.24 -1.27 180)
+          (length 5.08)
+          (name "INT"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "13"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at 15.24 -3.81 180)
+          (length 5.08)
+          (name "SCL"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "14"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin bidirectional line
+          (at 15.24 -6.35 180)
+          (length 5.08)
+          (name "SDA"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "15"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 -8.89 180)
+          (length 5.08)
+          (name "VCC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "16"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_interconnect_5_C1_Combined_A2_J401"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J401"
+        (at 0 -30.48 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "FH34SRJ-40S-0.5SH(50)"
+        (at 0 -27.94 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Combined_A2:Hirose_FH34SRJ-40S-0.5SH_1x40_P0.50mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.hirose.com/en/product/p/CL0580-1260-6-50"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_interconnect_5_C1_Combined_A2_J401_0_1"
+        (rectangle
+          (start -10.16 26.67)
+          (end 10.16 -26.67)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_interconnect_5_C1_Combined_A2_J401_1_1"
+        (pin passive line
+          (at -15.24 24.13 0)
+          (length 5.08)
+          (name "USB_VBUS"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 21.59 0)
+          (length 5.08)
+          (name "USB_VBUS"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 19.05 0)
+          (length 5.08)
+          (name "USB_VBUS"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 16.51 0)
+          (length 5.08)
+          (name "USB_VBUS"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at -15.24 13.97 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 11.43 0)
+          (length 5.08)
+          (name "USB_DN"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 8.89 0)
+          (length 5.08)
+          (name "USB_DP"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "7"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 6.35 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "8"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at -15.24 3.81 0)
+          (length 5.08)
+          (name "LCD_5V"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "9"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 1.27 0)
+          (length 5.08)
+          (name "LCD_5V"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "10"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at -15.24 -1.27 0)
+          (length 5.08)
+          (name "LCD_3V3"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "11"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -3.81 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "12"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -6.35 0)
+          (length 5.08)
+          (name "SDA"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "13"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -8.89 0)
+          (length 5.08)
+          (name "SCL"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "14"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -11.43 0)
+          (length 5.08)
+          (name "ENABLE"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "15"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -13.97 0)
+          (length 5.08)
+          (name "VSYNC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "16"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -16.51 0)
+          (length 5.08)
+          (name "HSYNC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "17"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -19.05 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "18"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -21.59 0)
+          (length 5.08)
+          (name "CLKIN"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "19"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -24.13 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "20"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 24.13 180)
+          (length 5.08)
+          (name "B0"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "21"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 21.59 180)
+          (length 5.08)
+          (name "B1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "22"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 19.05 180)
+          (length 5.08)
+          (name "B2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "23"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 16.51 180)
+          (length 5.08)
+          (name "B3"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "24"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 13.97 180)
+          (length 5.08)
+          (name "B4"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "25"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 11.43 180)
+          (length 5.08)
+          (name "B5"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "26"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 8.89 180)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "27"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 6.35 180)
+          (length 5.08)
+          (name "G0"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "28"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 3.81 180)
+          (length 5.08)
+          (name "G1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "29"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 1.27 180)
+          (length 5.08)
+          (name "G2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "30"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -1.27 180)
+          (length 5.08)
+          (name "G3"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "31"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -3.81 180)
+          (length 5.08)
+          (name "G4"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "32"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -6.35 180)
+          (length 5.08)
+          (name "G5"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "33"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -8.89 180)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "34"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -11.43 180)
+          (length 5.08)
+          (name "R0"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "35"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -13.97 180)
+          (length 5.08)
+          (name "R1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "36"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -16.51 180)
+          (length 5.08)
+          (name "R2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "37"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -19.05 180)
+          (length 5.08)
+          (name "R3"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "38"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -21.59 180)
+          (length 5.08)
+          (name "R4"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "39"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -24.13 180)
+          (length 5.08)
+          (name "R5"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "40"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no)))
+  (text "A2 CARRIER LINK / LOCAL CONTROL\nBoth ends: ZF5S-40-01-T-WT-K-TR, same pin numbers.\n26 signals + 7 power contacts + 7 grounds.\nU401 = 0x38; LP8556 = 0x2C.\nU401 ports P0/P1/P2: panel ID0/ID1/presence.\nP3/P4: backlight request/panel permit; pulldowns on backlight sheet.\nWrite output latch 0x00 before output configuration 0xE7.\nINT unused: poll status. P5-P7 have local 100k pulldowns.\nHost-reset shutdown and panel power sequencing require firmware/system work.\nDo not mate this pinout to an earlier 40-pin display connector."
+    (exclude_from_sim no)
+    (at 300 75 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "d84762a9-65bf-585e-bedf-3e3800b12f94"))
+  (no_connect
+    (at 205.74 71.12)
+    (uuid "c0d8d9f9-5986-54ff-ad8e-ff48778dee77"))
+  (wire
+    (pts
+      (xy 205.74 66.04)
+      (xy 210.82 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "01165ef6-77f3-5874-b0d5-19c81a39d4e6"))
+  (wire
+    (pts
+      (xy 205.74 119.38)
+      (xy 210.82 119.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "04979f7b-f41f-52e7-8cae-c88782b4a68f"))
+  (wire
+    (pts
+      (xy 175.26 165.1)
+      (xy 170.18 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "054a2a0f-7a28-5f70-b91b-c362c3cac5be"))
+  (wire
+    (pts
+      (xy 205.74 78.74)
+      (xy 210.82 78.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "087cba1d-6fb1-57cf-bb74-d9a8a8c7d14a"))
+  (wire
+    (pts
+      (xy 175.26 63.5)
+      (xy 170.18 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "09565c1d-f2af-5d61-be12-256d1c0b0bb1"))
+  (wire
+    (pts
+      (xy 205.74 63.5)
+      (xy 210.82 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "11f86026-ecae-52ff-94e8-59320d308fc4"))
+  (wire
+    (pts
+      (xy 90.17 73.66)
+      (xy 95.25 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "12c8e188-09af-5e5f-a69a-e34dca2980b2"))
+  (wire
+    (pts
+      (xy 205.74 68.58)
+      (xy 210.82 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "166f6ba4-aeb9-5fe9-8323-791e013d299a"))
+  (wire
+    (pts
+      (xy 90.17 88.9)
+      (xy 95.25 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1a29ac4c-a688-5dae-9952-feada6f02c1a"))
+  (wire
+    (pts
+      (xy 90.17 93.98)
+      (xy 95.25 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1a5f8e70-277d-5506-a4d1-5c6843e19e30"))
+  (wire
+    (pts
+      (xy 90.17 99.06)
+      (xy 95.25 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "219193ba-49df-5cf9-91b4-cc6118bd31c3"))
+  (wire
+    (pts
+      (xy 59.69 109.22)
+      (xy 54.61 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "278fe029-e4b8-5aec-9502-5149a6ad3ab0"))
+  (wire
+    (pts
+      (xy 90.17 109.22)
+      (xy 95.25 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "294b0fc1-ed07-59ce-967c-434d8f74c845"))
+  (wire
+    (pts
+      (xy 205.74 73.66)
+      (xy 210.82 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2ab83ab6-6c0e-5538-826d-0a72dcccdd70"))
+  (wire
+    (pts
+      (xy 59.69 78.74)
+      (xy 54.61 78.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2e953626-d987-5f34-80ef-e278ac6f6859"))
+  (wire
+    (pts
+      (xy 59.69 86.36)
+      (xy 54.61 86.36))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "31f3a3c0-7770-5d8a-9421-05e68e6a4bc2"))
+  (wire
+    (pts
+      (xy 175.26 185.42)
+      (xy 170.18 185.42))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "374f16dd-de66-5ba4-94bc-c88fae80a978"))
+  (wire
+    (pts
+      (xy 90.17 91.44)
+      (xy 95.25 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3acda688-aab8-504b-96f0-d73da4d65fbb"))
+  (wire
+    (pts
+      (xy 59.69 60.96)
+      (xy 54.61 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "440605d6-661a-5ad3-b3a4-6777f3b6b4ab"))
+  (wire
+    (pts
+      (xy 205.74 144.78)
+      (xy 210.82 144.78))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4b8c0668-18c0-5263-9fea-5458d4776c43"))
+  (wire
+    (pts
+      (xy 59.69 93.98)
+      (xy 54.61 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4d7ff11a-ff88-52a3-a56d-157186dffb1c"))
+  (wire
+    (pts
+      (xy 59.69 63.5)
+      (xy 54.61 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "522686fc-18ca-5f5f-893a-6c4eccb83b62"))
+  (wire
+    (pts
+      (xy 59.69 81.28)
+      (xy 54.61 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5275e7e2-f1f6-5c26-a57a-7217c456a74c"))
+  (wire
+    (pts
+      (xy 175.26 68.58)
+      (xy 170.18 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "530cdd80-ec1d-5a2a-8283-fb9f5f5810ea"))
+  (wire
+    (pts
+      (xy 175.26 76.2)
+      (xy 170.18 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "56d54a5b-7c27-528a-84a1-8e5a9dfbeb30"))
+  (wire
+    (pts
+      (xy 90.17 71.12)
+      (xy 95.25 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5aaec4c1-f2b6-50ae-84a2-5430af0a720e"))
+  (wire
+    (pts
+      (xy 90.17 106.68)
+      (xy 95.25 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5fe372dd-1663-5eff-934b-691ddb44fd4a"))
+  (wire
+    (pts
+      (xy 59.69 71.12)
+      (xy 54.61 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "614d0541-e261-559f-8f90-1bd0cd91d8d1"))
+  (wire
+    (pts
+      (xy 175.26 60.96)
+      (xy 170.18 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "61a15283-ee31-5d86-8849-2c523fe271c0"))
+  (wire
+    (pts
+      (xy 59.69 99.06)
+      (xy 54.61 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "62764d4c-b3a5-5483-ba16-944b131160c2"))
+  (wire
+    (pts
+      (xy 205.74 165.1)
+      (xy 210.82 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6489c331-c323-5939-9cf1-064f6b54e655"))
+  (wire
+    (pts
+      (xy 175.26 144.78)
+      (xy 170.18 144.78))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "65c5f813-ad17-5dd3-b1e1-d4f34b981e62"))
+  (wire
+    (pts
+      (xy 90.17 76.2)
+      (xy 95.25 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "671c6bad-3aa5-55b9-a18d-f2cfeeb547e7"))
+  (wire
+    (pts
+      (xy 59.69 91.44)
+      (xy 54.61 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "76409d25-7663-543e-b854-473e5ecc0008"))
+  (wire
+    (pts
+      (xy 59.69 106.68)
+      (xy 54.61 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "86753e26-9fbd-5d5e-a1c0-6011a3de7439"))
+  (wire
+    (pts
+      (xy 175.26 119.38)
+      (xy 170.18 119.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8eb81d9f-67f7-50df-9c8d-deaa8f825cee"))
+  (wire
+    (pts
+      (xy 175.26 73.66)
+      (xy 170.18 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8ecb6435-7738-545b-9b7f-21882dae6670"))
+  (wire
+    (pts
+      (xy 175.26 71.12)
+      (xy 170.18 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "90710760-7bed-5923-b90a-a02a94bb877c"))
+  (wire
+    (pts
+      (xy 205.74 185.42)
+      (xy 210.82 185.42))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "967754d1-1468-5109-bd2a-c1a37487cdf1"))
+  (wire
+    (pts
+      (xy 205.74 60.96)
+      (xy 210.82 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9ccd2f67-9ffa-5c89-be77-eae88513b22a"))
+  (wire
+    (pts
+      (xy 90.17 63.5)
+      (xy 95.25 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9e26b2ed-a9ee-5ed4-82d0-34e4f2c7c391"))
+  (wire
+    (pts
+      (xy 59.69 76.2)
+      (xy 54.61 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a145cee6-6771-5141-a5ff-1a6c8c517bc9"))
+  (wire
+    (pts
+      (xy 59.69 66.04)
+      (xy 54.61 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a3964f68-5afc-5b9f-808d-ef68aa60c867"))
+  (wire
+    (pts
+      (xy 90.17 78.74)
+      (xy 95.25 78.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ab987d6f-99d0-5b71-9e7d-65bb9b019f2b"))
+  (wire
+    (pts
+      (xy 59.69 83.82)
+      (xy 54.61 83.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ac2ff090-6f5b-5012-86a9-9ef0a8e7065a"))
+  (wire
+    (pts
+      (xy 175.26 78.74)
+      (xy 170.18 78.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bed9a346-e99d-5099-8480-c40e1c13a4ae"))
+  (wire
+    (pts
+      (xy 59.69 101.6)
+      (xy 54.61 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c164ff51-af45-5829-badf-9647adab52cd"))
+  (wire
+    (pts
+      (xy 90.17 83.82)
+      (xy 95.25 83.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c2599b89-d0d0-535d-a890-e5010b9af442"))
+  (wire
+    (pts
+      (xy 59.69 68.58)
+      (xy 54.61 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c7e9779c-6c9c-5474-85f3-614963bd30e5"))
+  (wire
+    (pts
+      (xy 90.17 60.96)
+      (xy 95.25 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cb145caf-183c-53af-8850-974035d8d5bc"))
+  (wire
+    (pts
+      (xy 90.17 104.14)
+      (xy 95.25 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cee90226-0e62-5c39-b7f5-7520da7e5807"))
+  (wire
+    (pts
+      (xy 205.74 76.2)
+      (xy 210.82 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d5773c64-2790-5b74-898d-489a28fe1e38"))
+  (wire
+    (pts
+      (xy 175.26 66.04)
+      (xy 170.18 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d7437fda-fc88-5aab-b74b-fcb1acc11b21"))
+  (wire
+    (pts
+      (xy 90.17 96.52)
+      (xy 95.25 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "de17ff5a-93ea-5ad8-937b-550bba669cf4"))
+  (wire
+    (pts
+      (xy 90.17 81.28)
+      (xy 95.25 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dfc534e8-58d5-54b4-b71b-daa36bde34a2"))
+  (wire
+    (pts
+      (xy 59.69 88.9)
+      (xy 54.61 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e03dfd7a-7340-5e10-bda7-d56691ed346d"))
+  (wire
+    (pts
+      (xy 90.17 86.36)
+      (xy 95.25 86.36))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e63723a4-00ba-541c-b615-b37ef97381d5"))
+  (wire
+    (pts
+      (xy 90.17 66.04)
+      (xy 95.25 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f2effe11-086f-5aa1-bcba-b479d8598037"))
+  (wire
+    (pts
+      (xy 90.17 68.58)
+      (xy 95.25 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f510e9a6-8c35-55d6-9a6a-51c4147e82f0"))
+  (wire
+    (pts
+      (xy 90.17 101.6)
+      (xy 95.25 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f6a40725-e006-5b59-9666-e29538f5009b"))
+  (wire
+    (pts
+      (xy 59.69 96.52)
+      (xy 54.61 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fc3afe3e-8153-5ea4-b979-36380faae4de"))
+  (wire
+    (pts
+      (xy 59.69 104.14)
+      (xy 54.61 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fde897cb-dbe4-5bc0-8a29-8a158d3273a2"))
+  (wire
+    (pts
+      (xy 59.69 73.66)
+      (xy 54.61 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fe2954e7-e75e-5426-959e-9f8c3fa28b6f"))
+  (global_label "c18::IO_USB_C_DN"
+    (shape passive)
+    (at 54.61 73.66 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "03247dcf-3eff-58d1-8ba7-47ccd4ae0c9c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 73.66 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 210.82 185.42 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "039774b8-f2a9-54eb-a3e9-d7055d431e6d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_B2"
+    (shape passive)
+    (at 95.25 66.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "06509f18-d391-572d-8aca-13e9fdb71c53")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 66.04 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_RESET_N"
+    (shape passive)
+    (at 170.18 66.04 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "09434fae-fab2-5857-b31c-c7005c081803")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 66.04 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_EN"
+    (shape passive)
+    (at 210.82 60.96 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "0d325f2a-cd53-526b-90df-e419b392da7d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 60.96 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_B4"
+    (shape passive)
+    (at 95.25 71.12 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "0ec87e02-a159-506c-9b05-eed96dd83864")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 71.12 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_PANEL_ID0"
+    (shape passive)
+    (at 170.18 68.58 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "106f7e37-252f-5b58-b374-c86cdcdee01e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 68.58 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 170.18 60.96 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "10dd862d-aca1-51e7-aca2-6ff3cb33b7b8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 60.96 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 95.25 93.98 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "121bd1e2-9ca7-58d9-8884-c732fb1f39e7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 93.98 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::IO_VBUS_IN"
+    (shape passive)
+    (at 54.61 63.5 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "192d4afe-32cc-5995-8825-3b3bfab2abc7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 63.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_G1"
+    (shape passive)
+    (at 95.25 81.28 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "1a759961-fb4e-5942-b510-cadfbe8257d4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 81.28 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 54.61 109.22 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "266d98f7-78ad-5a5b-8865-2d9b1ddab776")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 109.22 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SDA"
+    (shape passive)
+    (at 210.82 76.2 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "2f263ef2-691f-58a6-ba45-b6454a776439")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 76.2 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_P7"
+    (shape passive)
+    (at 170.18 185.42 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "330aabab-d096-5686-95c5-5a6220899709")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_G2"
+    (shape passive)
+    (at 95.25 83.82 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "330fc5cf-e04b-5b47-94ba-2cd4f1b92bf5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 83.82 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_P5"
+    (shape passive)
+    (at 210.82 63.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "39070cea-bafd-5186-9c94-d8c36fc4bb42")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 63.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_G5"
+    (shape passive)
+    (at 95.25 91.44 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "39ab4169-f215-520e-aaa8-0010c0b99673")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 91.44 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_R5"
+    (shape passive)
+    (at 95.25 109.22 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "3d2db9a7-3ceb-514c-b16d-a5cfb77459bd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 109.22 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_P7"
+    (shape passive)
+    (at 210.82 68.58 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "3f7e7492-2eba-5f27-b3d9-9f1b040bfb95")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 68.58 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 210.82 78.74 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "401f698d-82ff-59ee-b4f1-941ad684b5d2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 78.74 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+5V"
+    (shape passive)
+    (at 54.61 81.28 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4a8e0090-67d3-5417-a7ee-a53c87dbb940")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 81.28 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_PANEL_ID1"
+    (shape passive)
+    (at 170.18 71.12 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4b27bb34-a834-5813-8bf5-4410736949fd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 71.12 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_HSYNC"
+    (shape passive)
+    (at 54.61 101.6 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4ff0da87-63b6-5336-8004-0424a738c6ae")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 101.6 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_R2"
+    (shape passive)
+    (at 95.25 101.6 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "53114494-073b-5f58-96d5-0581d43f849c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 101.6 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_R1"
+    (shape passive)
+    (at 95.25 99.06 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "53bb29f9-54df-5e4f-afc8-38191b09d85d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 99.06 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_P6"
+    (shape passive)
+    (at 170.18 165.1 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "605d013c-a25b-5054-b694-b7b37008d536")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::IO_USB_C_DP"
+    (shape passive)
+    (at 54.61 76.2 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "65e4df75-db4d-5cda-8d46-ba59a4ddc3ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 76.2 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 170.18 78.74 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "675f5f32-5d0d-587c-a04b-bad5f04bbf21")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 78.74 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 170.18 119.38 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "6e09cbe2-076a-5f58-9c8b-936abb481f50")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_B5"
+    (shape passive)
+    (at 95.25 73.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "7ab6de25-7018-548c-b5f9-a41b66d343c4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 73.66 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_B1"
+    (shape passive)
+    (at 95.25 63.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "80f151a1-1196-593f-a174-49c30c2642eb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 63.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_B3"
+    (shape passive)
+    (at 95.25 68.58 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "83f43fdb-3300-594b-8fad-0c1d46e77e5e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 68.58 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_PWM"
+    (shape passive)
+    (at 170.18 76.2 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "87083495-5eb1-53c1-85f1-e3664035cb78")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 76.2 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::IO_VBUS_IN"
+    (shape passive)
+    (at 54.61 66.04 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "88c6a309-3e22-5713-b351-0c63cef50963")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 66.04 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_G3"
+    (shape passive)
+    (at 95.25 86.36 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "88f46d07-3eee-5802-816e-a66fd004f57b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 86.36 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_ENABLE"
+    (shape passive)
+    (at 54.61 96.52 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "8b2f7919-09c3-5203-9785-00595d65adb4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 96.52 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 210.82 144.78 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "8eb27c4a-23b7-518c-8cfe-8c46bd0abe0d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SDA"
+    (shape passive)
+    (at 54.61 91.44 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9882af0b-6e55-53c5-ab77-e2f2b988c46f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 91.44 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_R4"
+    (shape passive)
+    (at 95.25 106.68 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "9aef0dc8-0750-5d39-bef9-4e48588f2228")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 106.68 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::IO_VBUS_IN"
+    (shape passive)
+    (at 54.61 68.58 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a164683f-f72b-520b-81fc-0fca5b614eb2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 68.58 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 54.61 86.36 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a20e725f-aa23-533c-8b89-206aa5d9d770")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 86.36 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 210.82 119.38 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "a3b5a34a-eece-522f-bd9f-d2299daf20b2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_P6"
+    (shape passive)
+    (at 210.82 66.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "a751931c-342d-5c25-a584-a470b63bab8f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 66.04 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 210.82 165.1 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "ac41d35a-1072-5636-b9a9-5f2d3f17d6f8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 54.61 71.12 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b108bf46-ec9a-51ac-a8d2-e717f8538ea7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 71.12 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 54.61 88.9 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b29d5218-e845-5dd9-b039-5412100a111a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 88.9 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_CLKIN"
+    (shape passive)
+    (at 54.61 106.68 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b3436f1e-fef5-523f-8d8a-48ac11a073a0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 106.68 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SCL"
+    (shape passive)
+    (at 54.61 93.98 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b70e7a30-2aac-538c-beec-9eff998d2b26")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 93.98 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::CTRL_P5"
+    (shape passive)
+    (at 170.18 144.78 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c1551223-1829-58fd-9b54-e6d91077a657")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_LCD_INS"
+    (shape passive)
+    (at 170.18 73.66 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c1d1ba66-2400-5c56-89c3-877ada3668ad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 73.66 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 54.61 78.74 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c5e33ff1-56e9-5e3a-ac28-ff01eb250260")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 78.74 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_R0"
+    (shape passive)
+    (at 95.25 96.52 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "c76e3da7-1b11-5e1b-9483-4cf13bada69e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 96.52 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_B0"
+    (shape passive)
+    (at 95.25 60.96 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "cb0f0e0b-956f-51a3-bae6-49d2ddde7075")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 60.96 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VSYNC"
+    (shape passive)
+    (at 54.61 99.06 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "d3b0ff07-84fe-5aa9-9ff0-9e9546d91229")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 99.06 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_G4"
+    (shape passive)
+    (at 95.25 88.9 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "d6a4de5a-1641-59b0-bd1d-2ad6f09654ea")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 88.9 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::IO_VBUS_IN"
+    (shape passive)
+    (at 54.61 60.96 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "d9a7087e-8533-5d87-b611-7684bdf22987")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 60.96 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_R3"
+    (shape passive)
+    (at 95.25 104.14 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "dbc7f72b-3500-5028-97f0-676d95f6760c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 104.14 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_G0"
+    (shape passive)
+    (at 95.25 78.74 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "e57ed590-c8f3-57da-8b4d-b7353c836539")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 78.74 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 54.61 104.14 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "e6e4f45d-de9d-5bdd-b1e9-6b3596c5a035")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 104.14 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 170.18 63.5 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "ecde4057-a292-58fb-a4b7-a5e6742bc6d1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 170.18 63.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+5V"
+    (shape passive)
+    (at 54.61 83.82 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "f78c6776-b73f-5364-a344-ee06cc1b4787")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 54.61 83.82 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 95.25 76.2 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "ff444097-5d9d-562b-a551-35cf1d56b53a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 76.2 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SCL"
+    (shape passive)
+    (at 210.82 73.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "ffabbc8b-59aa-56e7-9377-044ab16462b4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 73.66 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_interconnect_2_R402")
+    (at 190.5 165.1 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "3fae203b-fb5a-5b39-a6c4-fd4fe0b95ca8")
+    (property "Reference" "C18_R402"
+      (at 190.5 157.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10k"
+      (at 190.5 160.02 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R402"
+      (at 190.5 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25744.pdf"
+      (at 190.5 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 190.5 165.1 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25744"
+      (at 190.5 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "136363d5-ca73-503e-a77e-551dca48aee2"))
+    (pin "2"
+      (uuid "9bf2fc6e-8097-5e0c-b26f-5f87e56e5223"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/d35c6f73-dd88-5b7a-a551-0db9aa3f85dc"
+          (reference "C18_R402")
+          (unit 1))))
+    (property "MPN" "0402WGF1002TCE"
+      (at 190.5 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 190.5 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 190.5 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_interconnect_4_U401")
+    (at 190.5 69.85 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "5bfaa0ef-7c56-55de-b238-393c4de2241c")
+    (property "Reference" "C18_U401"
+      (at 190.5 54.61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "TCA9538PWR"
+      (at 190.5 57.15 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U401"
+      (at 190.5 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tca9538.pdf"
+      (at 190.5 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 190.5 69.85 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C2652286"
+      (at 190.5 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "980e5915-4b0d-5e6c-a4f9-64211bc0c022"))
+    (pin "2"
+      (uuid "41d91549-a6f8-5fa3-8df6-719cd04c1bd3"))
+    (pin "3"
+      (uuid "89d73315-c2dd-5ee7-a1c3-70fce2ddda73"))
+    (pin "4"
+      (uuid "63a2af2c-edf0-5400-b2f9-03ce53297fc2"))
+    (pin "5"
+      (uuid "772ebb4c-071b-5ef0-9a41-74e9b1c46a68"))
+    (pin "6"
+      (uuid "17116d8f-4c12-58ee-9e40-9eeb2fbe3436"))
+    (pin "7"
+      (uuid "ec30b47b-8d41-5137-99c6-b96718381e09"))
+    (pin "8"
+      (uuid "254a1d5c-957b-5249-a019-ce33bdfbca12"))
+    (pin "9"
+      (uuid "ca145671-f92f-5cb5-9f21-f256929dcb25"))
+    (pin "10"
+      (uuid "e803acef-c503-5cf9-bae8-a4dc718fe190"))
+    (pin "11"
+      (uuid "5cf8f839-af38-5d44-ba51-f5af241c76de"))
+    (pin "12"
+      (uuid "520a7f18-878a-5385-84cd-d5097be19320"))
+    (pin "13"
+      (uuid "5f657dca-c8d9-52ce-9635-f9e88b54a46a"))
+    (pin "14"
+      (uuid "aebde6af-1d86-57ac-8588-6431cb988777"))
+    (pin "15"
+      (uuid "354825cd-d8d8-5307-9b61-f568e1af209f"))
+    (pin "16"
+      (uuid "0508041a-b317-55e2-882c-5c21d7240cbb"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/d35c6f73-dd88-5b7a-a551-0db9aa3f85dc"
+          (reference "C18_U401")
+          (unit 1))))
+    (property "MPN" "TCA9538PWR"
+      (at 190.5 69.85 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 190.5 69.85 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "TSSOP-16"
+      (at 190.5 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_interconnect_5_C1_Combined_A2_J401")
+    (at 74.93 85.09 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "8ccfc905-ddf5-58e9-8b0d-6172b62a097d")
+    (property "Reference" "C18_J401"
+      (at 74.93 54.61 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "ZF5S-40-01-T-WT-K-TR"
+      (at 74.93 57.15 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_J401"
+      (at 74.93 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://suddendocs.samtec.com/prints/zf5s-xx-xx-x-wt-x-xx-mkt.pdf"
+      (at 74.93 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 74.93 85.09 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C3169111"
+      (at 74.93 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "599a9186-f1cc-5ebc-8864-9a0cee921b18"))
+    (pin "2"
+      (uuid "82f7e9eb-14af-5d57-a881-2e81d132133d"))
+    (pin "3"
+      (uuid "290aa471-de0b-5303-85c8-50c5993f4c0c"))
+    (pin "4"
+      (uuid "6258bd0a-757f-532a-b8aa-ff9076d7becc"))
+    (pin "5"
+      (uuid "883a2865-f652-5f3e-8aa1-2e8b60943bc1"))
+    (pin "6"
+      (uuid "9711b112-b6d7-5d41-994f-c914c2d9acbd"))
+    (pin "7"
+      (uuid "58a0e59e-f2c1-5dd4-922f-e0a0bfa23cbc"))
+    (pin "8"
+      (uuid "d72e6b3e-4ede-51ce-b424-788f21aab62d"))
+    (pin "9"
+      (uuid "a9610af7-5c21-5569-a563-cb4b8f6f8897"))
+    (pin "10"
+      (uuid "d2eec834-23b5-56fb-b182-bc920b6df964"))
+    (pin "11"
+      (uuid "1252437a-913f-5709-9eab-d21a28c82f08"))
+    (pin "12"
+      (uuid "4ed09a2e-8e61-5c9f-98bc-5b2f1fa9942c"))
+    (pin "13"
+      (uuid "75d6a71d-b1be-53e4-aa46-8759c3061f11"))
+    (pin "14"
+      (uuid "728b141a-0e07-53a1-9d1d-8d61d9870683"))
+    (pin "15"
+      (uuid "be09756a-e760-5301-bb57-dec9fdb9dfcc"))
+    (pin "16"
+      (uuid "a88766a0-7dd4-5267-aad7-3c0f88844923"))
+    (pin "17"
+      (uuid "3ee8d0ba-ac72-507f-a286-abf7175351f7"))
+    (pin "18"
+      (uuid "acb0d071-edcc-565f-b7f7-ceba2275a8d5"))
+    (pin "19"
+      (uuid "ab268674-1228-510c-abb0-36bbd9ae1842"))
+    (pin "20"
+      (uuid "2873a9d5-280f-5e94-ae29-6436629e8b11"))
+    (pin "21"
+      (uuid "162bb0f4-896b-51cd-b16d-8b0873506270"))
+    (pin "22"
+      (uuid "4af13edb-4cd2-50fd-944e-85e461ae84bf"))
+    (pin "23"
+      (uuid "f4f1ab1b-030e-543e-a4bd-b7b7b9b7fd17"))
+    (pin "24"
+      (uuid "3da9ccc6-8e34-54e1-860c-2ed4fa0f7a95"))
+    (pin "25"
+      (uuid "0796fb3a-6198-5b8c-95b9-88b8028eeec3"))
+    (pin "26"
+      (uuid "81484613-b051-5dfb-b3eb-7e1e2c5b023c"))
+    (pin "27"
+      (uuid "923c102b-0d21-5e55-b545-19bd43e01426"))
+    (pin "28"
+      (uuid "3f8b9362-72d8-5a85-b739-902d9a20398a"))
+    (pin "29"
+      (uuid "41214cff-6edb-5a02-974e-4e23d0a0c459"))
+    (pin "30"
+      (uuid "88838a08-2a4d-5081-9964-38d3297cff77"))
+    (pin "31"
+      (uuid "9f95c7c4-d2c1-566f-a7c8-e89bef14b4ba"))
+    (pin "32"
+      (uuid "bc30c80a-a8d0-584a-8e77-db874e4d7095"))
+    (pin "33"
+      (uuid "321651a8-7177-53e0-86c7-d33c52ec0813"))
+    (pin "34"
+      (uuid "4019743b-1254-5e67-902e-f415b373aa62"))
+    (pin "35"
+      (uuid "5b0d73e5-0f28-5930-9cc7-1f768a1aa489"))
+    (pin "36"
+      (uuid "4853d6c4-064e-504a-ba9f-da7bda58ca00"))
+    (pin "37"
+      (uuid "045b65b8-0b0a-5a0d-8b85-ba538e342b64"))
+    (pin "38"
+      (uuid "d5679b38-a3b7-569e-a4cb-2c4dad728ad7"))
+    (pin "39"
+      (uuid "b31f73e9-62fa-54f3-a4bb-78ecdc06d637"))
+    (pin "40"
+      (uuid "78c0642e-32a7-5dfd-b6fa-aff68952835a"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/d35c6f73-dd88-5b7a-a551-0db9aa3f85dc"
+          (reference "C18_J401")
+          (unit 1))))
+    (property "MPN" "ZF5S-40-01-T-WT-K-TR"
+      (at 74.93 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 74.93 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "SMD,P=0.5mm,Surface Mount，Right Angle"
+      (at 74.93 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_interconnect_1_R401")
+    (at 190.5 144.78 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "90c6f21f-a434-575d-8f6f-d4f89f393240")
+    (property "Reference" "C18_R401"
+      (at 190.5 137.16 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k"
+      (at 190.5 139.7 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R401"
+      (at 190.5 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25741.pdf"
+      (at 190.5 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 190.5 144.78 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 190.5 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "ae1f7c7c-faba-5fcb-8560-341e4c112810"))
+    (pin "2"
+      (uuid "ae0e9fc8-7e20-59bb-b88e-be074ddcd0ee"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/d35c6f73-dd88-5b7a-a551-0db9aa3f85dc"
+          (reference "C18_R401")
+          (unit 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 190.5 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 190.5 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 190.5 144.78 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_interconnect_0_C401")
+    (at 190.5 119.38 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "aca9872b-6b0b-5ca0-a60c-51366b45cd2d")
+    (property "Reference" "C18_C401"
+      (at 190.5 111.76 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100nF"
+      (at 190.5 114.3 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C401"
+      (at 190.5 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+      (at 190.5 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 190.5 119.38 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 190.5 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "0a54abca-1473-53fa-bf82-2b63ca73cc2f"))
+    (pin "2"
+      (uuid "03e08f79-3381-5d8d-a50b-7403c3c50adb"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/d35c6f73-dd88-5b7a-a551-0db9aa3f85dc"
+          (reference "C18_C401")
+          (unit 1))))
+    (property "MPN" "CL05B104KO5NNNC"
+      (at 190.5 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 190.5 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 190.5 119.38 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_interconnect_3_R403")
+    (at 190.5 185.42 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "e5b40673-b8a8-5b60-9eb9-132468b77a60")
+    (property "Reference" "C18_R403"
+      (at 190.5 177.8 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k"
+      (at 190.5 180.34 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R403"
+      (at 190.5 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25741.pdf"
+      (at 190.5 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 190.5 185.42 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 190.5 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "6985dd6e-9587-511f-954d-4f94ff7bf74a"))
+    (pin "2"
+      (uuid "f1fab0b0-1066-50fe-ade8-da9a07fe0ff2"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/d35c6f73-dd88-5b7a-a551-0db9aa3f85dc"
+          (reference "C18_R403")
+          (unit 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 190.5 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 190.5 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 190.5 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))))

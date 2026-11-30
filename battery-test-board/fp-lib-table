@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "A72")(type "KiCad")(uri "${KIPRJMOD}/A72.pretty")(options "")(descr "SV-Test Battery Board A7.4 local footprints"))
+)

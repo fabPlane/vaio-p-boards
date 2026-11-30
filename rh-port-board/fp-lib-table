@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RH_A21_8")(type "KiCad")(uri "${KIPRJMOD}/footprints.pretty")(options "")(descr "RH-A21.8 revision-local footprints"))
+)

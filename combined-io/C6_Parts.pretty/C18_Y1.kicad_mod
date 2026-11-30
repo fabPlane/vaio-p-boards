@@ -1,0 +1,146 @@
+(footprint "C18_Y1"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "TAXM12M4RLBDDT2T: 12MHz 20pF ESR<=50ohm; +/-10ppm initial, +/-20ppm temperature; -30..85C. Crystal 1/3, case GND 2/4. C6/C7 DNP.")
+  (property "Reference" "C18_Y1"
+    (at -0.923879 -3.182683 0)
+    (layer "F.SilkS")
+    (uuid "b06b5aad-4a88-49cc-82ef-01a68049baf2")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "12MHz 20pF"
+    (at 0 2.8 0)
+    (layer "F.Fab")
+    (uuid "5efe2539-1564-480c-94f9-e984b7a3c53d")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://xonstorage.z8.web.core.windows.net/pdf/abel_taxm12m4rlbddt2t_apr22_xonlink.pdf"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "ffed109e-33dd-490f-a67a-6600a3ca0bb1")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "TAXM12M4RLBDDT2T: 12MHz 20pF ESR<=50ohm; +/-10ppm initial, +/-20ppm temperature; -30..85C. Crystal 1/3, case GND 2/4. C6/C7 DNP."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "59271d9d-3ab2-4f2c-89a0-e886d0ce1e54")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "crystal_resonator_oscillator"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "5788bb3d-d3e4-416f-8b1d-a834e6221d3c")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C133334"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "5cce5e47-2f61-4375-9c5a-c5063a64e7cd")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "MPN" "TAXM12M4RLBDDT2T"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "092c6086-7a1a-4186-b186-a00b3bd1acbb")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "Yajingxin"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "eaedf4ec-53e1-432b-b059-6d479b090d23")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "SMD3225-4P"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "714b951c-fd22-4e11-8c50-8c7b590296d8")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_rect
+    (start -2.05 -1.7)
+    (end 2.05 1.7)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "7227e17d-6077-5dc5-800d-ad3b7149c666"))
+  (fp_rect
+    (start -1.65 -1.3)
+    (end 1.65 1.3)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "ab32c2f1-e4ee-59c7-907c-000afa233ff7"))
+  (fp_circle
+    (center -1.15 0.85)
+    (end -1 0.85)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill yes)
+    (layer "F.Fab")
+    (uuid "fbe30d4e-f98a-5560-b7a2-fa01ba262adc"))
+  (pad "1" smd roundrect
+    (at -1.1 0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "dcd2a070-9001-5b1d-a3cf-aa38487be328"))
+  (pad "2" smd roundrect
+    (at 1.1 0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "21eaa45b-66f0-50a4-a89f-690a11b42f1d"))
+  (pad "3" smd roundrect
+    (at 1.1 -0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "50a65bad-a985-50dc-94a8-29d9b91e7fd6"))
+  (pad "4" smd roundrect
+    (at -1.1 -0.85 0)
+    (size 1.4 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.1)
+    (uuid "f1bb05cd-19d8-5042-b876-b22550a72420"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/dimensioned/C1_2_TAXM3225_envelope.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

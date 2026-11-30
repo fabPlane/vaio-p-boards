@@ -1,0 +1,150 @@
+(footprint "C18_C9"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+  (tags "capacitor")
+  (property "Reference" "C18_C9"
+    (at -0.461939 -1.871341 0)
+    (layer "F.SilkS")
+    (uuid "e1ea5a05-606c-43f3-8795-a8a7cc938088")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "10uF"
+    (at 0 1.68 0)
+    (layer "F.Fab")
+    (uuid "20848d8d-b48c-41e7-9027-47a3113f7768")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.lcsc.com/datasheet/C15850.pdf"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "06b98451-32f2-476d-9d40-4bd4e29ede33")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "VBUS bulk ceramic"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3e6b8ab7-787b-49a5-95e2-f96f914e37d8")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "8bad5f26-c174-4ce7-9575-a577fcac371c")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C15850"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "309e3953-407c-4f3b-831f-ff3d18efadd2")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "MPN" "CL21A106KAYNNNE"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "5a0d1994-1378-41c7-82a3-54bd6d072c19")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "Samsung Electro-Mechanics"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "ff420167-9213-442b-b41d-ff5931ae0eb9")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "0805"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "11fa8c42-b7ed-4a68-8389-a67364cce298")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.261252 -0.735)
+    (end 0.261252 -0.735)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "07efaba1-1a57-4e54-bd57-5d827ab30b0c"))
+  (fp_line
+    (start -0.261252 0.735)
+    (end 0.261252 0.735)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "53cb278a-df69-45f7-971d-b7b74721809d"))
+  (fp_rect
+    (start 1.7 0.98)
+    (end -1.7 -0.98)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "33e28b63-b69a-4b3c-adfd-97b30309c406"))
+  (fp_rect
+    (start 1 0.625)
+    (end -1 -0.625)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "a3823609-a3f3-45d3-b1b6-a9366cf780ac"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "f9204aab-a2fa-43eb-87df-3488d42c7cd2")
+    (effects
+      (font
+        (size 0.5 0.5)
+        (thickness 0.08))))
+  (pad "1" smd roundrect
+    (at -0.95 0 0)
+    (size 1 1.45)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "e22b48bf-786e-41bc-b777-7225085914e6"))
+  (pad "2" smd roundrect
+    (at 0.95 0 0)
+    (size 1 1.45)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "6b1331fa-1146-4fc0-a857-92a7a7886a9b"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

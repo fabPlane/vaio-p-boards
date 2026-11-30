@@ -1,0 +1,793 @@
+(footprint "J701"
+  (version 20261018)
+  (generator "pcbnew")
+  (locked yes)
+  (layer "F.Cu")
+  (property "Reference" "J701"
+    (at 1.55 -0.85 -90)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "APCI0079-P002A"
+    (at 3.039997 -9.004999 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "M.2 Socket 3 Mechanical Key M"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Field5" "APCI0079-P002A"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Part Description" "M.2 M Key connector"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field6" "APCI0079-P002A"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC Part" "C841651"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field7" "MTCONN"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Availability" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Check_prices" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATA-RATE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATASHEET-URL" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description_1" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LED" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MF" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MOUNT" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MP" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PART-NUMBER" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "POE" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PORTS" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Price" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "SnapEDA_Link" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "USB" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property ki_fp_filters "*M*2*M*")
+  (attr smd allow_soldermask_bridges)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_circle
+    (center 0 28.25)
+    (end 2.525 30.375)
+    (stroke
+      (width 0.1)
+      (type default))
+    (fill no)
+    (layer "F.Mask"))
+  (fp_line
+    (start -11.25 -6.3)
+    (end -11.25 3.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -11.25 3.3)
+    (end 11.25 3.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 11.25 -6.3)
+    (end -11.25 -6.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start 11.25 3.3)
+    (end 11.25 -6.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -11 -5.7)
+    (end 11 -5.7)
+    (stroke
+      (width 0.127)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -11 2.48)
+    (end -11 -5.7)
+    (stroke
+      (width 0.127)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 11 -5.7)
+    (end 11 2.48)
+    (stroke
+      (width 0.127)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 11 2.48)
+    (end -11 2.48)
+    (stroke
+      (width 0.127)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_circle
+    (center -9.25 -6.796)
+    (end -9.15 -6.796)
+    (stroke
+      (width 0.2)
+      (type solid))
+    (fill no)
+    (layer "F.Fab"))
+  (pad "" np_thru_hole circle
+    (at -10 0 0)
+    (size 1.15 1.15)
+    (drill 1.15)
+    (layers "*.Cu" "*.Mask"))
+  (pad "" np_thru_hole circle
+    (at 10 0 0)
+    (size 1.65 1.65)
+    (drill 1.65)
+    (layers "*.Cu" "*.Mask"))
+  (pad "1" smd rect
+    (at -9.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_1")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "2" smd rect
+    (at -9 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_2")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "3" smd rect
+    (at -8.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_3")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "4" smd rect
+    (at -8.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_4")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "5" smd rect
+    (at -8.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETn3_5")
+    (pintype "output+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "6" smd rect
+    (at -8 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_6")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "7" smd rect
+    (at -7.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETp3_7")
+    (pintype "output+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "8" smd rect
+    (at -7.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_8")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "9" smd rect
+    (at -7.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_9")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "10" smd rect
+    (at -7 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "DAS/~{DSS}/~{LED1}_10")
+    (pintype "bidirectional")
+    (solder_mask_margin 0.102))
+  (pad "11" smd rect
+    (at -6.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERn3_11")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "12" smd rect
+    (at -6.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_12")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "13" smd rect
+    (at -6.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERp3_13")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "14" smd rect
+    (at -6 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_14")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "15" smd rect
+    (at -5.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_15")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "16" smd rect
+    (at -5.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_16")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "17" smd rect
+    (at -5.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETn2_17")
+    (pintype "output+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "18" smd rect
+    (at -5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_18")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "19" smd rect
+    (at -4.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETp2_19")
+    (pintype "output+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "20" smd rect
+    (at -4.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_20")
+    (pintype "bidirectional")
+    (solder_mask_margin 0.102))
+  (pad "21" smd rect
+    (at -4.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_21")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "22" smd rect
+    (at -4 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_22")
+    (pintype "bidirectional")
+    (solder_mask_margin 0.102))
+  (pad "23" smd rect
+    (at -3.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERn2_23")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "24" smd rect
+    (at -3.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_24")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "25" smd rect
+    (at -3.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERp2_25")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "26" smd rect
+    (at -3 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_26")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "27" smd rect
+    (at -2.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_27")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "28" smd rect
+    (at -2.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_28")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "29" smd rect
+    (at -2.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETn1_29")
+    (pintype "output+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "30" smd rect
+    (at -2 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_30")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "31" smd rect
+    (at -1.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETp1_31")
+    (pintype "output+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "32" smd rect
+    (at -1.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_32")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "33" smd rect
+    (at -1.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_33")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "34" smd rect
+    (at -1 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_34")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "35" smd rect
+    (at -0.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERn1_35")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "36" smd rect
+    (at -0.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_36")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "37" smd rect
+    (at -0.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERp1_37")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "38" smd rect
+    (at 0 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "DEVSLP_38")
+    (pintype "input+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "39" smd rect
+    (at 0.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_39")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "40" smd rect
+    (at 0.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_40")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "41" smd rect
+    (at 0.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETn0_41")
+    (pintype "output")
+    (solder_mask_margin 0.102))
+  (pad "42" smd rect
+    (at 1 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_42")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "43" smd rect
+    (at 1.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PETp0_43")
+    (pintype "output")
+    (solder_mask_margin 0.102))
+  (pad "44" smd rect
+    (at 1.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_44")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "45" smd rect
+    (at 1.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_45")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "46" smd rect
+    (at 2 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_46")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "47" smd rect
+    (at 2.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERn0_47")
+    (pintype "input")
+    (solder_mask_margin 0.102))
+  (pad "48" smd rect
+    (at 2.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_48")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "49" smd rect
+    (at 2.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PERp0_49")
+    (pintype "input")
+    (solder_mask_margin 0.102))
+  (pad "50" smd rect
+    (at 3 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "~{PERST}_50")
+    (pintype "input")
+    (solder_mask_margin 0.102))
+  (pad "51" smd rect
+    (at 3.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_51")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "52" smd rect
+    (at 3.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "~{CLKREQ}_52")
+    (pintype "bidirectional")
+    (solder_mask_margin 0.102))
+  (pad "53" smd rect
+    (at 3.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "REFCLKn_53")
+    (pintype "input")
+    (solder_mask_margin 0.102))
+  (pad "54" smd rect
+    (at 4 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "~{PEWAKE}_54")
+    (pintype "bidirectional")
+    (solder_mask_margin 0.102))
+  (pad "55" smd rect
+    (at 4.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "REFCLKp_55")
+    (pintype "input")
+    (solder_mask_margin 0.102))
+  (pad "56" smd rect
+    (at 4.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_56")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "57" smd rect
+    (at 4.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_57")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "58" smd rect
+    (at 5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_58")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "67" smd rect
+    (at 7.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "NC_67")
+    (pintype "no_connect")
+    (solder_mask_margin 0.102))
+  (pad "68" smd rect
+    (at 7.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "SUSCLK_68")
+    (pintype "input")
+    (solder_mask_margin 0.102))
+  (pad "69" smd rect
+    (at 7.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "PEDET_69")
+    (pintype "passive+no_connect")
+    (solder_mask_margin 0.102))
+  (pad "70" smd rect
+    (at 8 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_70")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "71" smd rect
+    (at 8.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_71")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "72" smd rect
+    (at 8.5 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_72")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "73" smd rect
+    (at 8.75 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_73")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "74" smd rect
+    (at 9 2.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "3.3V_74")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "75" smd rect
+    (at 9.25 -5.275 0)
+    (size 0.3 1.55)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "GND_75")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "S1" smd rect
+    (at -10.35 -4.5 0)
+    (size 1.2 2.75)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "S1_S1")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (pad "S2" smd rect
+    (at 10.35 -4.5 0)
+    (size 1.2 2.75)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (pinfunction "S2_S2")
+    (pintype "power_in")
+    (solder_mask_margin 0.102))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/B2_MODELS.3dshapes/PCI-SMD_APCI0079-P002A.step"
+    (offset
+      (xyz 0 1.5 0.05))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

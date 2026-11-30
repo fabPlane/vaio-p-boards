@@ -1,0 +1,8 @@
+(fp_lib_table
+  (version 7)
+  (lib
+    (name "C6_Parts")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/C6_Parts.pretty")
+    (options "")
+    (descr "Exact original part geometry with accepted C18_C8 low-profile substitution and retained mechanical features")))

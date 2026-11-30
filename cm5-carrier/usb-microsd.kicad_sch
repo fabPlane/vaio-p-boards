@@ -1,0 +1,4521 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (uuid "9d4ca547-f7e9-4fda-bbe7-934715db7f49")
+  (paper "A2")
+  (title_block
+    (title "USB microSD independent of eMMC - CANDIDATE")
+    (rev "R1 PROTOTYPE"))
+  (lib_symbols
+    (symbol "CM5R1_usb_microsd:CarrierRev1__USB2642"
+      (pin_names
+        (offset .7))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "USB2642"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "CarrierRev1__USB2642_0_1"
+        (rectangle
+          (start -25.4 33.02)
+          (end 25.4 -33.02)
+          (stroke
+            (width .254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "CarrierRev1__USB2642_1_1"
+        (pin bidirectional line
+          (at -30.48 30.48 0)
+          (length 5.08)
+          (name "USBDN_DM2"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "1"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 27.94 0)
+          (length 5.08)
+          (name "USBDN_DP2"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "2"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 25.4 0)
+          (length 5.08)
+          (name "USBDN_DM3"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "3"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 22.86 0)
+          (length 5.08)
+          (name "USBDN_DP3"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "4"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at -30.48 20.32 0)
+          (length 5.08)
+          (name "VDDA33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "5"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 17.78 0)
+          (length 5.08)
+          (name "PRTCTL2"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "6"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 15.24 0)
+          (length 5.08)
+          (name "PRTCTL3"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "7"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 12.7 0)
+          (length 5.08)
+          (name "SPI_CE_N"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "8"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 10.16 0)
+          (length 5.08)
+          (name "SPI_CLK_SCL_EP"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "9"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 7.620000000000001 0)
+          (length 5.08)
+          (name "SPI_DO_SDA_EP"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "10"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 5.080000000000002 0)
+          (length 5.08)
+          (name "SPI_DI"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "11"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at -30.48 2.539999999999999 0)
+          (length 5.08)
+          (name "VDD33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "12"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at -30.48 0 0)
+          (length 5.08)
+          (name "SD_WP"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "13"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at -30.48 -2.5400000000000027 0)
+          (length 5.08)
+          (name "SD_nCD"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "14"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_out line
+          (at -30.48 -5.080000000000002 0)
+          (length 5.08)
+          (name "VDD18"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "15"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at -30.48 -7.620000000000001 0)
+          (length 5.08)
+          (name "VDD33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "16"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 -10.16 0)
+          (length 5.08)
+          (name "SD_D1"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "17"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 -12.7 0)
+          (length 5.08)
+          (name "SD_D0"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "18"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 -15.239999999999998 0)
+          (length 5.08)
+          (name "SD_D7"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "19"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 -17.779999999999998 0)
+          (length 5.08)
+          (name "SD_D6"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "20"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin output line
+          (at -30.48 -20.319999999999997 0)
+          (length 5.08)
+          (name "SD_CLK"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "21"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at -30.48 -22.860000000000003 0)
+          (length 5.08)
+          (name "REG_EN"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "22"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 -25.400000000000002 0)
+          (length 5.08)
+          (name "SD_D5"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "23"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at -30.48 -27.94 0)
+          (length 5.08)
+          (name "SD_CMD"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "24"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at -30.48 -30.48 0)
+          (length 5.08)
+          (name "VDD33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "25"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at 30.48 30.48 180)
+          (length 5.08)
+          (name "VDD33_OTP"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "26"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 27.94 180)
+          (length 5.08)
+          (name "TEST1"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "27"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 25.4 180)
+          (length 5.08)
+          (name "TEST2"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "28"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 22.86 180)
+          (length 5.08)
+          (name "SDA"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "29"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 20.32 180)
+          (length 5.08)
+          (name "SD_D4"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "30"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin no_connect line
+          (at 30.48 17.78 180)
+          (length 5.08)
+          (name "NC"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "31"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 15.24 180)
+          (length 5.08)
+          (name "SD_D3"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "32"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 12.7 180)
+          (length 5.08)
+          (name "SD_D2"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "33"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at 30.48 10.16 180)
+          (length 5.08)
+          (name "VDD33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "34"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 7.620000000000001 180)
+          (length 5.08)
+          (name "CRD_PWR"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "35"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 5.080000000000002 180)
+          (length 5.08)
+          (name "SCL"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "36"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 2.539999999999999 180)
+          (length 5.08)
+          (name "GPO1"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "37"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 0 180)
+          (length 5.08)
+          (name "RESET_N"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "38"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 -2.5400000000000027 180)
+          (length 5.08)
+          (name "VBUS_DET"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "39"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 -5.080000000000002 180)
+          (length 5.08)
+          (name "TEST0"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "40"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at 30.48 -7.620000000000001 180)
+          (length 5.08)
+          (name "VDDA33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "41"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 -10.16 180)
+          (length 5.08)
+          (name "USBUP_DP"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "42"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin bidirectional line
+          (at 30.48 -12.7 180)
+          (length 5.08)
+          (name "USBUP_DM"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "43"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin output line
+          (at 30.48 -15.239999999999998 180)
+          (length 5.08)
+          (name "XTAL2"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "44"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 -17.779999999999998 180)
+          (length 5.08)
+          (name "XTAL1"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "45"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_out line
+          (at 30.48 -20.319999999999997 180)
+          (length 5.08)
+          (name "VDD18PLL"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "46"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin input line
+          (at 30.48 -22.860000000000003 180)
+          (length 5.08)
+          (name "RBIAS"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "47"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at 30.48 -25.400000000000002 180)
+          (length 5.08)
+          (name "VDDA33"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "48"
+            (effects
+              (font
+                (size 0.7 0.7)))))
+        (pin power_in line
+          (at 30.48 -27.94 180)
+          (length 5.08)
+          (name "GND_EP"
+            (effects
+              (font
+                (size 0.7 0.7))))
+          (number "49"
+            (effects
+              (font
+                (size 0.7 0.7)))))))
+    (symbol "CM5R1_usb_microsd:Regulator_Switching__TPS62162DSG"
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U"
+        (at -7.62 11.43 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "TPS62162DSG"
+        (at -1.27 11.43 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
+        (at 3.81 -8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps62160.pdf"
+        (at 0 13.97 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "1A Step-Down Converter with DCS-Control, fixed 3.3V output, 3-17V input voltage, WSON-8"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "step-down dc-dc buck regulator"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "*WSON*EP*2x2mm*P0.5mm*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Regulator_Switching__TPS62162DSG_0_1"
+        (rectangle
+          (start -7.62 10.16)
+          (end 7.62 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "Regulator_Switching__TPS62162DSG_1_1"
+        (pin power_in line
+          (at 0 -10.16 90)
+          (length 2.54)
+          (name "PGND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -10.16 7.62 0)
+          (length 2.54)
+          (name "VIN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -10.16 5.08 0)
+          (length 2.54)
+          (name "EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 2.54 -10.16 90)
+          (length 2.54)
+          (name "AGND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 10.16 2.54 180)
+          (length 2.54)
+          (name "FB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 10.16 5.08 180)
+          (length 2.54)
+          (name "VOS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 7.62 180)
+          (length 2.54)
+          (name "SW"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at -10.16 -2.54 0)
+          (length 2.54)
+          (name "PG"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -2.54 -10.16 90)
+          (length 2.54)
+          (name "PAD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:Device__L"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "L"
+        (at -1.27 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "L"
+        (at 1.905 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Inductor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "inductor choke coil reactor magnetic"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Device__L_0_1"
+        (arc
+          (start 0 2.54)
+          (mid 0.6323 1.905)
+          (end 0 1.27)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 1.27)
+          (mid 0.6323 0.635)
+          (end 0 0)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 0)
+          (mid 0.6323 -0.635)
+          (end 0 -1.27)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start 0 -1.27)
+          (mid 0.6323 -1.905)
+          (end 0 -2.54)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Device__L_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:Device__C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Device__C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Device__C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:MAX809T_SOT23"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U"
+        (at 0 8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "MAX809T"
+        (at 0 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" "CM5_REV1:URD3"
+        (at -2.54 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX803-MAX810Z.pdf"
+        (at -2.54 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "MAX809T active-low push-pull supervisor;3.08V;SOT23-3"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "supply voltage supervisor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "SOT?23*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "MAX809T_SOT23_0_1"
+        (rectangle
+          (start -7.62 5.08)
+          (end 7.62 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "MAX809T_SOT23_1_1"
+        (pin output line
+          (at 10.16 0 180)
+          (length 2.54)
+          (name "~{RESET}"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 -7.62 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 7.62 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:Device__R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Device__R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Device__R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:power__PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "power__PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "power__PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:Device__Crystal_GND24"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "Y"
+        (at 3.175 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "Crystal_GND24"
+        (at 3.175 3.175 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Four pin crystal, GND on pins 2 and 4"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+        (at 0 -12.7 0)
+        (show_name yes)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+        (at 0 -15.24 0)
+        (show_name yes)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "quartz ceramic resonator oscillator"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "Crystal*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Device__Crystal_GND24_0_1"
+        (polyline
+          (pts
+            (xy -2.54 2.286)
+            (xy -2.54 3.556)
+            (xy 2.54 3.556)
+            (xy 2.54 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 0)
+            (xy -2.032 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 -2.286)
+            (xy -2.54 -3.556)
+            (xy 2.54 -3.556)
+            (xy 2.54 -2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -1.27)
+            (xy -2.032 1.27))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.143 2.54)
+          (end 1.143 -2.54)
+          (stroke
+            (width 0.3048)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -3.81)
+            (xy 0 -3.556))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.032 0)
+            (xy 2.54 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.032 -1.27)
+            (xy 2.032 1.27))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Device__Crystal_GND24_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 1.27)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 1.27)
+          (name "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 1.27)
+          (name "3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 1.27)
+          (hide yes)
+          (name "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "CM5R1_usb_microsd:EasyEDA__PUSB3F96X"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D402"
+        (at 0 13.716 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PUSB3F96X"
+        (at 0 11.176 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "EasyEDA:DFN2510A-10_L2.5-W1.0-P0.50-BL"
+        (at 0 -12.7 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" "https://lcsc.com/product-detail/Diodes-ESD_Nexperia-PUSB3F96_C478121.html"
+        (at 0 -15.24 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" ""
+        (at 0 1.27 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "EasyEDA__PUSB3F96X_0_1"
+        (rectangle
+          (start -6.35 10.16)
+          (end 6.35 -6.35)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type background)))
+        (circle
+          (center -5.08 8.89)
+          (radius 0.38)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 3.81 1.27)
+            (xy 3.81 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 3.81)
+            (xy 2.54 1.27)
+            (xy 1.27 -1.27)
+            (xy 3.81 -1.27)
+            (xy 2.54 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.27)
+            (xy 2.54 -3.81))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "EasyEDA__PUSB3F96X_1_1"
+        (pin passive line
+          (at -8.89 6.35 0)
+          (length 2.54)
+          (name "CH1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 3.81 0)
+          (length 2.54)
+          (name "CH2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 -3.81 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 1.27 0)
+          (length 2.54)
+          (name "CH3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 -1.27 0)
+          (length 2.54)
+          (name "CH4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 -1.27 0)
+          (length 2.54)
+          (hide yes)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 1.27 0)
+          (length 2.54)
+          (hide yes)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 -3.81 0)
+          (length 2.54)
+          (hide yes)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 3.81 0)
+          (length 2.54)
+          (hide yes)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -8.89 6.35 0)
+          (length 2.54)
+          (hide yes)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (wire
+    (pts
+      (xy 71.11999999999999 71.11999999999999)
+      (xy 66.04 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "96a9aed0-1241-48fa-b21b-4d7e5c9227d7"))
+  (global_label "USB3-1-D_N"
+    (shape bidirectional)
+    (at 66.04 71.12 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "13c751a9-ab83-4ed6-8b09-7adf28fa41f6"))
+  (wire
+    (pts
+      (xy 71.11999999999999 73.66)
+      (xy 66.04 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5d9d6d09-00a9-44f0-9933-df3cd5a03597"))
+  (global_label "USB3-1-D_P"
+    (shape bidirectional)
+    (at 66.04 73.66 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "ee4dc7ad-dc0c-4b06-9769-e42cce8ded27"))
+  (no_connect
+    (at 71.11999999999999 76.19999999999999)
+    (uuid "2ac0f8ad-a3e9-4424-8f79-b874be997b0a"))
+  (no_connect
+    (at 71.11999999999999 78.74)
+    (uuid "51c5606b-dcb2-4a1d-9ce7-17252de296be"))
+  (wire
+    (pts
+      (xy 71.11999999999999 81.28)
+      (xy 66.04 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1f931b89-5362-4f47-aa81-9e2dc6282cd4"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 66.04 81.28 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "cbcc3e75-501d-4b46-b005-ec2b49b14f54"))
+  (wire
+    (pts
+      (xy 71.11999999999999 83.82)
+      (xy 66.04 83.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9a8db636-38d5-4ea4-adda-cf01be93bf59"))
+  (global_label "RD_PORT2_CTL"
+    (shape bidirectional)
+    (at 66.04 83.82 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "2e53b086-ecb3-420c-9278-ef7ef0b165e8"))
+  (no_connect
+    (at 71.11999999999999 86.36)
+    (uuid "3b32c27f-30c5-49d6-94cf-e7e119dfa4dd"))
+  (no_connect
+    (at 71.11999999999999 88.89999999999999)
+    (uuid "17eb5b1d-41bb-487d-b9ab-79a97b239fe8"))
+  (no_connect
+    (at 71.11999999999999 91.44)
+    (uuid "77e207dd-29cb-45bb-8f77-14b9f8bb4ea1"))
+  (no_connect
+    (at 71.11999999999999 93.97999999999999)
+    (uuid "dd3e917b-2731-405e-a87e-bfc06157367b"))
+  (no_connect
+    (at 71.11999999999999 96.52)
+    (uuid "a154c7bc-4fe2-4e34-8872-fb652fb28c04"))
+  (wire
+    (pts
+      (xy 71.11999999999999 99.06)
+      (xy 66.04 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1a028fd-67d9-47b2-93b0-e8bfdd5556a0"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 66.04 99.06 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "f98b73f0-5182-4ff9-a787-aa93b33e6c93"))
+  (wire
+    (pts
+      (xy 71.11999999999999 101.6)
+      (xy 66.04 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "39367a66-b2fb-4a25-88ed-d26c331344a2"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 66.04 101.6 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "40ff2174-0216-427c-9ce4-ad5067e4a0a2"))
+  (wire
+    (pts
+      (xy 71.11999999999999 104.14)
+      (xy 66.04 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f709264e-3e92-4456-8313-f88a800205ac"))
+  (global_label "RD_CD_N"
+    (shape bidirectional)
+    (at 66.04 104.14 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "5c380cdd-bfd7-4fe3-b943-0a84a7ffef18"))
+  (wire
+    (pts
+      (xy 71.11999999999999 106.67999999999999)
+      (xy 66.04 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b0a84d81-77cf-4dd2-9cbb-cdc61e2a9b13"))
+  (global_label "RD_CORE18"
+    (shape bidirectional)
+    (at 66.04 106.68 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "ad10b039-bd6c-4882-8035-ff0f9b67070d"))
+  (wire
+    (pts
+      (xy 71.11999999999999 109.22)
+      (xy 66.04 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "abf093c9-9b28-42bd-8c04-faf831932afd"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 66.04 109.22 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "f0f5b0db-2894-4af2-a624-5e7d8e456604"))
+  (wire
+    (pts
+      (xy 71.11999999999999 111.75999999999999)
+      (xy 66.04 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a207c25d-b819-473e-99f7-2ab79dcfd4ad"))
+  (global_label "RD_SD_DAT1"
+    (shape bidirectional)
+    (at 66.04 111.76 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "cccc5bfc-d926-4c96-b934-20d95f150356"))
+  (wire
+    (pts
+      (xy 71.11999999999999 114.3)
+      (xy 66.04 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "113eb950-16be-4035-900c-fe259fa07ee0"))
+  (global_label "RD_SD_DAT0"
+    (shape bidirectional)
+    (at 66.04 114.3 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "d5118cb1-0fab-408f-97a2-bd0b534c1bb1"))
+  (no_connect
+    (at 71.11999999999999 116.83999999999999)
+    (uuid "269174bf-d447-4723-b538-04c4702e32d0"))
+  (no_connect
+    (at 71.11999999999999 119.38)
+    (uuid "5cf2c80f-ab8e-4839-b2e6-33954b3d5f94"))
+  (wire
+    (pts
+      (xy 71.11999999999999 121.91999999999999)
+      (xy 66.04 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "359c80b7-2bc6-43d1-9e9b-8b4bf9dc07cd"))
+  (global_label "RD_SD_CLK"
+    (shape bidirectional)
+    (at 66.04 121.92 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "069e03c3-eb56-438a-a7e7-5aa67c074f35"))
+  (no_connect
+    (at 71.11999999999999 124.46)
+    (uuid "3dfb3c2e-a058-49c1-ac89-b54de89bad20"))
+  (no_connect
+    (at 71.11999999999999 127)
+    (uuid "1d4dbea2-7aba-4025-8bd5-a4bb15349332"))
+  (wire
+    (pts
+      (xy 71.11999999999999 129.54)
+      (xy 66.04 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "43c1a96b-8aa5-44df-86c8-9fde2b852c00"))
+  (global_label "RD_SD_CMD"
+    (shape bidirectional)
+    (at 66.04 129.54 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "10e45fe0-1a58-4284-abf6-6630074d05b2"))
+  (wire
+    (pts
+      (xy 71.11999999999999 132.07999999999998)
+      (xy 66.04 132.08))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c27eea33-da62-439b-8cfe-ca7f9b902c08"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 66.04 132.08 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "4b3a90a7-6799-41ee-8721-7741b2dc4cb1"))
+  (wire
+    (pts
+      (xy 132.07999999999998 71.11999999999999)
+      (xy 137.16 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "475adc16-2ec6-4bc7-8f42-c82c6316cb1a"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 137.16 71.12 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "07b870c3-6b98-484e-8f70-50dd6a222eb8"))
+  (wire
+    (pts
+      (xy 132.07999999999998 73.66)
+      (xy 137.16 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4dc828d4-0d73-4d20-ba28-bba41ff95167"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 137.16 73.66 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "7c415ba7-f893-41dc-b506-9ffe45d76166"))
+  (wire
+    (pts
+      (xy 132.07999999999998 76.19999999999999)
+      (xy 137.16 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3ca3ac66-b223-4986-b533-ebf3ba6b62df"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 137.16 76.2 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "4dcbcaf2-6bc6-4fe8-bc72-7e84b76b5156"))
+  (no_connect
+    (at 132.07999999999998 78.74)
+    (uuid "594303db-34a0-4f50-813b-e456467ff45c"))
+  (no_connect
+    (at 132.07999999999998 81.28)
+    (uuid "4012f9d6-05d7-4d10-af25-2a24304939d2"))
+  (no_connect
+    (at 132.07999999999998 83.82)
+    (uuid "4fb6b416-11da-48c6-8ab7-b666136e6398"))
+  (wire
+    (pts
+      (xy 132.07999999999998 86.36)
+      (xy 137.16 86.36))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d4da4183-adfd-49a0-91ac-b0ca3827774f"))
+  (global_label "RD_SD_DAT3"
+    (shape bidirectional)
+    (at 137.16 86.36 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "c8d6dab8-9b47-4bbd-93ed-100f5c8415e2"))
+  (wire
+    (pts
+      (xy 132.07999999999998 88.89999999999999)
+      (xy 137.16 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4e8fb5a9-1009-4c64-b893-5445ff00100b"))
+  (global_label "RD_SD_DAT2"
+    (shape bidirectional)
+    (at 137.16 88.9 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "884a7e0c-efb4-42e5-8b89-fc87aa6be00c"))
+  (wire
+    (pts
+      (xy 132.07999999999998 91.44)
+      (xy 137.16 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "228ca58d-6c52-49cb-b349-880c8d78316e"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 137.16 91.44 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "a4d490af-1594-4685-ade5-2fdacfe08b13"))
+  (wire
+    (pts
+      (xy 132.07999999999998 93.97999999999999)
+      (xy 137.16 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3502db73-a3d7-4c49-bb8b-f89e8892f63e"))
+  (global_label "RD_CARD_EN"
+    (shape bidirectional)
+    (at 137.16 93.98 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "e8682256-caf1-48d9-8d29-d6741a3455c6"))
+  (no_connect
+    (at 132.07999999999998 96.52)
+    (uuid "231655ca-572c-4767-aa9c-9dda5b966f14"))
+  (no_connect
+    (at 132.07999999999998 99.06)
+    (uuid "04d6f2ef-1454-4592-af34-87f343dfac50"))
+  (wire
+    (pts
+      (xy 132.07999999999998 101.6)
+      (xy 137.16 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8b8eb2a0-2c28-4039-a87d-9f4cc734c5c6"))
+  (global_label "RD_RESET_N"
+    (shape bidirectional)
+    (at 137.16 101.6 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "76edd8be-ff9a-4fa5-933e-fce0fc0f4313"))
+  (wire
+    (pts
+      (xy 132.07999999999998 104.14)
+      (xy 137.16 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6cc349b8-64af-4b58-8660-c211078ec92f"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 137.16 104.14 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "c866be1b-ae25-4694-8693-7e19a563a07a"))
+  (wire
+    (pts
+      (xy 132.07999999999998 106.67999999999999)
+      (xy 137.16 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6b50b35a-2074-41aa-b83b-97cbf1d70b33"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 137.16 106.68 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "de51db06-38bd-4de7-a52d-651cf062eaff"))
+  (wire
+    (pts
+      (xy 132.07999999999998 109.22)
+      (xy 137.16 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "de2426a5-0d1a-4a5f-ae7e-e02b42043180"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 137.16 109.22 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "91077e50-e8c7-4c43-a2f2-71c39b19ceb2"))
+  (wire
+    (pts
+      (xy 132.07999999999998 111.75999999999999)
+      (xy 137.16 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "13671614-f5a4-45d4-8693-99f4d5158059"))
+  (global_label "RD_UP_DP"
+    (shape bidirectional)
+    (at 137.16 111.76 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "42534f67-7593-4408-8f85-35fb4efa978c"))
+  (wire
+    (pts
+      (xy 132.07999999999998 114.3)
+      (xy 137.16 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "41e409d5-6c22-40a2-8875-354e82f0259a"))
+  (global_label "RD_UP_DM"
+    (shape bidirectional)
+    (at 137.16 114.3 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "b21e71b2-e5b9-4867-9c6f-f67a5f3e435a"))
+  (wire
+    (pts
+      (xy 132.07999999999998 116.83999999999999)
+      (xy 137.16 116.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1689e1b5-6b21-40b5-98ab-493f9dfe4ef8"))
+  (global_label "RD_XTAL2"
+    (shape bidirectional)
+    (at 137.16 116.84 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "0ca9b906-6f4a-47bd-8fef-dd19c2e412c8"))
+  (wire
+    (pts
+      (xy 132.07999999999998 119.38)
+      (xy 137.16 119.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "70de2c4c-24c6-435e-8148-abb7a16834a9"))
+  (global_label "RD_XTAL1"
+    (shape bidirectional)
+    (at 137.16 119.38 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "8c5d9c64-7049-4e6d-ab71-8aeb1ca9d4fa"))
+  (wire
+    (pts
+      (xy 132.07999999999998 121.91999999999999)
+      (xy 137.16 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "100770d0-3a8d-4469-a6b2-12621193ae85"))
+  (global_label "RD_PLL18"
+    (shape bidirectional)
+    (at 137.16 121.92 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "ee694150-a562-4620-b8f0-5d0afa918204"))
+  (wire
+    (pts
+      (xy 132.07999999999998 124.46)
+      (xy 137.16 124.46))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b5beb33b-4078-456d-839c-8b67e916a284"))
+  (global_label "RD_RBIAS"
+    (shape bidirectional)
+    (at 137.16 124.46 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "a5c6f13d-5320-4dd7-ba4b-de210eb22555"))
+  (wire
+    (pts
+      (xy 132.07999999999998 127)
+      (xy 137.16 127))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c0e197c9-364c-4571-9ff4-b256077dffad"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 137.16 127 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "ee11677e-6aec-4f6a-89b4-0cab6a3651c9"))
+  (wire
+    (pts
+      (xy 132.07999999999998 129.54)
+      (xy 137.16 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a24b9f1e-b956-4f17-9ab2-0d77bb52ad2c"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 137.16 129.54 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "27df7893-87e4-4526-9192-8b02deebc7ee"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:CarrierRev1__USB2642")
+    (at 101.6 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2b0f20b3-163a-4312-aa49-c7588b990cbc")
+    (property "Reference" "URD1"
+      (at 107.94999999999999 60.959999999999994 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "USB2642-I/ML"
+      (at 107.94999999999999 64.77 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:URD1"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "URD1")
+          (unit 1))))
+    (property "LCSC" "C628603"
+      (at 101.6 101.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "4b692529-0c35-481b-899b-9c557dd07f5e"))
+    (pin "2"
+      (uuid "b00a8d2c-19ae-420a-b7c3-8cc1dee25dbf"))
+    (pin "3"
+      (uuid "8e2db849-cf8c-4085-a281-2d9485c15e5d"))
+    (pin "4"
+      (uuid "08ed88fe-6119-4d44-b276-ff7a683a9372"))
+    (pin "5"
+      (uuid "fe5e336c-6cca-4004-bfd7-81ae1641200d"))
+    (pin "6"
+      (uuid "ff56d486-d58c-4d12-81c4-3ca7b3cb5a2e"))
+    (pin "7"
+      (uuid "4b7bc3c8-d2c6-45eb-aae0-6f59ba2982c2"))
+    (pin "8"
+      (uuid "7d6e7046-6465-4dc9-bd9c-b5afebc1c511"))
+    (pin "9"
+      (uuid "7b44be48-1766-4b32-afa9-4d8857219d36"))
+    (pin "10"
+      (uuid "3d5ed2c5-f182-4931-af06-828a93c3425c"))
+    (pin "11"
+      (uuid "958270aa-7799-4760-aacc-0890f7003373"))
+    (pin "12"
+      (uuid "9cb3d6eb-a3ab-42d7-b16b-980465848749"))
+    (pin "13"
+      (uuid "17abd382-8698-4eef-a49b-48abe5b2115e"))
+    (pin "14"
+      (uuid "8022a37b-e4ee-4f5c-85e2-59a975ec6dfa"))
+    (pin "15"
+      (uuid "45ee4712-2fb0-4428-993c-9a686831f600"))
+    (pin "16"
+      (uuid "1ecb51e4-d003-4205-bde2-96eece0894ce"))
+    (pin "17"
+      (uuid "a8b33ed4-716e-4684-808b-66d35c2e3b57"))
+    (pin "18"
+      (uuid "9045dd97-b45b-423d-b67f-c8a648f38183"))
+    (pin "19"
+      (uuid "6bba0ae8-9516-43a2-b01a-50680ac04932"))
+    (pin "20"
+      (uuid "acfd197a-bb71-4911-b466-6c026bb2b4fc"))
+    (pin "21"
+      (uuid "bf135c73-7c7d-46f5-bc2d-c4a44a47d631"))
+    (pin "22"
+      (uuid "d4f96e44-f3e6-4579-affd-cf7dcdd05ac9"))
+    (pin "23"
+      (uuid "cd61507f-e0f6-40df-bde9-b2951f5bd765"))
+    (pin "24"
+      (uuid "67a3df5c-150a-4252-872d-e8d65d1280a4"))
+    (pin "25"
+      (uuid "882af503-77cf-4e67-930f-101a132779a0"))
+    (pin "26"
+      (uuid "7a174dc5-599c-4f87-bc5d-5492b2c5abc9"))
+    (pin "27"
+      (uuid "336c8280-0df3-4120-a15f-e8b0dd65a5b1"))
+    (pin "28"
+      (uuid "4b6afc17-f470-44a0-b5f3-95df9f874c18"))
+    (pin "29"
+      (uuid "f03a4159-32f6-4c22-9aec-d9ecf385e478"))
+    (pin "30"
+      (uuid "904482d1-19c0-4513-9311-3383831aefab"))
+    (pin "31"
+      (uuid "ed4c977c-045e-48d3-a792-a8e1ba373a21"))
+    (pin "32"
+      (uuid "655e63ea-7319-481f-afbf-f4bd8d996acb"))
+    (pin "33"
+      (uuid "8412a006-8c37-4ca1-8fa5-8a67b2ec33d2"))
+    (pin "34"
+      (uuid "a898b99d-6ba1-45c5-8e73-1b8f8e025d9a"))
+    (pin "35"
+      (uuid "8a2570de-935f-4fa4-90e0-78caee4d383d"))
+    (pin "36"
+      (uuid "f7487367-99d8-44ae-9879-66a8c761c20a"))
+    (pin "37"
+      (uuid "6ead692c-4c3a-449c-afa7-a2cdeb9659e9"))
+    (pin "38"
+      (uuid "28707c2c-d197-46a9-94ef-d7a6458462d7"))
+    (pin "39"
+      (uuid "89a662c5-589a-471a-b172-072b7dda1d8c"))
+    (pin "40"
+      (uuid "d278150d-9db5-4f5a-a17c-d86726be660e"))
+    (pin "41"
+      (uuid "fb22ebe5-489c-4dbb-831d-0ea1ba91c27a"))
+    (pin "42"
+      (uuid "b1effa6e-e934-4b4f-bae8-df65818db9f4"))
+    (pin "43"
+      (uuid "bf494c8e-ee5e-4ee7-b869-f5c07ba8ddd3"))
+    (pin "44"
+      (uuid "3472c4b1-0b67-4cac-9d84-5f1b4e467fec"))
+    (pin "45"
+      (uuid "db037d0e-7f3d-4b48-9fea-1b3e6477cb03"))
+    (pin "46"
+      (uuid "0071246c-842a-41ad-be98-22be786e750f"))
+    (pin "47"
+      (uuid "80b6ca8f-dc99-4304-bbe2-c26fc02071dd"))
+    (pin "48"
+      (uuid "9319c539-6fb2-4e7b-9dbb-adace6141189"))
+    (pin "49"
+      (uuid "4329c47f-ff58-4395-8438-8ce00929df32"))
+    (property "MPN" "USB2642T-I/ML"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Microchip Technology"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB2642-Data-Sheet-DS00001578F.pdf"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Part Description" "USB2642T-I/ML (tape and reel of USB2642-I/ML) 7x7mm QFN48 ML;exposedGNDpad49"
+      (at 101.6 101.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 228.6 86.36)
+      (xy 228.6 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8839c56d-cc6e-457c-8a0d-91c1bb4c52b3"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 228.6 91.44 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "f60f5142-bbd3-489b-9778-aa806f36d832"))
+  (wire
+    (pts
+      (xy 218.44 68.58)
+      (xy 213.36 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "10c5a0a7-13c7-4815-bea9-c860905a41d5"))
+  (global_label "+5V"
+    (shape bidirectional)
+    (at 213.36 68.58 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "fa728131-2e45-42d9-9edf-0264a94f2b0d"))
+  (wire
+    (pts
+      (xy 218.44 71.12)
+      (xy 213.36 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a4eeb86a-0ff9-424b-979e-c274531fbfdd"))
+  (global_label "+3V3_PI"
+    (shape bidirectional)
+    (at 213.36 71.12 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "7643d1a8-0576-415a-bb4d-43bfebae7693"))
+  (wire
+    (pts
+      (xy 231.14 86.36)
+      (xy 231.14 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2dca53b9-09ae-4327-81b3-b9cf7161ab29"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 231.14 91.44 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "b1048477-1a2f-42ba-98eb-c3437d9c3ed4"))
+  (wire
+    (pts
+      (xy 238.76 73.66)
+      (xy 243.84 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f5605e3b-3541-477f-802e-cca18a4adffb"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 243.84 73.66 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "bdcada54-d1d7-4e2c-81a1-78a2368ab3fb"))
+  (wire
+    (pts
+      (xy 238.76 71.12)
+      (xy 243.84 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "80d9ccfa-a417-4178-9312-6d735705a479"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 243.84 71.12 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "007b302e-8a49-4fc0-8214-a13d38dd40b8"))
+  (wire
+    (pts
+      (xy 238.76 68.58)
+      (xy 243.84 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bc5df788-4922-4341-a201-e3eb9e46f29d"))
+  (global_label "RD_LX"
+    (shape bidirectional)
+    (at 243.84 68.58 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "4b4c061a-c915-4902-85ac-b63bbfd84e7b"))
+  (no_connect
+    (at 218.44 78.74000000000001)
+    (uuid "59cdc15a-ecf6-4b8c-a84c-fac7cbe3efdb"))
+  (wire
+    (pts
+      (xy 226.06 86.36)
+      (xy 226.06 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b645ab12-a898-4e15-a960-fce642f9c523"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 226.06 91.44 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "2884bed8-2efe-4714-bd5f-2399c68448da"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Regulator_Switching__TPS62162DSG")
+    (at 228.6 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "949543b7-d6cf-47a3-9d86-c9a28141f629")
+    (property "Reference" "URD2"
+      (at 234.95 60.96 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TPS62162DSGR"
+      (at 234.95 64.77000000000001 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:URD2"
+      (at 228.6 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "URD2")
+          (unit 1))))
+    (pin "1"
+      (uuid "69f21c9e-d372-44c8-83cf-b62db2251fcd"))
+    (pin "2"
+      (uuid "81f031a3-7cf5-4f22-acaa-870ea4253273"))
+    (pin "3"
+      (uuid "9954ce85-af0c-4ed0-967d-5a13097eb5f7"))
+    (pin "4"
+      (uuid "b34424bb-00f6-444c-9bcf-3ab8c4351455"))
+    (pin "5"
+      (uuid "a5062d01-aa33-40b6-80f0-61f7baf284f6"))
+    (pin "6"
+      (uuid "c66c4b82-6b3e-4a95-845e-24f4a7fa0921"))
+    (pin "7"
+      (uuid "171318f5-52b1-490e-8d24-20b0ef630c60"))
+    (pin "8"
+      (uuid "38930d9d-dbf8-4e38-9596-1fe09d4d1724"))
+    (pin "9"
+      (uuid "0db82583-382e-45c2-961d-078c1bb4794b"))
+    (property "MPN" "TPS62162DSGR"
+      (at 228.6 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 228.6 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps62160.pdf"
+      (at 228.6 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Part Description" "TPS62162DSGR 2x2mm WSON8 DSG;exposedGNDpad9"
+      (at 228.6 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 304.8 72.39)
+      (xy 304.8 67.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "20fa25a0-9514-4e8c-b2aa-51e9a80fb4ac"))
+  (global_label "RD_LX"
+    (shape bidirectional)
+    (at 304.8 67.31 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "9891721a-c5a8-47e2-9c8b-f03cc980745f"))
+  (wire
+    (pts
+      (xy 304.8 80.01)
+      (xy 304.8 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1d377d9c-c70c-4173-b574-b18b326b144b"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 304.8 85.09 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "6fe7ac99-8bfa-4f23-96d6-f1f39e91485f"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__L")
+    (at 304.8 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "51a6d3de-1816-4461-9895-17ccdfa3d739")
+    (property "Reference" "LRD1"
+      (at 311.15000000000003 74.93 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "SRP4020TA-2R2M"
+      (at 311.15000000000003 77.47 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:LRD1"
+      (at 304.8 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "LRD1")
+          (unit 1))))
+    (pin "1"
+      (uuid "72db1e0e-6b4e-4dd4-9e95-b2a6850ccffb"))
+    (pin "2"
+      (uuid "69ca0800-8a7b-4bc3-b714-02ea1bbfab1a"))
+    (property "MPN" "SRP4020TA-2R2M"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Bourns"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SRP4020TA.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 381 72.39)
+      (xy 381 67.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b11794e5-7439-45ae-9ac7-712dfb82282f"))
+  (global_label "+5V"
+    (shape bidirectional)
+    (at 381 67.31 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "9424e865-704d-40a1-9086-1bae09b94aab"))
+  (wire
+    (pts
+      (xy 381 80.01)
+      (xy 381 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cbbe895a-7608-4ee4-94b1-de395b03e9ea"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 381 85.09 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "3dc2ab10-c2ea-4b98-b1d7-0a86341f1771"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 381 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6032df38-fa86-46ac-8e6b-5ed0143b423e")
+    (property "Reference" "CRD20"
+      (at 387.35 74.93 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10u 10V X7R"
+      (at 387.35 77.47 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD20"
+      (at 381 76.2 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD20")
+          (unit 1))))
+    (pin "1"
+      (uuid "0f192699-729e-4e04-9979-4115a3a83c8a"))
+    (pin "2"
+      (uuid "be8447fe-bd6d-49fa-9488-cb33dabbd91c")))
+  (wire
+    (pts
+      (xy 304.8 123.19)
+      (xy 304.8 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b5d49d37-1b2d-4845-af68-0c346600c818"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 304.8 118.11 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "c9214762-169b-4ea6-a3c6-1cefc23fe4ee"))
+  (wire
+    (pts
+      (xy 304.8 130.81)
+      (xy 304.8 135.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "77b77df2-7fbd-458c-8d19-c4ad353a7db5"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 304.8 135.89 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "1287b96b-a6d7-4afc-b177-70103c2383d4"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 304.8 127 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "19023711-844e-4c8e-97a7-56db7acdd98d")
+    (property "Reference" "CRD22"
+      (at 311.15000000000003 125.73 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "22u 10V X7R"
+      (at 311.15000000000003 128.27 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD22"
+      (at 304.8 127 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD22")
+          (unit 1))))
+    (pin "1"
+      (uuid "a8e6d680-cc7a-489a-b772-805de49ed4ec"))
+    (pin "2"
+      (uuid "1946cd14-ef5e-43f7-ab33-ef3a4dd3e408")))
+  (wire
+    (pts
+      (xy 238.76 254)
+      (xy 243.84 254))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2c2f6f47-7a15-4e98-8af8-084a99a232af"))
+  (global_label "RD_RESET_N"
+    (shape bidirectional)
+    (at 243.84 254 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "6cdb8ed3-63d5-4b13-ae77-2da0fd9ee163"))
+  (wire
+    (pts
+      (xy 228.6 261.62)
+      (xy 228.6 266.7))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "135a8b8f-2f9c-4111-b3e8-0336f2454754"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 228.6 266.7 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "e8b65ccf-b7dc-4377-b1f4-cb363ddef062"))
+  (wire
+    (pts
+      (xy 228.6 246.38)
+      (xy 228.6 241.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5f02e0fd-3774-434c-918c-a210882fe48f"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 228.6 241.3 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "8d20d6f6-9590-468a-abdc-6c508eaa12ec"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:MAX809T_SOT23")
+    (at 228.6 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ecd53155-f770-4c36-b5a4-39c229bc47e0")
+    (property "Reference" "URD3"
+      (at 234.95 238.76 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "MAX809TEUR+T"
+      (at 234.95 242.57 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:URD3"
+      (at 228.6 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "URD3")
+          (unit 1))))
+    (property "MPN" "MAX809TEUR+T"
+      (at 228.6 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Analog Devices / Maxim Integrated"
+      (at 228.6 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX803-MAX810Z.pdf"
+      (at 228.6 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Part Description" "3.08V push-pull active-low reset,SOT23-3;threshold margin reviewed -40..85C"
+      (at 228.6 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "adddfe0f-c612-4ef3-a4fc-b6e36bcc3952"))
+    (pin "2"
+      (uuid "5c51c417-3c7d-4054-be40-c7f7bd7d5740"))
+    (pin "3"
+      (uuid "9f7d99f0-a8a7-41c7-8a8d-439c4fd94ff2")))
+  (wire
+    (pts
+      (xy 50.8 173.99)
+      (xy 50.8 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9d4e3d17-62f3-46f3-8bda-63d371a998dc"))
+  (global_label "RD_RBIAS"
+    (shape bidirectional)
+    (at 50.8 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "df8c188d-707a-4df2-a167-de4915b21823"))
+  (wire
+    (pts
+      (xy 50.8 181.61)
+      (xy 50.8 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9dea4091-fab5-49ca-a3c7-5b5e95b44301"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 50.8 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "4f79f9dc-f87b-49a0-a9a3-0e7f1a592462"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__R")
+    (at 50.8 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "846dd90e-2f54-4cb0-a953-d5a0b8418078")
+    (property "Reference" "RRD1"
+      (at 57.15 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "12k 1%"
+      (at 57.15 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:RRD1"
+      (at 50.8 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "RRD1")
+          (unit 1))))
+    (pin "1"
+      (uuid "cd52b4de-eaea-4ecc-a45a-841f1a3d9cea"))
+    (pin "2"
+      (uuid "7614db65-08a6-41ff-a336-ea2b05720a14")))
+  (wire
+    (pts
+      (xy 152.4 173.99)
+      (xy 152.4 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c2a112e5-ee80-4b0f-85de-752878da4884"))
+  (global_label "RD_CARD_EN"
+    (shape bidirectional)
+    (at 152.4 168.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "4e7f3885-0a29-43c6-a71f-ff014c1c61d9"))
+  (wire
+    (pts
+      (xy 152.4 181.61)
+      (xy 152.4 186.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "33e30e17-4938-4ebc-ac90-bee2c22a5212"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 152.4 186.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "961c4f33-1ea4-4ec8-a545-88638491b4e8"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__R")
+    (at 152.4 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ef922fe1-7f5f-4f29-9d5d-4dbe135e1a9e")
+    (property "Reference" "RRD3"
+      (at 158.75 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "47k"
+      (at 158.75 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:RRD3"
+      (at 152.4 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "RRD3")
+          (unit 1))))
+    (pin "1"
+      (uuid "e5b18c28-48cf-4f3b-b078-3a0b892a85a3"))
+    (pin "2"
+      (uuid "da9e90bb-db75-4c3b-b594-10493f58ed5d")))
+  (wire
+    (pts
+      (xy 50.8 224.79)
+      (xy 50.8 219.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "36f23028-3c3a-412b-bc03-63f136b17965"))
+  (global_label "RD_CORE18"
+    (shape bidirectional)
+    (at 50.8 219.71 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "ec284acf-f9cf-43ba-bc15-daccb9c0023c"))
+  (wire
+    (pts
+      (xy 50.8 232.41)
+      (xy 50.8 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "147c44f8-73ad-4221-9045-61fb319af8c7"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 50.8 237.49 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "a66ca2ee-f392-4741-a06f-1359a60c96ad"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 50.8 228.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e64730d8-6d70-492c-84c4-5f00d6086b58")
+    (property "Reference" "CRD1"
+      (at 57.15 227.32999999999998 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1u"
+      (at 57.15 229.87 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD1"
+      (at 50.8 228.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD1")
+          (unit 1))))
+    (pin "1"
+      (uuid "a2400e83-8781-4b3d-957c-46fe04d27735"))
+    (pin "2"
+      (uuid "68aa1c68-19b7-4494-8b70-e848f0f76893")))
+  (wire
+    (pts
+      (xy 101.6 224.79)
+      (xy 101.6 219.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3b06003d-bf91-4345-b839-80ab59790ec0"))
+  (global_label "RD_PLL18"
+    (shape bidirectional)
+    (at 101.6 219.71 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "6901c9c9-29c0-4441-a54b-176b8e9e3dc7"))
+  (wire
+    (pts
+      (xy 101.6 232.41)
+      (xy 101.6 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6b432147-2d51-4aed-9345-2f614c13ac3a"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 101.6 237.49 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "6669f29c-8f11-42df-be38-e7bebb9d3e2e"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 101.6 228.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "17589275-d064-4a04-bd1f-091adfea74a8")
+    (property "Reference" "CRD2"
+      (at 107.94999999999999 227.32999999999998 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1u"
+      (at 107.94999999999999 229.87 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD2"
+      (at 101.6 228.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD2")
+          (unit 1))))
+    (pin "1"
+      (uuid "70cdb5dc-3428-4838-81c5-7173053378cd"))
+    (pin "2"
+      (uuid "2d693745-fa5a-421e-9df5-864fb1010e34")))
+  (wire
+    (pts
+      (xy 50.8 300.99)
+      (xy 50.8 295.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d8844f0c-cd39-4ae8-aafd-4bcaf081a9c3"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 50.8 295.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "41033225-e467-4e48-ab69-6710057e2196"))
+  (wire
+    (pts
+      (xy 50.8 308.61)
+      (xy 50.8 313.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e313b60a-0a93-4f93-a0ed-559f2a091113"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 50.8 313.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "259633cc-a32b-4da8-8752-4eed7905f3c5"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 50.8 304.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "dedcf5d0-311d-483a-bce4-7176e3ba01cc")
+    (property "Reference" "CRD3"
+      (at 57.15 303.53000000000003 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10u 25V X7S; effective >=4.7u"
+      (at 57.15 306.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD3"
+      (at 50.8 304.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD3")
+          (unit 1))))
+    (property "LCSC" "C109040"
+      (at 50.8 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "c107e712-7968-49fe-9014-d6fd8ab090e1"))
+    (pin "2"
+      (uuid "8e2e4319-a49a-4a64-a5fb-44396ccce4f9"))
+    (property "MPN" "GRM21BC71E106KE11L"
+      (at 50.8 304.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Murata"
+      (at 50.8 304.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AC"
+      (at 50.8 304.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 101.6 300.99)
+      (xy 101.6 295.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "40632fef-bbb0-4bb9-a3f3-82f73737d0aa"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 101.6 295.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "1e1b053c-9821-4527-8396-0f69f0492313"))
+  (wire
+    (pts
+      (xy 101.6 308.61)
+      (xy 101.6 313.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "93f4372b-c63e-4fa8-b7c0-a94010da4e85"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 101.6 313.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "87899f41-b7ce-43a3-8fb7-9ed1e73a9ca2"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 101.6 304.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "98286272-9f66-4a8e-9941-00a7cf8f0d26")
+    (property "Reference" "CRD4"
+      (at 107.94999999999999 303.53000000000003 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10u 25V X7S; effective >=4.7u"
+      (at 107.94999999999999 306.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD4"
+      (at 101.6 304.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD4")
+          (unit 1))))
+    (property "LCSC" "C109040"
+      (at 101.6 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "213b9418-5b41-479c-995a-660f71b5fa6c"))
+    (pin "2"
+      (uuid "17ebc683-d6b2-4eb4-89db-bcd6c68902db"))
+    (property "MPN" "GRM21BC71E106KE11L"
+      (at 101.6 304.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Murata"
+      (at 101.6 304.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AC"
+      (at 101.6 304.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 152.39999999999998 300.99)
+      (xy 152.4 295.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bdc966f3-1c2e-4c4f-a3f9-750b1b615daf"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 152.4 295.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "d4ab9925-9d6e-4266-89df-83ab0c7d1782"))
+  (wire
+    (pts
+      (xy 152.39999999999998 308.61)
+      (xy 152.4 313.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6f848464-25bb-431d-972d-92439504e846"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 152.4 313.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "a6d5e3b3-afcb-47ea-ae37-6c7aacc64857"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 152.39999999999998 304.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e944944f-d9c2-4825-a221-3028f7f058f8")
+    (property "Reference" "CRD5"
+      (at 158.74999999999997 303.53000000000003 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 158.74999999999997 306.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD5"
+      (at 152.39999999999998 304.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD5")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 152.39999999999998 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 152.39999999999998 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 152.39999999999998 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "669f9158-3ed7-4c34-8f83-9f753ae0f4a2"))
+    (pin "2"
+      (uuid "346b74d8-0c98-4a26-a028-9b5a97541536")))
+  (wire
+    (pts
+      (xy 203.2 300.99)
+      (xy 203.2 295.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fa097c67-0e3e-4d6b-bc57-a40374b21982"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 203.2 295.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "db3967ea-3857-4897-8aeb-0eb0a386b531"))
+  (wire
+    (pts
+      (xy 203.2 308.61)
+      (xy 203.2 313.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "46fa9753-5596-494c-bb23-f4b6b1fbb0e7"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 203.2 313.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "3f1d9479-be99-4963-bb73-59d0d1b21d3e"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 203.2 304.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e907fee0-eab0-47ca-8fc5-2709dbc38d43")
+    (property "Reference" "CRD6"
+      (at 209.54999999999998 303.53000000000003 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 209.54999999999998 306.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD6"
+      (at 203.2 304.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD6")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 203.2 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 203.2 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 203.2 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "5056aaa6-0e4a-4df1-bad2-eb1b966ea907"))
+    (pin "2"
+      (uuid "0ec75050-8663-4aaf-a4b4-2c67a172d287")))
+  (wire
+    (pts
+      (xy 50.8 351.79)
+      (xy 50.8 346.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "67b8336c-b1fa-47b2-b14e-6638b873a248"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 50.8 346.71 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "2e61f842-02a9-448a-85a2-495c865dc343"))
+  (wire
+    (pts
+      (xy 50.8 359.41)
+      (xy 50.8 364.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ee39929a-8bc4-46c3-b958-21159503ff54"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 50.8 364.49 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "1d6f5f83-7b5a-4e6a-a792-f1b731102e32"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 50.8 355.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ab23e2ce-90f2-47df-bc15-a863757b0e8e")
+    (property "Reference" "CRD7"
+      (at 57.15 354.33000000000004 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 57.15 356.87 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD7"
+      (at 50.8 355.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD7")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 50.8 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 50.8 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 50.8 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "e61f4765-9242-429a-9c1f-43a4ab0dbc3f"))
+    (pin "2"
+      (uuid "610d4e63-ceb6-46bb-ae39-49d5f0206b7e")))
+  (wire
+    (pts
+      (xy 101.6 351.79)
+      (xy 101.6 346.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "938c3e55-9158-4e17-b343-358f21331760"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 101.6 346.71 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "f647e0f2-beaf-4483-824c-41ffb3d9c973"))
+  (wire
+    (pts
+      (xy 101.6 359.41)
+      (xy 101.6 364.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2f54df67-3b56-4027-a77e-129caaeb6529"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 101.6 364.49 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "c48b8ff1-01ed-47d1-8329-7b876ccc48ad"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 101.6 355.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "026eb273-191f-41bf-98fc-5296a467f9e8")
+    (property "Reference" "CRD8"
+      (at 107.94999999999999 354.33000000000004 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 107.94999999999999 356.87 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD8"
+      (at 101.6 355.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD8")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 101.6 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 101.6 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 101.6 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "106209b3-e2ce-43cd-b5c6-6adf011263c5"))
+    (pin "2"
+      (uuid "cb2d0832-74e7-4c6c-8e21-d7a9a7d6f552")))
+  (wire
+    (pts
+      (xy 152.39999999999998 351.79)
+      (xy 152.4 346.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a7aa7a08-ccb6-476b-a129-046898741ce3"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 152.4 346.71 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "efda560d-e61a-42c3-8c71-a7de6c5aab79"))
+  (wire
+    (pts
+      (xy 152.39999999999998 359.41)
+      (xy 152.4 364.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e7a8515d-039c-40ed-b906-e625b7c1dc37"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 152.4 364.49 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "d471c442-50c8-443a-bbef-33715da5c589"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 152.39999999999998 355.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7913db36-23c2-442d-9139-7d7e17347586")
+    (property "Reference" "CRD9"
+      (at 158.74999999999997 354.33000000000004 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 158.74999999999997 356.87 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD9"
+      (at 152.39999999999998 355.6 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD9")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 152.39999999999998 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 152.39999999999998 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 152.39999999999998 355.6 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "dd27eec1-9537-437d-a442-ca9d04cf81a2"))
+    (pin "2"
+      (uuid "159dcde5-3840-40b9-a4d3-d6cbca2e1840")))
+  (wire
+    (pts
+      (xy 355.6 177.8)
+      (xy 355.6 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3c491f11-eb81-400d-9abf-b27ff8e5547d"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 355.6 182.88 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "e23f5af9-de4e-4de8-9c99-44bdea073482"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:power__PWR_FLAG")
+    (at 355.6 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1a5196fd-0cc6-42c9-810f-0f5747519ba8")
+    (property "Reference" "#FLG_RD1"
+      (at 361.95000000000005 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "PWR_FLAG"
+      (at 361.95000000000005 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 355.6 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "#FLG_RD1")
+          (unit 1))))
+    (pin "1"
+      (uuid "14853c46-cf2d-4cc6-b20e-ebc1c4a6653f")))
+  (wire
+    (pts
+      (xy 326.39 254)
+      (xy 321.31 254))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "112bca00-4a98-4027-8c77-54dac1bc7bd3"))
+  (global_label "RD_XTAL1"
+    (shape bidirectional)
+    (at 321.31 254 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "8430c4de-de5c-47d0-90bb-acd10fa9ec4c"))
+  (wire
+    (pts
+      (xy 330.2 259.08)
+      (xy 330.2 264.16))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6527e9e8-5acd-4a8d-9544-eb0eb6b2085c"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 330.2 264.16 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "071ef461-0552-4f6a-a09c-e85ca5f083a3"))
+  (wire
+    (pts
+      (xy 334.01 254)
+      (xy 339.09 254))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "40260bd8-be4a-449a-9186-87f3590ef288"))
+  (global_label "RD_XTAL2"
+    (shape bidirectional)
+    (at 339.09 254 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "eff9699e-ff99-4581-9665-468ea82b0f71"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__Crystal_GND24")
+    (at 330.2 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "17a0ffaf-d2c0-430f-be07-2424d3c62b90")
+    (property "Reference" "YRD1"
+      (at 336.55 252.73 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "ABM8-24.000MHZ-B2-T CL18pF"
+      (at 336.55 255.27 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:YRD1"
+      (at 330.2 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "YRD1")
+          (unit 1))))
+    (pin "1"
+      (uuid "3b25aef3-09bc-4402-96e0-da278d3c71f2"))
+    (pin "2"
+      (uuid "860a6438-1d89-4307-8ebd-78f33379e24f"))
+    (pin "3"
+      (uuid "6bf305be-dd45-4d6e-802e-fa23e4e0e603"))
+    (pin "4"
+      (uuid "afa1bb8c-1ba8-4cd8-9d27-721805ef1f0c"))
+    (property "MPN" "ABM8-24.000MHZ-B2-T"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Abracon"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://abracon.com/parametric/crystals/ABM8-24.000MHZ-B2-T"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 381 250.19)
+      (xy 381 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "26199a2b-7b86-4b53-b921-0172a8b2d861"))
+  (global_label "RD_XTAL1"
+    (shape bidirectional)
+    (at 381 245.11 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "9be9a566-7763-4eef-b4af-7d000ef38c5e"))
+  (wire
+    (pts
+      (xy 381 257.81)
+      (xy 381 262.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "71749572-7098-41c0-bfea-e3d8c79e1872"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 381 262.89 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "d2f6e8f7-4985-4a25-b4d4-74242ca4527f"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 381 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "72208402-6113-40cb-8780-8b3a20c4b504")
+    (property "Reference" "CRD10"
+      (at 387.35 252.73 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "30p C0G 5%"
+      (at 387.35 255.27 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD10"
+      (at 381 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD10")
+          (unit 1))))
+    (property "LCSC" "C1658"
+      (at 381 254 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0603CG300J500NT"
+      (at 381 254 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "FH (Guangdong Fenghua)"
+      (at 381 254 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "1e478c97-999e-4c6c-9b8c-3ca46abeaa41"))
+    (pin "2"
+      (uuid "81e03ad0-5b01-4df3-ba99-0b38e36871dd")))
+  (wire
+    (pts
+      (xy 431.8 250.19)
+      (xy 431.8 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b6369f86-dabe-4fc7-a6cf-711f89f31da1"))
+  (global_label "RD_XTAL2"
+    (shape bidirectional)
+    (at 431.8 245.11 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "bb104588-5522-4383-8c72-772df80f1255"))
+  (wire
+    (pts
+      (xy 431.8 257.81)
+      (xy 431.8 262.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3589f6e6-07c4-4118-a8d0-47a0f456b454"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 431.8 262.89 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "7fed778f-1084-4704-bcf0-e163d79f9234"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 431.8 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "06f91c3a-4078-4877-a3bd-f82ea5b7ec0e")
+    (property "Reference" "CRD11"
+      (at 438.15000000000003 252.73 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "30p C0G 5%"
+      (at 438.15000000000003 255.27 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD11"
+      (at 431.8 254 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD11")
+          (unit 1))))
+    (property "LCSC" "C1658"
+      (at 431.8 254 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0603CG300J500NT"
+      (at 431.8 254 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "FH (Guangdong Fenghua)"
+      (at 431.8 254 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "ea6d2156-2a2b-4b69-9cc2-0f5b08fd6b41"))
+    (pin "2"
+      (uuid "05837d7e-40f2-4840-9749-63f440a0341f")))
+  (wire
+    (pts
+      (xy 279.4 300.99)
+      (xy 279.4 295.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "473c788d-1da2-4d0e-b225-a845b96f508f"))
+  (global_label "RD_3V3"
+    (shape bidirectional)
+    (at 279.4 295.91 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "5b9a9ac8-7bd4-4470-9a1d-8e9e2485d660"))
+  (wire
+    (pts
+      (xy 279.4 308.61)
+      (xy 279.4 313.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f9308b3b-9669-453c-a4db-b41b210592e3"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 279.4 313.69 0)
+    (effects
+      (font
+        (size .8 .8))
+      (justify left))
+    (uuid "08509583-6463-4e82-b50f-3737c9791e1d"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:Device__C")
+    (at 279.4 304.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5afe0be3-db9a-4517-8ed0-a5cdd98ffc36")
+    (property "Reference" "CRD12"
+      (at 285.75 303.53000000000003 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100n"
+      (at 285.75 306.07 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:CRD12"
+      (at 279.4 304.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "CRD12")
+          (unit 1))))
+    (property "LCSC" "C1591"
+      (at 279.4 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10B104KB8NNNC"
+      (at 279.4 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung"
+      (at 279.4 304.8 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (pin "1"
+      (uuid "677c25c5-c29c-415d-b20a-a1762be1d487"))
+    (pin "2"
+      (uuid "7655134b-4be9-472f-b71b-7e1acde4593d")))
+  (wire
+    (pts
+      (xy 372.11 171.45000000000002)
+      (xy 367.03 171.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f51a571c-50e5-4c38-aee2-f2eb565b30a8"))
+  (global_label "RD_SD_DAT0"
+    (shape bidirectional)
+    (at 367.03 171.45 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "a29e52fa-2d3c-4289-91d2-82ad385b2d27"))
+  (wire
+    (pts
+      (xy 372.11 173.99)
+      (xy 367.03 173.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c8b660b2-0b22-4a2b-9bdd-ac219636d360"))
+  (global_label "RD_SD_DAT1"
+    (shape bidirectional)
+    (at 367.03 173.99 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "2ff419ff-c49d-4f9c-bf90-9841628d71c1"))
+  (wire
+    (pts
+      (xy 372.11 181.61)
+      (xy 367.03 181.61))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f3d8bfbd-3f5e-46fa-b518-62ca0b29327c"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 367.03 181.61 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "d2f645e6-2e89-4d5a-9091-22dcb7cc3e86"))
+  (wire
+    (pts
+      (xy 372.11 176.53)
+      (xy 367.03 176.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "60e0b81e-244c-42e1-9c84-a66a4199393f"))
+  (global_label "RD_SD_DAT2"
+    (shape bidirectional)
+    (at 367.03 176.53 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "a3bc4119-4d35-4aab-93ae-321e6469c75e"))
+  (wire
+    (pts
+      (xy 372.11 179.07000000000002)
+      (xy 367.03 179.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cf8b4a4e-e726-4a19-a623-07311a1a84dd"))
+  (global_label "RD_SD_DAT3"
+    (shape bidirectional)
+    (at 367.03 179.07 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "a20fba0c-d65a-433e-a298-568a6b7985cf"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:EasyEDA__PUSB3F96X")
+    (at 381 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9240b274-86ca-42e0-8758-c8f690e4a6b3")
+    (property "Reference" "DSD1"
+      (at 387.35 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "PUSB3F96X"
+      (at 387.35 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:DSD1"
+      (at 381 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "DSD1")
+          (unit 1))))
+    (pin "1"
+      (uuid "f8e287f7-7742-40c6-9730-594bc32066c1"))
+    (pin "2"
+      (uuid "1170c1f9-983c-42f6-9966-2cd45caf621c"))
+    (pin "3"
+      (uuid "2c1fc225-0979-4926-9beb-de0c02d66314"))
+    (pin "4"
+      (uuid "85ec7fb0-c51d-4116-829a-c6fa66c3aca8"))
+    (pin "5"
+      (uuid "6ee0ac77-43a0-49ac-b8ad-6133700c90ed"))
+    (pin "6"
+      (uuid "c3ba31d0-44ef-45ff-985c-c78789ec560b"))
+    (pin "7"
+      (uuid "0b25ee1e-5b0a-4c66-a267-e61f9d4e370a"))
+    (pin "8"
+      (uuid "7c2ece4f-e117-4655-865c-f63fbddf3f55"))
+    (pin "9"
+      (uuid "7d58c657-71a6-4563-8fc9-06e62fb2ca47"))
+    (pin "10"
+      (uuid "348f05c8-8931-41c4-b4ef-7f5f678e0a64"))
+    (property "MPN" "PUSB3F96X"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Nexperia"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.nexperia.com/chemical-content/PUSB3F96.html"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 422.91 171.45000000000002)
+      (xy 417.83 171.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "909cc519-e00a-4ce3-9a27-0cb565c0666b"))
+  (global_label "RD_SD_CLK"
+    (shape bidirectional)
+    (at 417.83 171.45 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "6187ff88-9570-4aa4-a548-b334d61a36a4"))
+  (wire
+    (pts
+      (xy 422.91 173.99)
+      (xy 417.83 173.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b607cf2b-9632-41aa-b59c-147b57d875e5"))
+  (global_label "RD_SD_CMD"
+    (shape bidirectional)
+    (at 417.83 173.99 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "ffe4fcd3-0d7f-4705-9e0e-4510b10c8e1b"))
+  (wire
+    (pts
+      (xy 422.91 181.61)
+      (xy 417.83 181.61))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1179a5e9-8b58-44bd-be0e-8e89691b9118"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 417.83 181.61 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "abf2e523-249c-412b-9ab7-463054c042a0"))
+  (wire
+    (pts
+      (xy 422.91 176.53)
+      (xy 417.83 176.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "68d78c50-c105-4319-ae55-4df8b3e9bf46"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 417.83 176.53 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "8497c596-d5b1-4a70-962b-add1658ce5b4"))
+  (wire
+    (pts
+      (xy 422.91 179.07000000000002)
+      (xy 417.83 179.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "27ebc273-c862-4569-9c88-bdf51ea79a05"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 417.83 179.07 180)
+    (effects
+      (font
+        (size .8 .8))
+      (justify right))
+    (uuid "1fb09f4b-1c47-4e31-a2f1-fb3e10fc02eb"))
+  (symbol
+    (lib_id "CM5R1_usb_microsd:EasyEDA__PUSB3F96X")
+    (at 431.8 177.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b55b1baa-bff2-43ea-96f4-10e07f1524e8")
+    (property "Reference" "DSD2"
+      (at 438.15000000000003 176.53 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "PUSB3F96X"
+      (at 438.15000000000003 179.07000000000002 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" "CM5_REV1:DSD2"
+      (at 431.8 177.8 0)
+      (hide yes)
+      (effects
+        (font
+          (size 1 1))))
+    (instances
+      (project "vaio_cm5_carrier"
+        (path "/b33e81d6-18a9-4b9d-a239-76a7c253462f/9d4ca547-f7e9-4fda-bbe7-934715db7f49"
+          (reference "DSD2")
+          (unit 1))))
+    (pin "1"
+      (uuid "699b0a62-5681-4978-99ae-a161c984e3a7"))
+    (pin "2"
+      (uuid "74132e75-a951-46ee-b099-570d6b833807"))
+    (pin "3"
+      (uuid "b4a5f2bc-0af9-4c82-8569-4631f55c41b0"))
+    (pin "4"
+      (uuid "69450e7f-c526-4655-82b2-1a6b2fc0ec59"))
+    (pin "5"
+      (uuid "c21ddc2a-2bec-4978-84c0-4a53d454dc33"))
+    (pin "6"
+      (uuid "b864ddae-e0bf-4f91-86b1-19869af5574e"))
+    (pin "7"
+      (uuid "3aebf83d-a2ba-4b02-b7d6-13eb5b5e1f55"))
+    (pin "8"
+      (uuid "97a56697-7da1-407d-b83c-9a8cef126282"))
+    (pin "9"
+      (uuid "908166df-cccd-4ba7-a398-68ae1eb9dee1"))
+    (pin "10"
+      (uuid "e517f99c-40cc-4af3-9a89-56e04041a9c5"))
+    (property "MPN" "PUSB3F96X"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Nexperia"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.nexperia.com/chemical-content/PUSB3F96.html"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (text "URD1 is a necessary NEW controller: existing native SD pins cannot serve eMMC modules."
+    (at 270 20.32 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "12d666c4-9331-461d-9ba3-faa896e53096"))
+  (text "USB host1 -> reader/hub -> FFC6/7 -> existing IO hub. RH USB701 and USB recovery stay separate."
+    (at 270 27.94 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "1785da9c-28d9-4467-9197-627af93d12db"))
+  (text "U708 now uses reader CRD_PWR as enable and separate RD3V3 as input. No raw CM5 SD connection."
+    (at 270 35.56 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "53ba24f2-8d4b-4d94-9c00-d3972456dbeb"))
+  (text "Clock/straps/card detect/USB boot and supply ramp require qualification. No powered tests."
+    (at 270 386.08 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "eedef1ec-62da-4937-828b-287d83e47da1")))

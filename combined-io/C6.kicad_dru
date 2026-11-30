@@ -1,0 +1,115 @@
+(version 1)
+(rule "PWR_1000 outer width"
+  (condition "A.NetClass == 'PWR_1000'")
+  (layer outer)
+  (constraint track_width (min 1.0mm) (opt 1.0mm)))
+(rule "PWR_1000 outer only"
+  (condition "A.NetClass == 'PWR_1000'")
+  (layer inner)
+  (constraint disallow track))
+(rule "PWR_800 outer width"
+  (condition "A.NetClass == 'PWR_800'")
+  (layer outer)
+  (constraint track_width (min 0.8mm) (opt 0.8mm)))
+(rule "PWR_800 outer only"
+  (condition "A.NetClass == 'PWR_800'")
+  (layer inner)
+  (constraint disallow track))
+(rule "PWR_600 outer width"
+  (condition "A.NetClass == 'PWR_600'")
+  (layer outer)
+  (constraint track_width (min 0.6mm) (opt 0.6mm)))
+(rule "PWR_600 outer only"
+  (condition "A.NetClass == 'PWR_600'")
+  (layer inner)
+  (constraint disallow track))
+(rule "PWR_500 outer width"
+  (condition "A.NetClass == 'PWR_500'")
+  (layer outer)
+  (constraint track_width (min 0.5mm) (opt 0.5mm)))
+(rule "PWR_500 outer only"
+  (condition "A.NetClass == 'PWR_500'")
+  (layer inner)
+  (constraint disallow track))
+(rule "PWR_300 outer width"
+  (condition "A.NetClass == 'PWR_300'")
+  (layer outer)
+  (constraint track_width (min 0.3mm) (opt 0.3mm)))
+(rule "PWR_300 outer only"
+  (condition "A.NetClass == 'PWR_300'")
+  (layer inner)
+  (constraint disallow track))
+(rule "PWR_200 outer width"
+  (condition "A.NetClass == 'PWR_200'")
+  (layer outer)
+  (constraint track_width (min 0.2mm) (opt 0.2mm)))
+(rule "PWR_200 inner width"
+  (condition "A.NetClass == 'PWR_200'")
+  (layer inner)
+  (constraint track_width (min 0.2mm) (opt 0.2mm)))
+(rule "PWR_LCD5_3313 outer width"
+  (condition "A.NetClass == 'PWR_LCD5_3313'")
+  (layer outer)
+  (constraint track_width (min 0.2mm) (opt 0.2mm)))
+(rule "PWR_LCD5_3313 inner width"
+  (condition "A.NetClass == 'PWR_LCD5_3313'")
+  (layer inner)
+  (constraint track_width (min 0.5mm) (opt 0.5mm)))
+(rule "PWR_LOGIC_3313 outer width"
+  (condition "A.NetClass == 'PWR_LOGIC_3313'")
+  (layer outer)
+  (constraint track_width (min 0.2mm) (opt 0.2mm)))
+(rule "PWR_LOGIC_3313 inner width"
+  (condition "A.NetClass == 'PWR_LOGIC_3313'")
+  (layer inner)
+  (constraint track_width (min 0.25mm) (opt 0.25mm)))
+(rule "PWR_LCD33_3313 outer width"
+  (condition "A.NetClass == 'PWR_LCD33_3313'")
+  (layer outer)
+  (constraint track_width (min 0.3mm) (opt 0.3mm)))
+(rule "PWR_LCD33_3313 inner width"
+  (condition "A.NetClass == 'PWR_LCD33_3313'")
+  (layer inner)
+  (constraint track_width (min 0.5mm) (opt 0.5mm)))
+(rule "PWR_1000 neck in courtyard"
+  (condition "A.NetClass == 'PWR_1000' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 1.0mm)))
+(rule "PWR_800 neck in courtyard"
+  (condition "A.NetClass == 'PWR_800' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.8mm)))
+(rule "PWR_600 neck in courtyard"
+  (condition "A.NetClass == 'PWR_600' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.6mm)))
+(rule "PWR_500 neck in courtyard"
+  (condition "A.NetClass == 'PWR_500' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.5mm)))
+(rule "PWR_300 neck in courtyard"
+  (condition "A.NetClass == 'PWR_300' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.3mm)))
+(rule "PWR_200 neck in courtyard"
+  (condition "A.NetClass == 'PWR_200' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.2mm)))
+(rule "PWR_LCD5_3313 neck in courtyard"
+  (condition "A.NetClass == 'PWR_LCD5_3313' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.2mm)))
+(rule "PWR_LOGIC_3313 neck in courtyard"
+  (condition "A.NetClass == 'PWR_LOGIC_3313' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.2mm)))
+(rule "PWR_LCD33_3313 neck in courtyard"
+  (condition "A.NetClass == 'PWR_LCD33_3313' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.123mm) (opt 0.3mm)))
+(rule "GCT USB4105 shell pad to own peg hole A74_J3"
+  (condition "A.memberOfFootprint('A74_J3') && B.memberOfFootprint('A74_J3')")
+  (constraint hole_clearance (min 0.19mm)))
+(rule "GCT USB4105 shell pad to own peg hole A74_J5"
+  (condition "A.memberOfFootprint('A74_J5') && B.memberOfFootprint('A74_J5')")
+  (constraint hole_clearance (min 0.19mm)))

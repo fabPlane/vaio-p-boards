@@ -1,0 +1,534 @@
+(footprint "USB701"
+  (version 20261018)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "USB 3.0 3.1 3.2 4.0 Type-C receptable, through-hole mount, SMD, right-angle (https://www.molex.com/pdm_docs/sd/1054500101_sd.pdf)")
+  (tags "USB C Type-C USB3 receptacle SMD")
+  (property "Reference" "USB701"
+    (at 0.25 1.465 90)
+    (unlocked yes)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "USB_C_Receptacle_Molex_105450-0101"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" "Molex 1054500101 USB-C receptacle, fitted USB3 host port"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "LCSC Part" "C134092"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Availability" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Check_prices" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATA-RATE" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "DATASHEET-URL" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description_1" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LED" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MF" "1054500101"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MOUNT" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MP" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PART-NUMBER" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "POE" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "PORTS" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Price" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "SnapEDA_Link" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "USB" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field5" "C134092"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Field6" "1054500101"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Manufacturer" "Molex"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Part Description" "Molex USB-C 24-pin receptacle; DNP until complete USB3 circuit"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property ki_fp_filters "USB*C*Receptacle*")
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -4 4.324999)
+    (end 3.999999 4.325)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "Dwgs.User"))
+  (fp_rect
+    (start -5.299999 -4.46)
+    (end 5.299999 5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd"))
+  (fp_line
+    (start -4.75 -1.625)
+    (end -4.75 1.074999)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -4.749999 -4.125)
+    (end 4.75 -4.124999)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -4.6 4.504999)
+    (end 4.599999 4.505)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -4.599999 -3.965)
+    (end -4.6 4.504999)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -4.599999 -3.965)
+    (end 4.6 -3.964999)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -3.174999 -3.95)
+    (end -2.999999 -3.775)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -3.124999 -4.275)
+    (end -2.899999 -4.275)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start -2.999999 -3.775)
+    (end -2.849999 -3.95)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 4.599999 4.505)
+    (end 4.6 -3.964999)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_line
+    (start 4.75 1.125)
+    (end 4.75 -1.599999)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.Fab"))
+  (fp_text user "PCB Edge"
+    (at -1.999999 -8.375 360)
+    (unlocked yes)
+    (layer "Dwgs.User")
+    (effects
+      (font
+        (size 0.5 0.5)
+        (thickness 0.125))
+      (justify mirror)))
+  (fp_text user "${REFERENCE}"
+    (at -1.999999 -6.01 360)
+    (unlocked yes)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "A1" smd roundrect
+    (at -2.999999 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "GND_A1")
+    (pintype "passive"))
+  (pad "A2" smd roundrect
+    (at -2.499999 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "TX1+_A2")
+    (pintype "bidirectional"))
+  (pad "A3" smd roundrect
+    (at -1.999999 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "TX1-_A3")
+    (pintype "bidirectional"))
+  (pad "A4" smd roundrect
+    (at -1.499999 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "VBUS_A4")
+    (pintype "passive"))
+  (pad "A5" smd roundrect
+    (at -0.999999 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "CC1_A5")
+    (pintype "bidirectional"))
+  (pad "A6" smd roundrect
+    (at -0.499999 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "D+_A6")
+    (pintype "bidirectional"))
+  (pad "A7" smd roundrect
+    (at 0.5 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "D-_A7")
+    (pintype "bidirectional"))
+  (pad "A8" smd roundrect
+    (at 1 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "SBU1_A8")
+    (pintype "bidirectional+no_connect"))
+  (pad "A9" smd roundrect
+    (at 1.5 -3.215 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "VBUS_A9")
+    (pintype "passive"))
+  (pad "A10" smd roundrect
+    (at 2 -3.214999 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "RX2-_A10")
+    (pintype "bidirectional"))
+  (pad "A11" smd roundrect
+    (at 2.5 -3.214999 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "RX2+_A11")
+    (pintype "bidirectional"))
+  (pad "A12" smd roundrect
+    (at 3 -3.214999 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "GND_A12")
+    (pintype "passive"))
+  (pad "B1" smd roundrect
+    (at 3.1 -1.914999 360)
+    (size 1 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "GND_B1")
+    (pintype "passive"))
+  (pad "B2" smd roundrect
+    (at 2.25 -1.914999 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "TX2+_B2")
+    (pintype "bidirectional"))
+  (pad "B3" smd roundrect
+    (at 1.75 -1.914999 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "TX2-_B3")
+    (pintype "bidirectional"))
+  (pad "B4" smd roundrect
+    (at 1.25 -1.914999 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "VBUS_B4")
+    (pintype "passive"))
+  (pad "B5" smd roundrect
+    (at 0.75 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "CC2_B5")
+    (pintype "bidirectional"))
+  (pad "B6" smd roundrect
+    (at 0.25 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "D+_B6")
+    (pintype "bidirectional"))
+  (pad "B7" smd roundrect
+    (at -0.249999 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "D-_B7")
+    (pintype "bidirectional"))
+  (pad "B8" smd roundrect
+    (at -0.749999 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "SBU2_B8")
+    (pintype "bidirectional+no_connect"))
+  (pad "B9" smd roundrect
+    (at -1.249999 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "VBUS_B9")
+    (pintype "passive"))
+  (pad "B10" smd roundrect
+    (at -1.749999 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "RX1-_B10")
+    (pintype "bidirectional"))
+  (pad "B11" smd roundrect
+    (at -2.249999 -1.915 360)
+    (size 0.3 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "RX1+_B11")
+    (pintype "bidirectional"))
+  (pad "B12" smd roundrect
+    (at -3.099999 -1.915 360)
+    (size 1 0.7)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (pinfunction "GND_B12")
+    (pintype "passive"))
+  (pad "SH" thru_hole oval
+    (at -4.32 -2.805 360)
+    (size 1.1 2.1)
+    (drill oval 0.6 1.6)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (pinfunction "SHIELD_SH")
+    (pintype "passive"))
+  (pad "SH" thru_hole oval
+    (at -4.32 2.554999 360)
+    (size 1.1 2.6)
+    (drill oval 0.6 2.1)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (pinfunction "SHIELD_SH")
+    (pintype "passive"))
+  (pad "SH" thru_hole oval
+    (at 4.32 -2.804999 360)
+    (size 1.1 2.1)
+    (drill oval 0.6 1.6)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (pinfunction "SHIELD_SH")
+    (pintype "passive"))
+  (pad "SH" thru_hole oval
+    (at 4.32 2.555 360)
+    (size 1.1 2.6)
+    (drill oval 0.6 2.1)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (pinfunction "SHIELD_SH")
+    (pintype "passive"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/B2_MODELS.3dshapes/Molex_1054500101_official.stp"
+    (offset
+      (xyz 0 0.195 1.63))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 180))))

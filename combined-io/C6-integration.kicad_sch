@@ -1,0 +1,5757 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (uuid "0a0b0837-2598-40aa-b5d2-b681e1e1764e")
+  (paper "A2")
+  (title_block
+    (title "C6 power, telemetry and keyboard")
+    (date "2026-11-06")
+    (rev "C6 circuit integration"))
+  (lib_symbols
+    (symbol "C6Integration:C6_U910"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TCA9517ADGKR"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_U910_1_1"
+        (rectangle
+          (start -12.7 6.35)
+          (end 12.7 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin power_in line
+          (at -15.24 3.81 0)
+          (length 2.54)
+          (name "VCCA"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at -15.24 1.27 0)
+          (length 2.54)
+          (name "SCLA"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at -15.24 -1.27 0)
+          (length 2.54)
+          (name "SDAA"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "3"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at -15.24 -3.81 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "4"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin input line
+          (at 15.24 3.81 180)
+          (length 2.54)
+          (name "EN"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "5"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 1.27 180)
+          (length 2.54)
+          (name "SDAB"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "6"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 -1.27 180)
+          (length 2.54)
+          (name "SCLB"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "7"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at 15.24 -3.81 180)
+          (length 2.54)
+          (name "VCCB"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "8"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C910"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C910_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C911"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C911_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R910"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R910_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R911"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R911_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R912"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R912_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R913"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R913_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_U920"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TCA9534APWR"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_U920_1_1"
+        (rectangle
+          (start -12.7 11.43)
+          (end 12.7 -11.43)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin input line
+          (at -15.24 8.89 0)
+          (length 2.54)
+          (name "A0"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin input line
+          (at -15.24 6.3500000000000005 0)
+          (length 2.54)
+          (name "A1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin input line
+          (at -15.24 3.8100000000000005 0)
+          (length 2.54)
+          (name "A2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "3"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at -15.24 1.2700000000000005 0)
+          (length 2.54)
+          (name "P0"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "4"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at -15.24 -1.2699999999999996 0)
+          (length 2.54)
+          (name "P1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "5"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at -15.24 -3.8099999999999987 0)
+          (length 2.54)
+          (name "P2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "6"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at -15.24 -6.35 0)
+          (length 2.54)
+          (name "P3"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "7"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at -15.24 -8.89 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "8"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 8.89 180)
+          (length 2.54)
+          (name "P4"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "9"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 6.3500000000000005 180)
+          (length 2.54)
+          (name "P5"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "10"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 3.8100000000000005 180)
+          (length 2.54)
+          (name "P6"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "11"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 1.2700000000000005 180)
+          (length 2.54)
+          (name "P7"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "12"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin open_collector line
+          (at 15.24 -1.2699999999999996 180)
+          (length 2.54)
+          (name "~{INT}"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "13"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin input line
+          (at 15.24 -3.8099999999999987 180)
+          (length 2.54)
+          (name "SCL"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "14"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin bidirectional line
+          (at 15.24 -6.35 180)
+          (length 2.54)
+          (name "SDA"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "15"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at 15.24 -8.89 180)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "16"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C920"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C920_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R920"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "330R 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R920_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R926"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R926_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R921"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1.5k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R921_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R927"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R927_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R922"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1.5k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R922_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R928"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R928_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R923"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1.2k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R923_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R929"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R929_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R924"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1.5k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R924_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R930"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R930_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R925"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "330R 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R925_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R931"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R931_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R932"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R932_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R933"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R933_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_U940"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TPS259480LYWPR"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_U940_1_1"
+        (rectangle
+          (start -12.7 8.89)
+          (end 12.7 -8.89)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin input line
+          (at -15.24 6.35 0)
+          (length 2.54)
+          (name "EN/UVLO"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin input line
+          (at -15.24 3.8099999999999996 0)
+          (length 2.54)
+          (name "OVLO"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin open_collector line
+          (at -15.24 1.2699999999999996 0)
+          (length 2.54)
+          (name "SPLYGD"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "3"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin open_collector line
+          (at -15.24 -1.2700000000000005 0)
+          (length 2.54)
+          (name "~{FLT}"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "4"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at -15.24 -3.8100000000000005 0)
+          (length 2.54)
+          (name "IN"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "5"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at -15.24 -6.35 0)
+          (length 2.54)
+          (name "OUT"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "6"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 15.24 6.35 180)
+          (length 2.54)
+          (name "DVDT"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "7"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at 15.24 3.8099999999999996 180)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "8"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 15.24 1.2699999999999996 180)
+          (length 2.54)
+          (name "ILM"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "9"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 15.24 -1.2700000000000005 180)
+          (length 2.54)
+          (name "ITIMER"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "10"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 15.24 -3.8100000000000005 180)
+          (length 2.54)
+          (name "OUT"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "11"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at 15.24 -6.35 180)
+          (length 2.54)
+          (name "IN"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "12"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_U941"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "SN74LVC1G08DBVR"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_U941_1_1"
+        (rectangle
+          (start -12.7 5.08)
+          (end 12.7 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin input line
+          (at -15.24 2.54 0)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin input line
+          (at -15.24 0 0)
+          (length 2.54)
+          (name "B"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at -15.24 -2.54 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "3"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin output line
+          (at 15.24 2.54 180)
+          (length 2.54)
+          (name "Y"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "4"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin power_in line
+          (at 15.24 0 180)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "5"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C940"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C940_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C941"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10uF 10V X7R"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C941_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C942"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10nF 25V C0G 5%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C942_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_C943"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_C943_1_1"
+        (polyline
+          (pts
+            (xy -0.635 -2.54)
+            (xy -0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.635 -2.54)
+            (xy 0.635 2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.445)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.445)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R940"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1.82k 0.1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R940_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R941"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "33.7k 0.1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R941_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R942"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 0.1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R942_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R943"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "2.2k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R943_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R944"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R944_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R945"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R945_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R946"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R946_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R950"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R950_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8)))))))
+    (symbol "C6Integration:C6_R951"
+      (pin_names
+        (offset 0.5))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k 1%"
+        (at 0 -15 0)
+        (effects
+          (font
+            (size 1 1))))
+      (symbol "C6_R951_1_1"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "1"
+            (effects
+              (font
+                (size 0.8 0.8)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 0.65 0.65))))
+          (number "2"
+            (effects
+              (font
+                (size 0.8 0.8))))))))
+  (symbol
+    (lib_id "C6Integration:C6_U910")
+    (at 44.4500 44.4500 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbc82c17-8da6-4f2c-81c1-4c62279de461")
+    (property "Reference" "C6_U910"
+      (at 44.4500 27.4500 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TCA9517ADGKR"
+      (at 44.4500 61.4500 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_U910"
+      (at 44.4500 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Separate host I2C2 from private battery/charger I2C1; isolate when either supply is off"
+      (at 44.4500 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_U910")
+          (unit 1))))
+    (property "MPN" "TCA9517ADGKR"
+      (at 44.4500 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "c18::LCD_+3V3"
+    (shape bidirectional)
+    (at 24.1300 40.6400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "69d0be04-973b-46af-86bb-cb587bffc26a"))
+  (global_label "C6_HOST_SCL"
+    (shape bidirectional)
+    (at 24.1300 43.1800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "39145207-03cc-4033-93d6-00616fb70187"))
+  (global_label "C6_HOST_SDA"
+    (shape bidirectional)
+    (at 24.1300 45.7200 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "872ae9ae-263a-4134-a84f-f3582a4ea8fe"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 24.1300 48.2600 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "31192b40-a837-46e2-bf70-57357aafd0fe"))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 64.7700 40.6400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "7e79d911-9c05-4773-b264-caba44e06797"))
+  (global_label "C6_MCU_HOST_SDA"
+    (shape bidirectional)
+    (at 64.7700 43.1800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "e50a29e1-447c-4198-9939-b4ec6b8d16db"))
+  (global_label "C6_MCU_HOST_SCL"
+    (shape bidirectional)
+    (at 64.7700 45.7200 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "dba5878e-ed82-4bd8-8318-7d1551cc3734"))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 64.7700 48.2600 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "f96524f2-af32-45bd-aee0-11786d607d99"))
+  (symbol
+    (lib_id "C6Integration:C6_C910")
+    (at 134.6200 44.4500 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2776e041-ef03-45d3-8bdd-4462a2331745")
+    (property "Reference" "C6_C910"
+      (at 134.6200 27.4500 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100nF 16V X7R"
+      (at 134.6200 61.4500 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C910"
+      (at 134.6200 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Repeater supply bypass"
+      (at 134.6200 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C307331"
+      (at 134.6200 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05B104KB54PNC"
+      (at 134.6200 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C910")
+          (unit 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape bidirectional)
+    (at 124.4600 44.4500 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "27301026-50f0-4114-9dc9-a4f1a60e06dc"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 144.7800 44.4500 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "69b6ae46-8e21-419e-9438-256edefad67c"))
+  (symbol
+    (lib_id "C6Integration:C6_C911")
+    (at 224.7900 44.4500 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "295b566a-5515-45f6-9cf2-774a7225225b")
+    (property "Reference" "C6_C911"
+      (at 224.7900 27.4500 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100nF 16V X7R"
+      (at 224.7900 61.4500 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C911"
+      (at 224.7900 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Repeater supply bypass"
+      (at 224.7900 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C307331"
+      (at 224.7900 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05B104KB54PNC"
+      (at 224.7900 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C911")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 214.6300 44.4500 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "e756478b-ce73-49dd-ba64-11600298e601"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 234.9500 44.4500 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "3a4819f6-5f34-4e6b-bce8-955842c4f497"))
+  (symbol
+    (lib_id "C6Integration:C6_R910")
+    (at 314.9600 44.4500 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "21ebc23e-dc5f-4363-b67d-1918c25094bb")
+    (property "Reference" "C6_R910"
+      (at 314.9600 27.4500 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "4.7k 1%"
+      (at 314.9600 61.4500 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R910"
+      (at 314.9600 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Host-domain4.7k pull-up; includes carrier pull-up loading in prototype bus budget"
+      (at 314.9600 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25900"
+      (at 314.9600 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF4701TCE"
+      (at 314.9600 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R910")
+          (unit 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape bidirectional)
+    (at 304.8000 44.4500 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "938dae30-205a-40b6-8aba-f19c586f1c59"))
+  (global_label "C6_HOST_SDA"
+    (shape bidirectional)
+    (at 325.1200 44.4500 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "a5764886-a7a0-41f3-becd-b299f79d0509"))
+  (symbol
+    (lib_id "C6Integration:C6_R911")
+    (at 405.1300 44.4500 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3e502065-254a-4a47-8b7d-ed6d7d44b9a8")
+    (property "Reference" "C6_R911"
+      (at 405.1300 27.4500 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "4.7k 1%"
+      (at 405.1300 61.4500 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R911"
+      (at 405.1300 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Host-domain4.7k pull-up; includes carrier pull-up loading in prototype bus budget"
+      (at 405.1300 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25900"
+      (at 405.1300 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF4701TCE"
+      (at 405.1300 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R911")
+          (unit 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape bidirectional)
+    (at 394.9700 44.4500 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "535b8bd7-13d7-42ae-bea1-4f7f5a0c5bfb"))
+  (global_label "C6_HOST_SCL"
+    (shape bidirectional)
+    (at 415.2900 44.4500 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "2a789e37-f93a-4362-b543-601b4714abb0"))
+  (symbol
+    (lib_id "C6Integration:C6_R912")
+    (at 495.3000 44.4500 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "62e8454a-1c1b-47a0-b833-eafbcb2f54f3")
+    (property "Reference" "C6_R912"
+      (at 495.3000 27.4500 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "4.7k 1%"
+      (at 495.3000 61.4500 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R912"
+      (at 495.3000 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Own-domain I2C pull-up; parallel CM5 pull-up review remains"
+      (at 495.3000 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25900"
+      (at 495.3000 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF4701TCE"
+      (at 495.3000 44.4500 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R912")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 485.1400 44.4500 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "cd8d68be-f2f5-47d8-963d-abdc18c59e17"))
+  (global_label "C6_MCU_HOST_SDA"
+    (shape bidirectional)
+    (at 505.4600 44.4500 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "94daa821-f5ac-40bb-8cb0-84182c7c721e"))
+  (symbol
+    (lib_id "C6Integration:C6_R913")
+    (at 44.4500 105.4100 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8fca51ff-89bf-4dca-8884-a094204d2860")
+    (property "Reference" "C6_R913"
+      (at 44.4500 88.4100 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "4.7k 1%"
+      (at 44.4500 122.4100 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R913"
+      (at 44.4500 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Own-domain I2C pull-up; parallel CM5 pull-up review remains"
+      (at 44.4500 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25900"
+      (at 44.4500 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF4701TCE"
+      (at 44.4500 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R913")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 34.2900 105.4100 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "7c868396-8f29-4c29-ac55-17de7efbd4c3"))
+  (global_label "C6_MCU_HOST_SCL"
+    (shape bidirectional)
+    (at 54.6100 105.4100 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "205cdb16-d475-45d4-a354-9111be766e67"))
+  (symbol
+    (lib_id "C6Integration:C6_U920")
+    (at 134.6200 105.4100 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1aae431f-a7cb-453f-9548-31b62825fc23")
+    (property "Reference" "C6_U920"
+      (at 134.6200 88.4100 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TCA9534APWR"
+      (at 134.6200 122.4100 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_U920"
+      (at 134.6200 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Accepted auxiliary map0x38: SCRL/WIFI/STBY/DISK/PWR/CHG/LID/RADIO; local3V3"
+      (at 134.6200 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_U920")
+          (unit 1))))
+    (property "MPN" "TCA9534APWR"
+      (at 134.6200 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 114.3000 96.5200 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "534feb67-89c5-472e-983b-d6a94eb36be4"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 114.3000 99.0600 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "58473c95-2b8c-4a6b-b123-196e2abb41fe"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 114.3000 101.6000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "5ce7c0a4-b328-485b-b5cb-fc6a58f9ab5e"))
+  (global_label "C6_LED_SCRL_DRV"
+    (shape bidirectional)
+    (at 114.3000 104.1400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "c0b927e8-2a87-4c22-a085-02600e209b1f"))
+  (global_label "C6_LED_WIFI_DRV"
+    (shape bidirectional)
+    (at 114.3000 106.6800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "0c6f159a-fa8c-41eb-af38-977d47f47fe1"))
+  (global_label "C6_LED_STBY_DRV"
+    (shape bidirectional)
+    (at 114.3000 109.2200 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "27ac7f23-839a-4f47-aabc-10e059fa8a7c"))
+  (global_label "C6_LED_DISK_DRV"
+    (shape bidirectional)
+    (at 114.3000 111.7600 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "f3f48da3-da5c-4b64-a0f3-c50e33d6a8a9"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 114.3000 114.3000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "5ef94d3e-a9e8-4a77-b2e7-79f3401e54ed"))
+  (global_label "C6_LED_PWR_DRV"
+    (shape bidirectional)
+    (at 154.9400 96.5200 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "79810e04-2433-4cb4-944a-910060694240"))
+  (global_label "C6_LED_CHG_DRV"
+    (shape bidirectional)
+    (at 154.9400 99.0600 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "c56d505e-3fb4-4353-896a-73d92cab9120"))
+  (global_label "c18::KB_SW_LID"
+    (shape bidirectional)
+    (at 154.9400 101.6000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "92bd1b06-a1b5-4f37-9ef4-0477ecc59f03"))
+  (global_label "c18::KB_SW_WIFI"
+    (shape bidirectional)
+    (at 154.9400 104.1400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "7a3ebe16-64cb-4b69-832e-5cddbc43a8ec"))
+  (no_connect
+    (at 149.8600 106.6800)
+    (uuid "4019b13c-1776-40e4-9460-31f473e760dc"))
+  (global_label "a74::MCU_SCL"
+    (shape bidirectional)
+    (at 154.9400 109.2200 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "da04043f-4f14-403b-9d9c-18e7648a45d3"))
+  (global_label "a74::MCU_SDA"
+    (shape bidirectional)
+    (at 154.9400 111.7600 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "3a2ac73a-2be3-4dcc-b254-bb686d1a07d9"))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 154.9400 114.3000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "32040007-b837-468f-ab93-5442e7944fb6"))
+  (symbol
+    (lib_id "C6Integration:C6_C920")
+    (at 224.7900 105.4100 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e91772f4-7dce-408e-b0c5-c9c5d67cc926")
+    (property "Reference" "C6_C920"
+      (at 224.7900 88.4100 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100nF 16V X7R"
+      (at 224.7900 122.4100 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C920"
+      (at 224.7900 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Expander bypass"
+      (at 224.7900 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C307331"
+      (at 224.7900 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05B104KB54PNC"
+      (at 224.7900 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C920")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 214.6300 105.4100 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "4ee29134-3e67-46e7-a914-2bbebb3c7f0a"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 234.9500 105.4100 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "1d79bce9-da64-4fc5-b4cd-962d581fc97a"))
+  (symbol
+    (lib_id "C6Integration:C6_R920")
+    (at 314.9600 105.4100 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fb03d6a1-3c97-45f9-bb41-c8a2ba5d1143")
+    (property "Reference" "C6_R920"
+      (at 314.9600 88.4100 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "330R 1%"
+      (at 314.9600 122.4100 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R920"
+      (at 314.9600 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Conservative prototype LED current; confirm original indicator polarity"
+      (at 314.9600 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25104"
+      (at 314.9600 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF3300TCE"
+      (at 314.9600 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R920")
+          (unit 1)))))
+  (global_label "C6_LED_SCRL_DRV"
+    (shape bidirectional)
+    (at 304.8000 105.4100 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "2ac042c2-cf1a-4521-9820-8249fd962faa"))
+  (global_label "c18::KB_LED_SCRL"
+    (shape bidirectional)
+    (at 325.1200 105.4100 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "7863970b-3589-4af7-b21c-9a539ee15ade"))
+  (symbol
+    (lib_id "C6Integration:C6_R926")
+    (at 405.1300 105.4100 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "aa09edc5-eeb9-4470-aed0-980297a52820")
+    (property "Reference" "C6_R926"
+      (at 405.1300 88.4100 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 405.1300 122.4100 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R926"
+      (at 405.1300 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Default low while expander ports are inputs"
+      (at 405.1300 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 405.1300 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 405.1300 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R926")
+          (unit 1)))))
+  (global_label "C6_LED_SCRL_DRV"
+    (shape bidirectional)
+    (at 394.9700 105.4100 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "d851c858-c764-4f4d-920a-59e4da0bb178"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 415.2900 105.4100 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "677b2c79-71b2-4bf8-b2cb-07197da8de7d"))
+  (symbol
+    (lib_id "C6Integration:C6_R921")
+    (at 495.3000 105.4100 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "80950f8b-aef2-4aec-bc1a-e408e21eb212")
+    (property "Reference" "C6_R921"
+      (at 495.3000 88.4100 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1.5k 1%"
+      (at 495.3000 122.4100 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R921"
+      (at 495.3000 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Conservative prototype LED current; confirm original indicator polarity"
+      (at 495.3000 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25867"
+      (at 495.3000 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1501TCE"
+      (at 495.3000 105.4100 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R921")
+          (unit 1)))))
+  (global_label "C6_LED_STBY_DRV"
+    (shape bidirectional)
+    (at 485.1400 105.4100 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "46fb971c-5f5d-425a-b684-e7718d8888ea"))
+  (global_label "c18::KB_LED_STBY"
+    (shape bidirectional)
+    (at 505.4600 105.4100 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "49a41bb4-e53e-4a1a-95a3-ca53d137988b"))
+  (symbol
+    (lib_id "C6Integration:C6_R927")
+    (at 44.4500 165.1000 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "93eff4e3-e68c-4532-8cdd-ecd2d216cec6")
+    (property "Reference" "C6_R927"
+      (at 44.4500 148.1000 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 44.4500 182.1000 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R927"
+      (at 44.4500 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Default low while expander ports are inputs"
+      (at 44.4500 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 44.4500 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 44.4500 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R927")
+          (unit 1)))))
+  (global_label "C6_LED_STBY_DRV"
+    (shape bidirectional)
+    (at 34.2900 165.1000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "18ec3a99-84fc-4d27-946f-05e08c20356e"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 54.6100 165.1000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "4bb36b08-9f53-41f4-8cca-65801ef71513"))
+  (symbol
+    (lib_id "C6Integration:C6_R922")
+    (at 134.6200 165.1000 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "78fb4cd0-b35c-4515-b8ef-3d613587b57b")
+    (property "Reference" "C6_R922"
+      (at 134.6200 148.1000 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1.5k 1%"
+      (at 134.6200 182.1000 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R922"
+      (at 134.6200 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Conservative prototype LED current; confirm original indicator polarity"
+      (at 134.6200 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25867"
+      (at 134.6200 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1501TCE"
+      (at 134.6200 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R922")
+          (unit 1)))))
+  (global_label "C6_LED_WIFI_DRV"
+    (shape bidirectional)
+    (at 124.4600 165.1000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "9c23a098-7789-48b1-badb-fc87a0d50b92"))
+  (global_label "c18::KB_LED_WIFI"
+    (shape bidirectional)
+    (at 144.7800 165.1000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "eb5ac912-7b1b-4ea4-9aa2-6aea741f1cdf"))
+  (symbol
+    (lib_id "C6Integration:C6_R928")
+    (at 224.7900 165.1000 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9b0f2782-c74e-41c7-9f97-b81664c4baf6")
+    (property "Reference" "C6_R928"
+      (at 224.7900 148.1000 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 224.7900 182.1000 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R928"
+      (at 224.7900 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Default low while expander ports are inputs"
+      (at 224.7900 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 224.7900 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 224.7900 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R928")
+          (unit 1)))))
+  (global_label "C6_LED_WIFI_DRV"
+    (shape bidirectional)
+    (at 214.6300 165.1000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "39d3d344-a615-4945-877a-14fc7348b1ee"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 234.9500 165.1000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "858e7c14-ac00-464d-bd19-0aabd685ae5b"))
+  (symbol
+    (lib_id "C6Integration:C6_R923")
+    (at 314.9600 165.1000 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d41f6a80-6eab-4f53-87cf-1bb3120e864c")
+    (property "Reference" "C6_R923"
+      (at 314.9600 148.1000 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1.2k 1%"
+      (at 314.9600 182.1000 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R923"
+      (at 314.9600 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Conservative prototype LED current; confirm original indicator polarity"
+      (at 314.9600 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25862"
+      (at 314.9600 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1201TCE"
+      (at 314.9600 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R923")
+          (unit 1)))))
+  (global_label "C6_LED_DISK_DRV"
+    (shape bidirectional)
+    (at 304.8000 165.1000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "2bfeeadd-0736-4f61-b480-51a1c44f3299"))
+  (global_label "c18::KB_LED_DISK"
+    (shape bidirectional)
+    (at 325.1200 165.1000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "41f96950-bfa5-47fa-9c42-09efa2ca28c7"))
+  (symbol
+    (lib_id "C6Integration:C6_R929")
+    (at 405.1300 165.1000 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9535cf2d-3b13-4bd2-ab54-f28d8f3a29e3")
+    (property "Reference" "C6_R929"
+      (at 405.1300 148.1000 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 405.1300 182.1000 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R929"
+      (at 405.1300 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Default low while expander ports are inputs"
+      (at 405.1300 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 405.1300 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 405.1300 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R929")
+          (unit 1)))))
+  (global_label "C6_LED_DISK_DRV"
+    (shape bidirectional)
+    (at 394.9700 165.1000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "b9e48246-9b35-4d9a-aae5-0a09d3a91d7f"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 415.2900 165.1000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "2c7618c9-0f43-4167-8905-f4c63b7adbb6"))
+  (symbol
+    (lib_id "C6Integration:C6_R924")
+    (at 495.3000 165.1000 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "72526314-2ddc-4d4f-8723-6637aa624a79")
+    (property "Reference" "C6_R924"
+      (at 495.3000 148.1000 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "1.5k 1%"
+      (at 495.3000 182.1000 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R924"
+      (at 495.3000 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Conservative prototype LED current; confirm original indicator polarity"
+      (at 495.3000 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25867"
+      (at 495.3000 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1501TCE"
+      (at 495.3000 165.1000 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R924")
+          (unit 1)))))
+  (global_label "C6_LED_CHG_DRV"
+    (shape bidirectional)
+    (at 485.1400 165.1000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "63b0187a-7657-4b41-806f-487392bec41c"))
+  (global_label "c18::KB_LED_CHG"
+    (shape bidirectional)
+    (at 505.4600 165.1000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "4c344692-26f7-4918-8aac-0e8f874d3a87"))
+  (symbol
+    (lib_id "C6Integration:C6_R930")
+    (at 44.4500 224.7900 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "64313933-a8da-407b-8d9f-8ff4db568080")
+    (property "Reference" "C6_R930"
+      (at 44.4500 207.7900 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 44.4500 241.7900 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R930"
+      (at 44.4500 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Default low while expander ports are inputs"
+      (at 44.4500 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 44.4500 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 44.4500 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R930")
+          (unit 1)))))
+  (global_label "C6_LED_CHG_DRV"
+    (shape bidirectional)
+    (at 34.2900 224.7900 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "b24f3a5c-04ef-46f6-aab2-eec11e935b57"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 54.6100 224.7900 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "79c16579-515b-4b89-9665-fa30c64667b4"))
+  (symbol
+    (lib_id "C6Integration:C6_R925")
+    (at 134.6200 224.7900 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3c3658a0-66cc-4748-9fdd-0a47356ad8a5")
+    (property "Reference" "C6_R925"
+      (at 134.6200 207.7900 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "330R 1%"
+      (at 134.6200 241.7900 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R925"
+      (at 134.6200 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Conservative prototype LED current; confirm original indicator polarity"
+      (at 134.6200 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25104"
+      (at 134.6200 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF3300TCE"
+      (at 134.6200 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R925")
+          (unit 1)))))
+  (global_label "C6_LED_PWR_DRV"
+    (shape bidirectional)
+    (at 124.4600 224.7900 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "ee6364ac-4d73-4169-ae99-82284e4bcf68"))
+  (global_label "c18::KB_LED_PWR"
+    (shape bidirectional)
+    (at 144.7800 224.7900 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "8bd54bdf-e904-4d28-8b39-6f0a84efccc2"))
+  (symbol
+    (lib_id "C6Integration:C6_R931")
+    (at 224.7900 224.7900 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e0303f94-3f07-4159-a940-47e8ba72924d")
+    (property "Reference" "C6_R931"
+      (at 224.7900 207.7900 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 224.7900 241.7900 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R931"
+      (at 224.7900 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Default low while expander ports are inputs"
+      (at 224.7900 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 224.7900 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 224.7900 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R931")
+          (unit 1)))))
+  (global_label "C6_LED_PWR_DRV"
+    (shape bidirectional)
+    (at 214.6300 224.7900 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "858a8c6f-6a63-484f-be0a-f63b377b56cb"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 234.9500 224.7900 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "ae23ee34-21a1-421e-9703-752dbd84a901"))
+  (symbol
+    (lib_id "C6Integration:C6_R932")
+    (at 314.9600 224.7900 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a53138fd-0932-486d-9aa9-d453dbaf4452")
+    (property "Reference" "C6_R932"
+      (at 314.9600 207.7900 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 314.9600 241.7900 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R932"
+      (at 314.9600 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Dry-contact switch pull-up"
+      (at 314.9600 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 314.9600 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 314.9600 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R932")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 304.8000 224.7900 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "b32169e2-061a-46be-84a8-d55421c64055"))
+  (global_label "c18::KB_SW_LID"
+    (shape bidirectional)
+    (at 325.1200 224.7900 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "eb3d03df-3e25-4179-8943-64a368c98e37"))
+  (symbol
+    (lib_id "C6Integration:C6_R933")
+    (at 405.1300 224.7900 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "237e5f21-192d-44b7-b71c-ba614b39ada8")
+    (property "Reference" "C6_R933"
+      (at 405.1300 207.7900 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 405.1300 241.7900 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R933"
+      (at 405.1300 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Dry-contact switch pull-up"
+      (at 405.1300 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 405.1300 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 405.1300 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R933")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 394.9700 224.7900 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "bfd845a2-4cae-4d0d-8afa-ece516db40ad"))
+  (global_label "c18::KB_SW_WIFI"
+    (shape bidirectional)
+    (at 415.2900 224.7900 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "71b485c3-97fe-4365-8aaa-445b91e294c7"))
+  (symbol
+    (lib_id "C6Integration:C6_U940")
+    (at 495.3000 224.7900 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8d666533-fc7a-4a5c-aa1b-beed7d59b044")
+    (property "Reference" "C6_U940"
+      (at 495.3000 207.7900 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "TPS259480LYWPR"
+      (at 495.3000 241.7900 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_U940"
+      (at 495.3000 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Dedicated protected regulated SH10 export; U11 remains an attach-controlled USB-C output"
+      (at 495.3000 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_U940")
+          (unit 1))))
+    (property "MPN" "TPS259480LYWPR"
+      (at 495.3000 224.7900 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "C6_EXPORT_EN"
+    (shape bidirectional)
+    (at 474.9800 218.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "139ff942-ba99-48f9-b0e6-48f0901aebe6"))
+  (global_label "C6_EXPORT_OV"
+    (shape bidirectional)
+    (at 474.9800 220.9800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "807ab612-2eb8-42ff-8b5a-96318254f621"))
+  (no_connect
+    (at 480.0600 223.5200)
+    (uuid "fa020fe1-2355-4069-a01a-d0a8d4e7ab69"))
+  (global_label "C6_EXPORT_FAULT_N"
+    (shape bidirectional)
+    (at 474.9800 226.0600 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "3b39b403-0e56-4397-8841-429c80cfb313"))
+  (global_label "a74::5V0"
+    (shape bidirectional)
+    (at 474.9800 228.6000 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "c61784b3-da00-460d-9ab9-9c4af5c510c5"))
+  (global_label "C6_HOST_5V"
+    (shape bidirectional)
+    (at 474.9800 231.1400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "d53071bd-9c3b-467d-81ed-422467e6df72"))
+  (global_label "C6_EXPORT_DVDT"
+    (shape bidirectional)
+    (at 515.6200 218.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "bb205a3f-6e51-495a-90d5-3e72d6921623"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 515.6200 220.9800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "9743950e-4a86-4de4-8a41-065805fc4ca4"))
+  (global_label "C6_EXPORT_ILM"
+    (shape bidirectional)
+    (at 515.6200 223.5200 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "db21229a-118a-49e1-aaa0-8229c5cc837a"))
+
+  (global_label "C6_HOST_5V"
+    (shape bidirectional)
+    (at 515.6200 228.6000 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "648ea9ff-6574-4070-92a9-c6012d546143"))
+  (global_label "a74::5V0"
+    (shape bidirectional)
+    (at 515.6200 231.1400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "82598b66-7ead-46a0-8642-741a21d5f8b4"))
+  (symbol
+    (lib_id "C6Integration:C6_U941")
+    (at 44.4500 284.4800 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8e3dcbc9-a424-47d6-968c-29f259f2f982")
+    (property "Reference" "C6_U941"
+      (at 44.4500 267.4800 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "SN74LVC1G08DBVR"
+      (at 44.4500 301.4800 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_U941"
+      (at 44.4500 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Export request PA10 pin21 AND original buckPG; R944 holds request low through reset/ROM; firmware clears UCPD1 dead-battery strobe (PA10 = DBCC2) before use"
+      (at 44.4500 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_U941")
+          (unit 1))))
+    (property "MPN" "SN74LVC1G08DBVR"
+      (at 44.4500 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "C6_EXPORT_REQUEST"
+    (shape bidirectional)
+    (at 24.1300 281.9400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "a8d299a5-a0eb-4081-8af5-c8a011533f49"))
+  (global_label "a74::BUCK_PG"
+    (shape bidirectional)
+    (at 24.1300 284.4800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "3259c761-7800-49db-b3c5-a69e42c7b30a"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 24.1300 287.0200 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "c0b6f845-d4ac-4f2c-95ce-86d31ef3c175"))
+  (global_label "C6_EXPORT_EN"
+    (shape bidirectional)
+    (at 64.7700 281.9400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "e4399c31-464d-4e4a-8d23-3943b18ecc4b"))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 64.7700 284.4800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "63926cc9-a26c-41d6-86f0-7988743aaab7"))
+  (symbol
+    (lib_id "C6Integration:C6_C940")
+    (at 134.6200 284.4800 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "207a6f3d-055a-4d97-bdbe-97458331dc9b")
+    (property "Reference" "C6_C940"
+      (at 134.6200 267.4800 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100nF 16V X7R"
+      (at 134.6200 301.4800 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C940"
+      (at 134.6200 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Local input bypass"
+      (at 134.6200 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C307331"
+      (at 134.6200 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05B104KB54PNC"
+      (at 134.6200 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C940")
+          (unit 1)))))
+  (global_label "a74::5V0"
+    (shape bidirectional)
+    (at 124.4600 284.4800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "a7d075ca-4045-4c65-a8c2-10a40d21d974"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 144.7800 284.4800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "bc4da858-04f0-4ad2-af56-1763f3ab43ee"))
+  (symbol
+    (lib_id "C6Integration:C6_C941")
+    (at 224.7900 284.4800 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f86d6493-d0c7-40ad-b609-52335df72814")
+    (property "Reference" "C6_C941"
+      (at 224.7900 267.4800 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10uF 10V X7R"
+      (at 224.7900 301.4800 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C941"
+      (at 224.7900 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "10uF10VX7R output bypass; specify effective capacitance>=2.2uF at5.2V; carrier bulk retained"
+      (at 224.7900 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C19702"
+      (at 224.7900 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL10A106KP8NNNC"
+      (at 224.7900 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C941")
+          (unit 1)))))
+  (global_label "C6_HOST_5V"
+    (shape bidirectional)
+    (at 214.6300 284.4800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "610f8934-467d-421b-85f3-07cbe769246b"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 234.9500 284.4800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "288d6555-93ac-4376-b000-55c69e3813c2"))
+  (symbol
+    (lib_id "C6Integration:C6_C942")
+    (at 314.9600 284.4800 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "91fce6c5-8441-44f2-be00-49d6a50c3056")
+    (property "Reference" "C6_C942"
+      (at 314.9600 267.4800 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10nF 25V C0G 5%"
+      (at 314.9600 301.4800 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C942"
+      (at 314.9600 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "About 0.5V/ms nominal export ramp"
+      (at 314.9600 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C3855387"
+      (at 314.9600 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "GRM1555C1E103JE01D"
+      (at 314.9600 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C942")
+          (unit 1)))))
+  (global_label "C6_EXPORT_DVDT"
+    (shape bidirectional)
+    (at 304.8000 284.4800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "8899342b-a0cf-4388-a1e0-1231a996b72b"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 325.1200 284.4800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "994199c1-5f8e-4d12-b7b5-5357262f3f6b"))
+  (symbol
+    (lib_id "C6Integration:C6_C943")
+    (at 405.1300 284.4800 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e5afcf50-7bef-408a-b1e9-d3fa6cb04ea6")
+    (property "Reference" "C6_C943"
+      (at 405.1300 267.4800 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100nF 16V X7R"
+      (at 405.1300 301.4800 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C943"
+      (at 405.1300 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Gate bypass"
+      (at 405.1300 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C307331"
+      (at 405.1300 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "CL05B104KB54PNC"
+      (at 405.1300 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C943")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 394.9700 284.4800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "dec99418-892f-4177-9663-12b490d02132"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 415.2900 284.4800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "795c2b34-974e-4511-a72a-6e9126ca2001"))
+  (symbol
+    (lib_id "C6Integration:C6_R940")
+    (at 495.3000 284.4800 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5eaf174d-d061-4ac2-8b76-abf48d841397")
+    (property "Reference" "C6_R940"
+      (at 495.3000 267.4800 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "2.00k 0.1%"
+      (at 495.3000 301.4800 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R940"
+      (at 495.3000 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "C6_U940 ILIM = 4834/2000 = 2.42 A nominal (about 2.1-2.75 A) for 4 x 0.7 A SH-10 contacts; ITIMER bursts up to 1.7-2.4 x ILIM for 5-12 ms"
+      (at 495.3000 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C478870"
+      (at 495.3000 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "PTFR0402B2K00P9"
+      (at 495.3000 284.4800 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R940")
+          (unit 1)))))
+  (global_label "C6_EXPORT_ILM"
+    (shape bidirectional)
+    (at 485.1400 284.4800 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "46c46805-91d8-4e31-9af8-e6638c764564"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 505.4600 284.4800 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "c7d99915-9828-4a83-ac92-41dc521c2ca8"))
+  (symbol
+    (lib_id "C6Integration:C6_R941")
+    (at 44.4500 345.4400 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f074f0b9-613e-41f0-b6d6-bd6a70a97560")
+    (property "Reference" "C6_R941"
+      (at 44.4500 328.4400 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "36.5k 0.1%"
+      (at 44.4500 362.4400 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R941"
+      (at 44.4500 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "OVLO upper divider"
+      (at 44.4500 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C852741"
+      (at 44.4500 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "RT0402BRD0736K5L"
+      (at 44.4500 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Manufacturer" "YAGEO"
+      (at 44.4500 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R941")
+          (unit 1)))))
+  (global_label "a74::5V0"
+    (shape bidirectional)
+    (at 34.2900 345.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "15169cee-788c-4f7b-a74e-7f554aeaca7b"))
+  (global_label "C6_EXPORT_OV"
+    (shape bidirectional)
+    (at 54.6100 345.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "0d688b12-6f82-44a7-ad3e-4cfef939bc7d"))
+  (symbol
+    (lib_id "C6Integration:C6_R942")
+    (at 134.6200 345.4400 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0382fbfb-8d41-49ca-8594-e0b968850b25")
+    (property "Reference" "C6_R942"
+      (at 134.6200 328.4400 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 0.1%"
+      (at 134.6200 362.4400 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R942"
+      (at 134.6200 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "OVLO lower divider; cutoff 1.2 V x (1 + 36.5/10) = 5.58 V nominal (5.49-5.72 V)"
+      (at 134.6200 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C190095"
+      (at 134.6200 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "RT0402BRD0710KL"
+      (at 134.6200 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R942")
+          (unit 1)))))
+  (global_label "C6_EXPORT_OV"
+    (shape bidirectional)
+    (at 124.4600 345.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "26ce1a1c-f5ae-4678-afa9-67da433560b9"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 144.7800 345.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "3d06f5d4-5b31-4375-b813-a037bfc90f5c"))
+  (symbol
+    (lib_id "C6Integration:C6_R943")
+    (at 224.7900 345.4400 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d6a608af-9a47-407e-9989-85dfe64d81f1")
+    (property "Reference" "C6_R943"
+      (at 224.7900 328.4400 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "2.2k 1%"
+      (at 224.7900 362.4400 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R943"
+      (at 224.7900 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Output bleed; not a guaranteed shutdown discharge time"
+      (at 224.7900 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25879"
+      (at 224.7900 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF2201TCE"
+      (at 224.7900 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R943")
+          (unit 1)))))
+  (global_label "C6_HOST_5V"
+    (shape bidirectional)
+    (at 214.6300 345.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "1a1bf1a2-29b0-4e13-8ba1-01ac76a49821"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 234.9500 345.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "0a481d0d-e03c-4384-a1fa-490afd5ffb9a"))
+  (symbol
+    (lib_id "C6Integration:C6_R944")
+    (at 314.9600 345.4400 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7f9f67ec-9dd9-4579-9db5-b22577ca3a5e")
+    (property "Reference" "C6_R944"
+      (at 314.9600 328.4400 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 314.9600 362.4400 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R944"
+      (at 314.9600 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Request off through reset/ROM"
+      (at 314.9600 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 314.9600 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 314.9600 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R944")
+          (unit 1)))))
+  (global_label "C6_EXPORT_REQUEST"
+    (shape bidirectional)
+    (at 304.8000 345.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "30cfb283-681e-4e70-941c-029769dc4e9f"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 325.1200 345.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "8c662562-4425-41de-81f5-c1d703b20381"))
+  (symbol
+    (lib_id "C6Integration:C6_R945")
+    (at 405.1300 345.4400 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d4db2df6-1673-42cd-bdf9-bd7753d41a14")
+    (property "Reference" "C6_R945"
+      (at 405.1300 328.4400 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "100k 1%"
+      (at 405.1300 362.4400 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R945"
+      (at 405.1300 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Enable default off"
+      (at 405.1300 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25741"
+      (at 405.1300 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1003TCE"
+      (at 405.1300 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R945")
+          (unit 1)))))
+  (global_label "C6_EXPORT_EN"
+    (shape bidirectional)
+    (at 394.9700 345.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "8724fd19-88ce-4aa5-b8b2-f3fcf29eb42c"))
+  (global_label "IO_GND"
+    (shape bidirectional)
+    (at 415.2900 345.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "0e4c3839-2d26-4801-bb38-9e72ff111622"))
+  (symbol
+    (lib_id "C6Integration:C6_R946")
+    (at 495.3000 345.4400 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "dd6ff50f-cfe6-4391-b7b9-8dce87a8e148")
+    (property "Reference" "C6_R946"
+      (at 495.3000 328.4400 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 495.3000 362.4400 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R946"
+      (at 495.3000 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "Fault pull-up"
+      (at 495.3000 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 495.3000 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 495.3000 345.4400 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R946")
+          (unit 1)))))
+  (global_label "a74::3V3"
+    (shape bidirectional)
+    (at 485.1400 345.4400 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "7f329192-5f8c-4abd-ac34-412c96b3968b"))
+  (global_label "C6_EXPORT_FAULT_N"
+    (shape bidirectional)
+    (at 505.4600 345.4400 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "6fc86b63-d389-4c8e-9420-17c823da1ea8"))
+  (text "Host I2C2: PB3/27 SCL, PB4/28 SDA. Export request: PC15/3; fault: PC14/2; current: PA6/13.\nOriginal PB5 remains spare. Private I2C1 stays on PB6/30 and PB7/31. Aux expander0x38: P0SCRL/P1WIFI/P2STBY/P3DISK/P4PWR/P5CHG/P6LID/P7RADIO.\nManual1k wake can remain asserted indefinitely while held. Carrier2.1A/2.4A are conditional admission targets, not eFuse trip guarantees.\nAll added PCB footprints are staging only. No placement/routing/fit or powered qualification."
+    (at 20 399 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left))
+    (uuid "ac9fd2e3-beb9-4903-aa69-2f0dd48d5974"))
+  (wire
+    (pts
+      (xy 29.21 40.64)
+      (xy 24.1300 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1cfa2c4a-69a3-416f-b13d-0d5a74977508"))
+  (wire
+    (pts
+      (xy 29.21 43.18)
+      (xy 24.1300 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "95574867-3a53-4e9a-a355-f2bc6ae5399a"))
+  (wire
+    (pts
+      (xy 29.21 45.72)
+      (xy 24.1300 45.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ebfaff73-f2c3-47c3-965b-d9867e993697"))
+  (wire
+    (pts
+      (xy 29.21 48.26)
+      (xy 24.1300 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d8233599-c27a-443a-9781-02f5731de063"))
+  (wire
+    (pts
+      (xy 59.69 40.64)
+      (xy 64.7700 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a645ba44-5009-4998-9553-927009580fb3"))
+  (wire
+    (pts
+      (xy 59.69 43.18)
+      (xy 64.7700 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2d43600a-7c70-4c99-a8c5-341e11559008"))
+  (wire
+    (pts
+      (xy 59.69 45.72)
+      (xy 64.7700 45.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1ab7c8e-5589-4e33-9045-1a03c6286cef"))
+  (wire
+    (pts
+      (xy 59.69 48.26)
+      (xy 64.7700 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bf1e52c0-dfc1-4f3e-8a08-2912d6e83384"))
+  (wire
+    (pts
+      (xy 129.54 44.45)
+      (xy 124.4600 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "692b5402-5aeb-4989-9620-0c5dfd4015b6"))
+  (wire
+    (pts
+      (xy 139.7 44.45)
+      (xy 144.7800 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "941fabfe-4368-40fe-9942-3cab6f7c1745"))
+  (wire
+    (pts
+      (xy 219.71 44.45)
+      (xy 214.6300 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "11cdbf37-6610-42d4-8e61-7f7ee3ca1b45"))
+  (wire
+    (pts
+      (xy 229.87 44.45)
+      (xy 234.9500 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0f286c7f-2aff-45e5-bf34-f33afa3070d9"))
+  (wire
+    (pts
+      (xy 309.88 44.45)
+      (xy 304.8000 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1d8bfb0d-ede9-4028-a2fa-1b9471634bde"))
+  (wire
+    (pts
+      (xy 320.04 44.45)
+      (xy 325.1200 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "79c476f3-0f4c-4536-b736-3e5c2246b11c"))
+  (wire
+    (pts
+      (xy 400.05 44.45)
+      (xy 394.9700 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "14d36120-9cb4-4ed7-ba6b-dcadc0458751"))
+  (wire
+    (pts
+      (xy 410.21 44.45)
+      (xy 415.2900 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "df8f0405-7aaa-4c0c-9c00-14f26d9c090d"))
+  (wire
+    (pts
+      (xy 490.22 44.45)
+      (xy 485.1400 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8d531bc9-fce3-4796-89af-a0a85510ee1f"))
+  (wire
+    (pts
+      (xy 500.38 44.45)
+      (xy 505.4600 44.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d4eedc04-1453-46ec-abdd-b9864aa2b021"))
+  (wire
+    (pts
+      (xy 39.37 105.41)
+      (xy 34.2900 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8621dea5-6b03-4283-a84e-fbd4b91333a0"))
+  (wire
+    (pts
+      (xy 49.53 105.41)
+      (xy 54.6100 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f8721473-8fc0-4ee2-a5a3-f2ca0cf8192f"))
+  (wire
+    (pts
+      (xy 119.38 96.52)
+      (xy 114.3000 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "33892b59-d600-4236-bfca-561cf9f0598d"))
+  (wire
+    (pts
+      (xy 119.38 99.06)
+      (xy 114.3000 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b3ce43a9-0d36-4fa1-92f3-fe8b46221d33"))
+  (wire
+    (pts
+      (xy 119.38 101.6)
+      (xy 114.3000 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "25d8fb74-f34d-4dd5-9401-ae81e0d2ced8"))
+  (wire
+    (pts
+      (xy 119.38 104.14)
+      (xy 114.3000 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cd73bab3-ed19-4be3-bb9b-1c55d4eba3a7"))
+  (wire
+    (pts
+      (xy 119.38 106.68)
+      (xy 114.3000 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8562bf18-ff0a-4815-9c56-c246838c4aa0"))
+  (wire
+    (pts
+      (xy 119.38 109.22)
+      (xy 114.3000 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1e5e886c-2172-4760-9aee-5c97e7877482"))
+  (wire
+    (pts
+      (xy 119.38 111.76)
+      (xy 114.3000 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "88862264-9ce9-46e6-9c91-39c93a4c69ec"))
+  (wire
+    (pts
+      (xy 119.38 114.3)
+      (xy 114.3000 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8bf5218a-0a61-4006-b7e5-eda59f846300"))
+  (wire
+    (pts
+      (xy 149.86 96.52)
+      (xy 154.9400 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "edc5133d-d245-4287-b42c-45ce497b8bc8"))
+  (wire
+    (pts
+      (xy 149.86 99.06)
+      (xy 154.9400 99.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0bfde5c4-04e8-4bc5-a980-5802c1e08c75"))
+  (wire
+    (pts
+      (xy 149.86 101.6)
+      (xy 154.9400 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6169d8b3-cbf0-4ecf-8860-83c630f96954"))
+  (wire
+    (pts
+      (xy 149.86 104.14)
+      (xy 154.9400 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "58ea7f1a-aa46-43f5-87e2-889d030721e2"))
+  (wire
+    (pts
+      (xy 149.86 109.22)
+      (xy 154.9400 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "79a2d7e2-3308-46ec-90f4-fbd59fba3401"))
+  (wire
+    (pts
+      (xy 149.86 111.76)
+      (xy 154.9400 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "96cadf62-55b9-4fc5-ad36-56312488613d"))
+  (wire
+    (pts
+      (xy 149.86 114.3)
+      (xy 154.9400 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9393776d-21b1-43fb-aaef-b19ca89a9964"))
+  (wire
+    (pts
+      (xy 219.71 105.41)
+      (xy 214.6300 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7a903da9-160f-453b-b780-45822093300d"))
+  (wire
+    (pts
+      (xy 229.87 105.41)
+      (xy 234.9500 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4f0a7689-8ef5-4ae0-9192-c9c985763dd0"))
+  (wire
+    (pts
+      (xy 309.88 105.41)
+      (xy 304.8000 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4add9107-eeea-4300-a5f2-6f841a869aad"))
+  (wire
+    (pts
+      (xy 320.04 105.41)
+      (xy 325.1200 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5f257662-4a61-468d-8679-4ee3fa3c7525"))
+  (wire
+    (pts
+      (xy 400.05 105.41)
+      (xy 394.9700 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1e714e7-8f99-42a4-8d32-2fbb3b6952be"))
+  (wire
+    (pts
+      (xy 410.21 105.41)
+      (xy 415.2900 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fdf93c71-586c-4b9e-ba51-3ebb56924914"))
+  (wire
+    (pts
+      (xy 490.22 105.41)
+      (xy 485.1400 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d3fb7c5f-c2ff-4030-8572-f1cb4128713c"))
+  (wire
+    (pts
+      (xy 500.38 105.41)
+      (xy 505.4600 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "549a29f9-6ac0-431d-8952-fa00dea247e4"))
+  (wire
+    (pts
+      (xy 39.37 165.1)
+      (xy 34.2900 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f2c2b86b-0ea4-4eed-8bb7-38f4a8200a02"))
+  (wire
+    (pts
+      (xy 49.53 165.1)
+      (xy 54.6100 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a8b1cfaf-ffdc-4006-8997-0410a7f7613d"))
+  (wire
+    (pts
+      (xy 129.54 165.1)
+      (xy 124.4600 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1fd8459e-ca93-4e34-8a2f-a50e9d018fd8"))
+  (wire
+    (pts
+      (xy 139.7 165.1)
+      (xy 144.7800 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1f01443c-2035-4542-bedf-f5a45a6b571e"))
+  (wire
+    (pts
+      (xy 219.71 165.1)
+      (xy 214.6300 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ef065922-9d90-4236-b89e-8d7d766630d2"))
+  (wire
+    (pts
+      (xy 229.87 165.1)
+      (xy 234.9500 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4837d157-2c85-445c-8349-ab487d5a5b56"))
+  (wire
+    (pts
+      (xy 309.88 165.1)
+      (xy 304.8000 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3f6e396d-571b-4389-9d87-b90ebcc5a7bb"))
+  (wire
+    (pts
+      (xy 320.04 165.1)
+      (xy 325.1200 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8d625e69-e5bf-48cb-9e28-7eb6c7f9ca83"))
+  (wire
+    (pts
+      (xy 400.05 165.1)
+      (xy 394.9700 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c933835f-c635-4bf4-8a26-7ce98aeb8d72"))
+  (wire
+    (pts
+      (xy 410.21 165.1)
+      (xy 415.2900 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5bd1ae83-5d67-4c13-8e06-4f98e939fb6e"))
+  (wire
+    (pts
+      (xy 490.22 165.1)
+      (xy 485.1400 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "01802ddc-8042-4fcc-ae5b-a2a3ff9ff4a7"))
+  (wire
+    (pts
+      (xy 500.38 165.1)
+      (xy 505.4600 165.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "db2c4f70-865e-48ec-8372-962ca6c3f3f4"))
+  (wire
+    (pts
+      (xy 39.37 224.79)
+      (xy 34.2900 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ea1bcb31-d39a-488b-b3cf-45f72d713488"))
+  (wire
+    (pts
+      (xy 49.53 224.79)
+      (xy 54.6100 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ca5b011e-dbd4-41fd-bd79-30a99f197310"))
+  (wire
+    (pts
+      (xy 129.54 224.79)
+      (xy 124.4600 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "169a64e4-2abd-4d9b-9c8e-ca291880a008"))
+  (wire
+    (pts
+      (xy 139.7 224.79)
+      (xy 144.7800 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "24eb2c7a-919f-4aaa-85b0-f5e252aa688c"))
+  (wire
+    (pts
+      (xy 219.71 224.79)
+      (xy 214.6300 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2171c267-9859-41c1-aca0-9d55d1b393f5"))
+  (wire
+    (pts
+      (xy 229.87 224.79)
+      (xy 234.9500 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2893fe44-8cdc-4470-990d-c21168176a5e"))
+  (wire
+    (pts
+      (xy 309.88 224.79)
+      (xy 304.8000 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "94882036-5483-4732-ab4f-f5791d4a97b3"))
+  (wire
+    (pts
+      (xy 320.04 224.79)
+      (xy 325.1200 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1c1c4fe4-231d-46d6-a394-6ced375c1d28"))
+  (wire
+    (pts
+      (xy 400.05 224.79)
+      (xy 394.9700 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b491243c-fb93-4af4-82ed-2d96da35fafd"))
+  (wire
+    (pts
+      (xy 410.21 224.79)
+      (xy 415.2900 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "15920d42-dfd2-4488-9639-2adc1cfb632e"))
+  (wire
+    (pts
+      (xy 480.06 218.44)
+      (xy 474.9800 218.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e40722c1-e9e5-449e-ad36-51a21102bbf4"))
+  (wire
+    (pts
+      (xy 480.06 220.98)
+      (xy 474.9800 220.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1c81f222-a518-436f-a523-79457a1902fb"))
+  (wire
+    (pts
+      (xy 480.06 226.06)
+      (xy 474.9800 226.06))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "40d3dbec-b674-4d0f-b8c8-e30c7941f7b9"))
+  (wire
+    (pts
+      (xy 480.06 228.6)
+      (xy 474.9800 228.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "794b05b9-6acc-4ee7-9614-8d6c36cf75b7"))
+  (wire
+    (pts
+      (xy 480.06 231.14)
+      (xy 474.9800 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "160d1f62-28cf-4e32-a78e-2b90d7cccf61"))
+  (wire
+    (pts
+      (xy 510.54 218.44)
+      (xy 515.6200 218.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1b73282-98d2-40b7-a6e5-41b29b1551b5"))
+  (wire
+    (pts
+      (xy 510.54 220.98)
+      (xy 515.6200 220.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f4c6238a-f443-423f-aeef-8207f8e5f17e"))
+  (wire
+    (pts
+      (xy 510.54 223.52)
+      (xy 515.6200 223.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a3102dc2-098f-4cb0-b43a-c77c7aacc092"))
+  (wire
+    (pts
+      (xy 510.54 228.6)
+      (xy 515.6200 228.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "075d1ceb-8985-44be-a8a1-73973ef2039c"))
+  (wire
+    (pts
+      (xy 510.54 231.14)
+      (xy 515.6200 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6af0f0e5-26dc-494a-8ef6-47fab491c34d"))
+  (wire
+    (pts
+      (xy 29.21 281.94)
+      (xy 24.1300 281.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ec944ee5-d0d8-4851-9395-2779c64c0d8d"))
+  (wire
+    (pts
+      (xy 29.21 284.48)
+      (xy 24.1300 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "51799ef6-c846-4d07-b76b-af893dabbcb2"))
+  (wire
+    (pts
+      (xy 29.21 287.02)
+      (xy 24.1300 287.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e7a73e3a-f754-4e2e-8aae-7b020647cd62"))
+  (wire
+    (pts
+      (xy 59.69 281.94)
+      (xy 64.7700 281.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7802d77b-0393-48e4-aee1-445090513cd6"))
+  (wire
+    (pts
+      (xy 59.69 284.48)
+      (xy 64.7700 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1b339118-fcbf-42a9-95d9-65aa30129c91"))
+  (wire
+    (pts
+      (xy 129.54 284.48)
+      (xy 124.4600 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d77c93d2-72f6-4a1d-964d-be37d5725ad0"))
+  (wire
+    (pts
+      (xy 139.7 284.48)
+      (xy 144.7800 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "008e5b7b-943c-49c3-9920-c26a349e8d5e"))
+  (wire
+    (pts
+      (xy 219.71 284.48)
+      (xy 214.6300 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b4fa1de3-5aa7-4ab4-a067-89d908087c01"))
+  (wire
+    (pts
+      (xy 229.87 284.48)
+      (xy 234.9500 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d4beb2f6-d36a-46ee-9ef7-4ed6d1e48662"))
+  (wire
+    (pts
+      (xy 309.88 284.48)
+      (xy 304.8000 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cbfa1fb8-9898-4a80-a395-43787e4505e6"))
+  (wire
+    (pts
+      (xy 320.04 284.48)
+      (xy 325.1200 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "508f951c-19dc-44e2-9eb2-079931680c79"))
+  (wire
+    (pts
+      (xy 400.05 284.48)
+      (xy 394.9700 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "090bd99a-ce90-4f01-b1c9-41aea626e153"))
+  (wire
+    (pts
+      (xy 410.21 284.48)
+      (xy 415.2900 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "64ad15e6-dce1-4d6d-8a5f-7f24313e6d23"))
+  (wire
+    (pts
+      (xy 490.22 284.48)
+      (xy 485.1400 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7c11872e-865b-407c-8f29-bd03df0e15bd"))
+  (wire
+    (pts
+      (xy 500.38 284.48)
+      (xy 505.4600 284.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a98f2baf-8b40-412b-bb66-db4d60ab4936"))
+  (wire
+    (pts
+      (xy 39.37 345.44)
+      (xy 34.2900 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "af637468-163b-4a9a-b0b2-360f49b436b4"))
+  (wire
+    (pts
+      (xy 49.53 345.44)
+      (xy 54.6100 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bae86038-fe7d-480f-a952-123f70f40256"))
+  (wire
+    (pts
+      (xy 129.54 345.44)
+      (xy 124.4600 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ed8b7bb7-b4a0-41a8-95a7-4a5b6fd4e716"))
+  (wire
+    (pts
+      (xy 139.7 345.44)
+      (xy 144.7800 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6aa921ec-1b6d-4dac-bee7-271a640ef741"))
+  (wire
+    (pts
+      (xy 219.71 345.44)
+      (xy 214.6300 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ec480fc9-a59e-41d4-8da8-16f465b5115a"))
+  (wire
+    (pts
+      (xy 229.87 345.44)
+      (xy 234.9500 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7201520c-4786-459e-be0a-5d180ec66e68"))
+  (wire
+    (pts
+      (xy 309.88 345.44)
+      (xy 304.8000 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "339fd0d0-ec19-4de6-9633-9bb91b60f991"))
+  (wire
+    (pts
+      (xy 320.04 345.44)
+      (xy 325.1200 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "32a0764c-1b66-4530-bf2e-016fa6a79149"))
+  (wire
+    (pts
+      (xy 400.05 345.44)
+      (xy 394.9700 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c8b45b05-f3a0-4c28-b51f-737fdd804e78"))
+  (wire
+    (pts
+      (xy 410.21 345.44)
+      (xy 415.2900 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "75146684-6da5-42f5-bf15-1df45b6c3d16"))
+  (wire
+    (pts
+      (xy 490.22 345.44)
+      (xy 485.1400 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "917b2258-f065-4d17-b65a-bc048a21d1c6"))
+  (wire
+    (pts
+      (xy 500.38 345.44)
+      (xy 505.4600 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c4b250a9-c51d-476c-bd2b-9cf249f1a823"))
+  (symbol
+    (lib_id "C6Integration:C6_R950")
+    (at 44.45 372.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "88a50915-d12f-49e1-a9d7-9e81e6223465")
+    (property "Reference" "C6_R950"
+      (at 44.45 355.11 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 44.45 389.11 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R950"
+      (at 44.45 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "ROM contention isolation, retained from verified circuit155/156; not a new architecture"
+      (at 44.45 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 44.45 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 44.45 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R950")
+          (unit 1)))))
+  (global_label "a74::SYSTEM_PRESENT_N_MON"
+    (shape bidirectional)
+    (at 34.290000000000006 372.11 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "5d41294f-366c-4eb5-99cc-d046afd5f696"))
+  (wire
+    (pts
+      (xy 34.290000000000006 372.11)
+      (xy 39.370000000000005 372.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ffdcc26c-818a-4747-ba8b-264076bf15e7"))
+  (global_label "C6_SYS_PRESENT_MCU"
+    (shape bidirectional)
+    (at 54.61 372.11 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "1f3fe111-56fb-4153-b077-876100df9fec"))
+  (wire
+    (pts
+      (xy 54.61 372.11)
+      (xy 49.53 372.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "afda11c5-4b62-435f-96c5-f885b2b1bd02"))
+  (symbol
+    (lib_id "C6Integration:C6_R951")
+    (at 134.62 372.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3a326509-be1d-482d-b90c-998f926e442b")
+    (property "Reference" "C6_R951"
+      (at 134.62 355.11 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10k 1%"
+      (at 134.62 389.11 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_R951"
+      (at 134.62 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "ROM contention isolation, retained from verified circuit155/156; not a new architecture"
+      (at 134.62 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C25744"
+      (at 134.62 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "0402WGF1002TCE"
+      (at 134.62 372.11 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_R951")
+          (unit 1)))))
+  (global_label "a74::USBOUT_UFP_N"
+    (shape bidirectional)
+    (at 124.46000000000001 372.11 180)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "7e7cf627-af6b-44f0-98f1-bd72b67583e1"))
+  (wire
+    (pts
+      (xy 124.46000000000001 372.11)
+      (xy 129.54000000000002 372.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "90350da3-e918-4b93-9149-4c30fcd63c03"))
+  (global_label "C6_USB_UFP_MCU"
+    (shape bidirectional)
+    (at 144.78 372.11 0)
+    (effects
+      (font
+        (size 0.7 0.7))
+      (justify left))
+    (uuid "a1cb5edb-8d04-487e-ab4d-27dd96243b16"))
+  (wire
+    (pts
+      (xy 144.78 372.11)
+      (xy 139.7 372.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4ceb57c5-f2b8-46d1-a46b-6e5c4eb41991"))
+  (global_label "C6_EXPORT_ITIMER"
+    (shape passive)
+    (at 510.54 226.06 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left))
+    (uuid "b92702dc-cd5a-4b1d-8f0e-11d32a071e6f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 510.54 226.06 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "C6Integration:C6_C942")
+    (at 25.4 424.4 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8edfa7a4-dac9-4b4d-8e9a-20fa0f4b4835")
+    (property "Reference" "C6_C944"
+      (at 25.4 407.4 0)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "10nF 25V C0G 5%"
+      (at 25.4 441.4 0)
+      (effects
+        (font
+          (size 0.8 0.8))))
+    (property "Footprint" "C6_Parts:C6_C942"
+      (at 25.4 424.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "Description" "C6_U940 ITIMER: transient blanking 5.2-11.7 ms, bursts up to 2 x ILIM pass (TPS25948 7.3.3.2)"
+      (at 25.4 424.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "LCSC" "C3855387"
+      (at 25.4 424.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (property "MPN" "GRM1555C1E103JE01D"
+      (at 25.4 424.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/60cc7983-45f1-4d2f-88a8-69823d8ef521"
+          (reference "C6_C944")
+          (unit 1)))))
+  (global_label "C6_EXPORT_ITIMER"
+    (shape passive)
+    (at 20.32 424.4 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "eba4e9f8-848e-4076-a8c2-d8e6533bbafc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 20.32 424.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 30.48 424.4 180)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "bad11fa4-8948-4ff3-ae09-190d6d0c6d56")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 30.48 424.4 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+)

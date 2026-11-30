@@ -1,0 +1,74 @@
+(footprint "A74_JP3"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Normally open 3 A solder jumper; 2.0 x 3.0 mm pads, 0.5 mm gap; bridge with solder to connect")
+  (tags "solder jumper open 3A")
+  (property "Reference" "A74_JP3"
+    (at 0 -2.3 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "5bde5f04-4b68-4ab7-9db5-3d0fd6f8558d")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "CHARGER TO PACK 3A"
+    (at 0 2.4 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "257796fb-3282-4387-ba49-bfa4a2b16556")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "588258f3-94aa-420a-a996-419cd08a34d1")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Description" "Normally open; bridge to let the charger/power path own the Sony pack"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "bb559275-e403-4dd2-9a20-3587821ae5c4")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (attr allow_soldermask_bridges)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_rect
+    (start -2.55 -1.8)
+    (end 2.55 1.8)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "2c6c1459-d7fe-448c-9b53-c14ab00b7533"))
+  (fp_rect
+    (start -2.75 -2)
+    (end 2.75 2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "c444c4f0-04df-4102-aefe-7dab0348a690"))
+  (pad "1" smd rect
+    (at -1.25 0 0)
+    (size 2 3)
+    (layers "F.Cu" "F.Mask")
+    (uuid "579c0e49-be90-429e-973e-c5e316ccbc74"))
+  (pad "2" smd rect
+    (at 1.25 0 0)
+    (size 2 3)
+    (layers "F.Cu" "F.Mask")
+    (uuid "3656a3d3-9458-43c2-918e-ff68e4e0a9f8"))
+  (embedded_fonts no))

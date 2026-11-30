@@ -1,0 +1,6107 @@
+(kicad_sch
+  (version 20260830)
+  (generator "eeschema")
+  (generator_version "10.99")
+  (title_block
+    (title "Combined I/O C1.8 - Backlight")
+    (date "2026-09-12")
+    (rev "C1.8")
+    (comment 1 "Prototype fabrication and assembly")
+    (comment 2 "Powered and physical commissioning after assembly"))
+  (uuid "8c47fc3b-dcde-5296-977b-423fb8f0fa87")
+  (paper "A3")
+  (lib_symbols
+    (symbol "OriginalSymbols:C18_backlight_0_C301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C301"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7uF 10V"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_0_C301_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_0_C301_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_1_C302"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C302"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7uF 10V"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_1_C302_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_1_C302_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_2_C303"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C303"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7uF 50V - DC bias check"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_2_C303_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_2_C303_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_3_C304"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C304"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7uF 50V - DC bias check"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_3_C304_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_3_C304_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_4_C305"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C305"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10uF 10V"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_4_C305_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_4_C305_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_5_C306"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C306"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 10V"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_5_C306_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_5_C306_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_6_C307"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C307"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_6_C307_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_6_C307_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_7_C308"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C308"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_7_C308_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_7_C308_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_8_D301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D301"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "60V 1A Schottky - candidate"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Diode_SMD:D_SOD-123"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_8_D301_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_8_D301_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "K"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "A"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_9_F301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "F301"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "0.75A candidate - size/time curve TBD"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Fuse:Fuse_1206_3216Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_9_F301_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_9_F301_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_10_L301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "L301"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10uH shielded - Isat >=3.5A - candidate"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Inductor_SMD:L_Sunlord_SWPA5040S"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_10_L301_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_10_L301_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_11_PowerFlag0"
+      (power global)
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom no)
+      (on_board no)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "PWR_FLAG"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_11_PowerFlag0_1_1"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name "pwr"
+            (effects
+              (font
+                (size 1 1))))
+          (number "1"
+            (effects
+              (font
+                (size 1 1))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_12_R301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R301"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "47.5k 1%"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_12_R301_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_12_R301_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_13_R302"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R302"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_13_R302_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_13_R302_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_14_R303"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R303"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_14_R303_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_14_R303_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_15_R304"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R304"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_15_R304_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_15_R304_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_16_R305"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R305"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_16_R305_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_16_R305_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_17_R306"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R306"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "4.7k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_17_R306_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_17_R306_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_18_R307"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R307"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_18_R307_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_18_R307_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_19_TP301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP301"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "LCD_VAD"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_19_TP301_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_19_TP301_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "TP"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_20_TP302"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP302"
+        (at 0 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "GND"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_20_TP302_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_20_TP302_1_1"
+        (pin passive line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "TP"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_21_U301"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U301"
+        (at 0 -21.59 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "LP8556SQX-E09/NOPB"
+        (at 0 -19.05 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.ti.com/lit/gpn/LP8556"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_21_U301_0_1"
+        (rectangle
+          (start -10.16 17.78)
+          (end 10.16 -17.78)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_21_U301_1_1"
+        (pin passive line
+          (at -15.24 15.24 0)
+          (length 5.08)
+          (name "SW"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 12.7 0)
+          (length 5.08)
+          (name "SW"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 10.16 0)
+          (length 5.08)
+          (name "PGND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 7.62 0)
+          (length 5.08)
+          (name "PGND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin bidirectional line
+          (at -15.24 5.08 0)
+          (length 5.08)
+          (name "SDA"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "SCL"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "EN_VDDIO"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "7"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin no_connect line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "NC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "8"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 -5.08 0)
+          (length 5.08)
+          (name "PWM"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "9"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 -7.62 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "10"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 -10.16 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "11"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -12.7 0)
+          (length 5.08)
+          (name "LED1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "12"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at -15.24 -15.24 0)
+          (length 5.08)
+          (name "LED2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "13"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (name "LED3"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "14"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 12.7 180)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "15"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 10.16 180)
+          (length 5.08)
+          (name "LED4"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "16"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 7.62 180)
+          (length 5.08)
+          (name "LED5"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "17"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 5.08 180)
+          (length 5.08)
+          (name "LED6"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "18"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "VLDO"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "19"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "VBOOST"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "20"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "FSET"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "21"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 -5.08 180)
+          (length 5.08)
+          (name "VDD"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "22"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 -7.62 180)
+          (length 5.08)
+          (name "ISET"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "23"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 -12.7 180)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "24"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 -10.16 180)
+          (length 5.08)
+          (name "DAP"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "25"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_22_U302"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U302"
+        (at 0 -8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "SN74LVC1G14DBVR"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g14"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_22_U302_0_1"
+        (rectangle
+          (start -10.16 5.08)
+          (end 10.16 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_22_U302_1_1"
+        (pin no_connect line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "NC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "A"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin output line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "Y"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "VCC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no))
+    (symbol "OriginalSymbols:C18_backlight_23_U303"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U303"
+        (at 0 -8.89 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "SN74LVC1G11DBVR"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g11"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Description" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_backlight_23_U303_0_1"
+        (rectangle
+          (start -10.16 5.08)
+          (end 10.16 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_backlight_23_U303_1_1"
+        (pin input line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "A"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 0 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "B"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "Y"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "VCC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "C"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9))))))
+      (embedded_fonts no)))
+  (text "A2 INTEGRATED BACKLIGHT\n5 V from J401 pins 9/10, through F301.\nRequests from U401 P3/P4; presence remains a direct hardware interlock.\nPWM grounded; initialize I2C current and brightness before ON.\nPower sequencing, component sizing and routing remain pending."
+    (exclude_from_sim no)
+    (at 310 95 0)
+    (effects
+      (font
+        (size 1 1)))
+    (uuid "f45c4886-d155-52f5-a3fb-89b0a52eaccb"))
+  (no_connect
+    (at 154.94 87.63)
+    (uuid "064eea08-0659-5dc1-a7e0-f5b1732be172"))
+  (no_connect
+    (at 124.46 87.63)
+    (uuid "53c9aedd-56f2-55d4-ba9c-7719d745bbfa"))
+  (no_connect
+    (at 124.46 157.48)
+    (uuid "89b6df95-bdd6-50a6-8740-1b2321c6f16a"))
+  (wire
+    (pts
+      (xy 64.77 190.5)
+      (xy 69.85 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "123d326e-29e8-5eda-aa35-ce05383402a0"))
+  (wire
+    (pts
+      (xy 124.46 162.56)
+      (xy 119.38 162.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "12ba0976-fc16-56a4-a18a-9764883da520"))
+  (wire
+    (pts
+      (xy 229.87 160.02)
+      (xy 224.79 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "23041c44-9740-52e4-9415-084976a6a7c3"))
+  (wire
+    (pts
+      (xy 34.29 30.48)
+      (xy 29.21 30.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "241cbc17-3bb0-5add-b7b7-d7f303af2da7"))
+  (wire
+    (pts
+      (xy 124.46 100.33)
+      (xy 119.38 100.33))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "285b813c-d8e3-596e-a3af-643763ddb2e4"))
+  (wire
+    (pts
+      (xy 124.46 74.93)
+      (xy 119.38 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2a3e018b-7ad8-53dc-9ac9-2cdec04f2b5d"))
+  (wire
+    (pts
+      (xy 124.46 90.17)
+      (xy 119.38 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3002f008-1e9e-5ace-b046-6f5a4cc6afc0"))
+  (wire
+    (pts
+      (xy 154.94 190.5)
+      (xy 160.02 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "34467296-c5d3-5fe3-8e38-478825378cee"))
+  (wire
+    (pts
+      (xy 124.46 160.02)
+      (xy 119.38 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "358a63cd-2e61-5455-ae3a-50ab6ed3e0f8"))
+  (wire
+    (pts
+      (xy 154.94 160.02)
+      (xy 160.02 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3734c7cb-8e9d-5a1d-aa8a-107de8a355b7"))
+  (wire
+    (pts
+      (xy 260.35 69.85)
+      (xy 265.43 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3f08857a-a61f-5312-bcf1-d684ee9d8694"))
+  (wire
+    (pts
+      (xy 124.46 30.48)
+      (xy 119.38 30.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4328828b-8758-5718-b87b-17a9c553748d"))
+  (wire
+    (pts
+      (xy 260.35 30.48)
+      (xy 265.43 30.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "454b4567-700f-54ae-8693-d6e92e03791a"))
+  (wire
+    (pts
+      (xy 124.46 77.47)
+      (xy 119.38 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "467a45e9-55e0-556f-9afb-e9c1567a8b75"))
+  (wire
+    (pts
+      (xy 260.35 190.5)
+      (xy 265.43 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4858aa07-2163-52f3-9e58-dcded7319401"))
+  (wire
+    (pts
+      (xy 260.35 162.56)
+      (xy 265.43 162.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4b07e771-e8a6-5337-80f0-026696618250"))
+  (wire
+    (pts
+      (xy 260.35 49.53)
+      (xy 265.43 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4bb930fa-410f-5d39-9cb4-e12bbb6370c4"))
+  (wire
+    (pts
+      (xy 124.46 82.55)
+      (xy 119.38 82.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5540cd8d-7a87-58a9-a8c0-aedb1c00df3c"))
+  (wire
+    (pts
+      (xy 154.94 157.48)
+      (xy 160.02 157.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5619ce49-f416-510f-928c-2fac5718ab9b"))
+  (wire
+    (pts
+      (xy 260.35 90.17)
+      (xy 265.43 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5913c34d-a95c-5e9f-aa3d-8a97e3763b09"))
+  (wire
+    (pts
+      (xy 229.87 209.55)
+      (xy 224.79 209.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5a45a082-03ba-5b19-b08c-b7b968f744e0"))
+  (wire
+    (pts
+      (xy 154.94 77.47)
+      (xy 160.02 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5e1710ca-14f7-5cec-99bb-29d8e09bb902"))
+  (wire
+    (pts
+      (xy 154.94 82.55)
+      (xy 160.02 82.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5f222b4c-cef4-5d5c-b16d-19f75c7bd27d"))
+  (wire
+    (pts
+      (xy 154.94 97.79)
+      (xy 160.02 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5f9430d5-2318-5357-a21f-44ab5c4785a4"))
+  (wire
+    (pts
+      (xy 154.94 90.17)
+      (xy 160.02 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6d19db09-f2c4-574d-b374-6ad80d32f8d2"))
+  (wire
+    (pts
+      (xy 34.29 170.18)
+      (xy 29.21 170.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "71124213-5b27-5eac-bbd8-74a66430505a"))
+  (wire
+    (pts
+      (xy 154.94 85.09)
+      (xy 160.02 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7d0aa27b-4bb9-5c61-81b5-118541d781de"))
+  (wire
+    (pts
+      (xy 64.77 30.48)
+      (xy 69.85 30.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7fad555b-6d1f-595a-9390-2fb8c9deaeba"))
+  (wire
+    (pts
+      (xy 64.77 115.57)
+      (xy 69.85 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "821c4e9b-1bf7-5c77-928c-b6522842022d"))
+  (wire
+    (pts
+      (xy 260.35 157.48)
+      (xy 265.43 157.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "84989bfb-72dc-5a5e-b2a0-92baa5961fd7"))
+  (wire
+    (pts
+      (xy 124.46 209.55)
+      (xy 119.38 209.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "85406acd-deca-509b-bea2-63a5e67592e6"))
+  (wire
+    (pts
+      (xy 229.87 190.5)
+      (xy 224.79 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8560d37c-d6d4-5039-9442-5d52365fc734"))
+  (wire
+    (pts
+      (xy 154.94 209.55)
+      (xy 160.02 209.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87788344-5acf-5cd6-ae8c-4d93d2582ea4"))
+  (wire
+    (pts
+      (xy 229.87 30.48)
+      (xy 224.79 30.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8858918b-10b3-5e0b-b0c5-376776e93fb1"))
+  (wire
+    (pts
+      (xy 229.87 229.87)
+      (xy 224.79 229.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "88b90820-3c0c-5b56-88ca-481a8e60421c"))
+  (wire
+    (pts
+      (xy 154.94 74.93)
+      (xy 160.02 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8ab5a1ac-8dbc-51d3-9c89-3de448135b1c"))
+  (wire
+    (pts
+      (xy 229.87 157.48)
+      (xy 224.79 157.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8d1c1c42-baa5-599e-85a8-3c1813cc2123"))
+  (wire
+    (pts
+      (xy 260.35 160.02)
+      (xy 265.43 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8e36cfc6-bc65-5424-8c6c-8c5ba9ac7856"))
+  (wire
+    (pts
+      (xy 34.29 115.57)
+      (xy 29.21 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8ee66299-043f-5787-9648-1daff04efe68"))
+  (wire
+    (pts
+      (xy 260.35 110.49)
+      (xy 265.43 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "98bd0548-e008-525a-8a8b-cce502cda1df"))
+  (wire
+    (pts
+      (xy 154.94 69.85)
+      (xy 160.02 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "994d8055-977a-53ea-988e-b703f8d09937"))
+  (wire
+    (pts
+      (xy 154.94 72.39)
+      (xy 160.02 72.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9aa3a6d9-5310-53d7-9b70-b6f17715e032"))
+  (wire
+    (pts
+      (xy 124.46 97.79)
+      (xy 119.38 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9ba59e69-14a5-58e5-ab43-5287d5bb53ad"))
+  (wire
+    (pts
+      (xy 64.77 149.86)
+      (xy 69.85 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9bec59e1-f320-5aa2-8426-3d78153e5b22"))
+  (wire
+    (pts
+      (xy 64.77 170.18)
+      (xy 69.85 170.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9cc55e10-d05c-5c53-8f3b-7b167260ff33"))
+  (wire
+    (pts
+      (xy 34.29 69.85)
+      (xy 29.21 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a18bcf5f-a7f3-57a3-80b2-d24d8ab11efd"))
+  (wire
+    (pts
+      (xy 229.87 69.85)
+      (xy 224.79 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a91cf4af-5677-5ed6-ac83-510e7504316f"))
+  (wire
+    (pts
+      (xy 154.94 92.71)
+      (xy 160.02 92.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aa5f7e20-4012-50cf-a292-145adce434d0"))
+  (wire
+    (pts
+      (xy 124.46 85.09)
+      (xy 119.38 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1d1cb77-c51f-5349-9a30-5f11bfa82a01"))
+  (wire
+    (pts
+      (xy 154.94 30.48)
+      (xy 160.02 30.48))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b28179c9-ce9f-517c-9816-8d257dc9304d"))
+  (wire
+    (pts
+      (xy 229.87 110.49)
+      (xy 224.79 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c003c4f3-e376-5387-b7af-b46cada205e5"))
+  (wire
+    (pts
+      (xy 260.35 129.54)
+      (xy 265.43 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c219d11c-ca10-5da7-a2be-af73606c7501"))
+  (wire
+    (pts
+      (xy 124.46 92.71)
+      (xy 119.38 92.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c88195a6-effe-58d4-9546-e3b53937d3f8"))
+  (wire
+    (pts
+      (xy 64.77 69.85)
+      (xy 69.85 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c951a6d5-5344-5845-b6f6-8264fc019292"))
+  (wire
+    (pts
+      (xy 34.29 49.53)
+      (xy 29.21 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cb362ed7-d30c-55c9-b93f-7d8b6266ccb4"))
+  (wire
+    (pts
+      (xy 124.46 80.01)
+      (xy 119.38 80.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cfabf3e4-3c3d-5ae9-95b5-1220910b6607"))
+  (wire
+    (pts
+      (xy 34.29 95.25)
+      (xy 29.21 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d2dd7a24-a478-5934-b68c-451203719196"))
+  (wire
+    (pts
+      (xy 229.87 90.17)
+      (xy 224.79 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d3a59e40-73e3-5d13-b3c0-26980debc806"))
+  (wire
+    (pts
+      (xy 34.29 190.5)
+      (xy 29.21 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d480590c-c91f-5023-af74-2cbb0c1086c5"))
+  (wire
+    (pts
+      (xy 154.94 95.25)
+      (xy 160.02 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d74b39dc-f947-5c22-9ba1-c1689ea6ffba"))
+  (wire
+    (pts
+      (xy 229.87 49.53)
+      (xy 224.79 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "db4c91b7-f202-5602-abce-6c85b378dae9"))
+  (wire
+    (pts
+      (xy 124.46 190.5)
+      (xy 119.38 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dd3169ea-bda4-5286-9d45-47df7668606f"))
+  (wire
+    (pts
+      (xy 154.94 80.01)
+      (xy 160.02 80.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e303d69c-ba14-5248-a26f-56b746565908"))
+  (wire
+    (pts
+      (xy 229.87 162.56)
+      (xy 224.79 162.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e50bd8dc-a1e3-560d-b62c-f984fbec9468"))
+  (wire
+    (pts
+      (xy 34.29 149.86)
+      (xy 29.21 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e5d748e9-97ba-5fbd-af28-1aab5b281927"))
+  (wire
+    (pts
+      (xy 229.87 129.54)
+      (xy 224.79 129.54))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ec2ddb9b-ce45-5f66-a997-d90d74a0b209"))
+  (wire
+    (pts
+      (xy 124.46 69.85)
+      (xy 119.38 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ece5d167-7790-5179-9089-8bdc2156b3e1"))
+  (wire
+    (pts
+      (xy 124.46 95.25)
+      (xy 119.38 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f147cd37-d916-5250-a269-0762f8ae8527"))
+  (wire
+    (pts
+      (xy 64.77 95.25)
+      (xy 69.85 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f5138161-6db6-580e-a40e-76b403b8d9e2"))
+  (wire
+    (pts
+      (xy 124.46 72.39)
+      (xy 119.38 72.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f7f2eee4-88c2-5eac-a97a-1d601532b65b"))
+  (wire
+    (pts
+      (xy 64.77 49.53)
+      (xy 69.85 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fd66f0f0-3cff-5a93-aa26-790807fe2a86"))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 224.79 49.53 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "05dbb5d9-eb46-53e6-b066-91fe249e1226")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_ISET"
+    (shape passive)
+    (at 29.21 95.25 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "07261506-33ce-58db-a03b-9336c5f730ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 224.79 160.02 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "0b1fe215-06c0-5c0a-9112-33d3069c7b25")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VAD"
+    (shape passive)
+    (at 224.79 209.55 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "12d7f22b-a133-5904-a053-f7565d072b46")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 224.79 69.85 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "19d7a5ba-1812-5fbe-a86f-3280d04f6434")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VAD"
+    (shape passive)
+    (at 29.21 69.85 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "1f5ec7bf-dd45-5548-8234-1a52aa066d4b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 265.43 160.02 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "1ff815c1-5061-5360-8643-c00767cf3de7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VCD4"
+    (shape passive)
+    (at 160.02 74.93 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "2114ac14-ba0c-50e5-a89e-77fb0c46f042")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 74.93 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_SW"
+    (shape passive)
+    (at 119.38 72.39 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "2a99febc-4792-5839-a859-a20b70e2e764")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 72.39 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 119.38 162.56 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "2d558a22-1bf9-50cb-8f74-75c933efe83c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 162.56 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_ENABLE"
+    (shape passive)
+    (at 224.79 190.5 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "308f5811-ef69-53c7-b775-74f1d3febd3e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 160.02 30.48 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "354a7fef-9d7f-5071-8b47-a98bd5ac4833")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SCL"
+    (shape passive)
+    (at 265.43 49.53 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "390e20b5-7cd6-54d1-bd00-506c3351991a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_SW"
+    (shape passive)
+    (at 69.85 69.85 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "3bdc433b-6337-526f-88db-cd4ce9f57501")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 119.38 95.25 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "3e9c644f-902a-5aed-b781-cb4ba56a4785")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 265.43 69.85 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "3ebd273a-d2e9-55e8-ac93-c964864c3c51")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 119.38 92.71 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "44d10b8d-cdaa-5b07-a44f-c6764827c1c1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 92.71 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VCD5"
+    (shape passive)
+    (at 160.02 77.47 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "4d85f99f-e804-5e67-b4d5-039b5f7fb99d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 77.47 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 224.79 30.48 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4fe80d2f-df10-5ec6-88d1-369ae5f5d594")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 119.38 30.48 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "569033c0-7d0c-5a08-82c4-0388b2b52825")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_ENABLE"
+    (shape passive)
+    (at 119.38 85.09 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "57d0bcb9-ed1e-5240-9b49-b6536a675b23")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_LCD_INS"
+    (shape passive)
+    (at 69.85 149.86 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "5c2ffc10-d2cf-57ca-a436-eb5a8242df06")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_SW"
+    (shape passive)
+    (at 69.85 49.53 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "5e60a74f-9c10-50ef-8f3b-ae67f4eb5283")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 119.38 209.55 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "60564688-371b-53d3-aecc-47c5bc8f8592")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 160.02 95.25 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "60ac9286-08f2-511a-9562-9a879001dac3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 160.02 190.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "66981a64-ef83-50b2-8fd6-4daab6125583")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 265.43 90.17 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "675bdb42-c976-5f52-84e3-68bdd938d5ae")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 265.43 129.54 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "679e875c-372c-5ef0-b0d6-667166e974f5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 119.38 190.5 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "6b0032d3-33f5-5b45-bb10-24d249ed3d06")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_EN"
+    (shape passive)
+    (at 29.21 190.5 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "6cd804fb-a435-5d9a-ac56-03a65fda8dad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_PWM"
+    (shape passive)
+    (at 29.21 170.18 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "6dbcba22-7954-5a2a-b7cf-1e49b29bd891")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 160.02 97.79 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "7246e30e-b225-554f-a753-5f3799593183")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 97.79 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 224.79 229.87 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "77f9db31-50ac-5062-9390-1effa1c2fb2e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 229.87 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 160.02 72.39 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "7846fd0d-b7bc-59c9-8e50-ba9f66890fa4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 72.39 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SCL"
+    (shape passive)
+    (at 119.38 82.55 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "79e07fbf-7358-5b96-938e-bb3ecfc8eea4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 82.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 160.02 160.02 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "7bd04dc9-7f62-52d4-b8ea-5f3e906c8a7f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 69.85 190.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "7c99fd19-55cb-5333-bfb9-9c2f6276d6cb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 119.38 74.93 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "7d85b3ad-bbf9-5b04-b317-f659d570d8c9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 74.93 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VCD1"
+    (shape passive)
+    (at 119.38 97.79 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "7e3690e0-8e69-5f91-98c4-bad72a322683")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 97.79 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VCD2"
+    (shape passive)
+    (at 119.38 100.33 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "7f257aae-a230-5504-862b-2373d79fb4d0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 100.33 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+5V"
+    (shape passive)
+    (at 29.21 30.48 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "85144c01-70bb-5ac0-b772-a10d54d40cf1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 29.21 149.86 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9793b660-e800-52d4-8666-c23013419c0b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 224.79 90.17 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9d7bf4f4-bf9b-5373-9009-e59b783ef221")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_ENABLE"
+    (shape passive)
+    (at 265.43 157.48 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "a61f1166-1614-5fec-aef3-7f2af087e3a8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 157.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SDA"
+    (shape passive)
+    (at 265.43 30.48 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "a7a7d2ab-8665-5ab1-9695-ef76f6a76357")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 119.38 77.47 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a931cedc-bb8a-530f-abe0-ca42bb9a1ff5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 77.47 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_LCD_INS"
+    (shape passive)
+    (at 119.38 160.02 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "ae690234-d92c-528b-8136-c2d40f5a4b61")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_ISET"
+    (shape passive)
+    (at 160.02 92.71 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "af7a152d-252a-5c4b-ac6e-39964dca03e1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 92.71 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 119.38 90.17 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "afe0761f-7071-5398-8237-7ea15b9675ca")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_PRESENT"
+    (shape passive)
+    (at 160.02 157.48 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "b0d502ed-dbcd-5410-9fee-29102cf91503")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 157.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_VLDO"
+    (shape passive)
+    (at 29.21 115.57 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b7d8290b-3e2e-561a-8b96-1f5296384296")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VCD3"
+    (shape passive)
+    (at 160.02 69.85 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "bacf317b-e4d1-50ac-8d55-d523991720e3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 69.85 30.48 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "bbfece1e-4539-5422-88ad-c77b18b9c630")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VAD"
+    (shape passive)
+    (at 224.79 129.54 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "bda8377b-122f-5425-8432-5fa226c14e1e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_EN"
+    (shape passive)
+    (at 224.79 162.56 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c81be984-ba56-5e32-9926-b713381aa365")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 162.56 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VAD"
+    (shape passive)
+    (at 160.02 85.09 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "c8777789-835d-5cb7-b5ec-882134003367")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 160.02 209.55 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "cea25bfd-26b1-561e-878c-f78f390d35a5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 29.21 49.53 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "cf821650-4713-59ca-a94d-a6c10d43ffa1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 29.21 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VAD"
+    (shape passive)
+    (at 224.79 110.49 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "da56544a-539c-5dff-8527-11b896d35200")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_PRESENT"
+    (shape passive)
+    (at 265.43 162.56 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "da6758f8-e436-52b8-af11-21b6071ae3ac")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 162.56 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 330.2 30.48 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "db73b461-b422-5291-ab36-0929a51935de")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 330.2 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 69.85 95.25 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "dc1f329c-c4f8-5e6f-88fb-cb529853cd0e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_PWM"
+    (shape passive)
+    (at 224.79 157.48 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "dde4523b-69ac-5dd1-95e9-dda1dfa926fd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 157.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 69.85 115.57 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "e0229e67-44c2-5e49-b046-741e1fb0037f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 265.43 190.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "e0b5ba41-a402-5b8e-99dc-87b24326390b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 265.43 110.49 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "e11fac01-f7ee-58cc-b97b-e69d0a582e1d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 265.43 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_SW"
+    (shape passive)
+    (at 119.38 69.85 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "e7ff0b63-321d-5d51-a456-229cb31e8936")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_VCD6"
+    (shape passive)
+    (at 160.02 80.01 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "eb3f2f7d-33cd-54e9-9a79-74c0434077f5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 80.01 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::LCD_SDA"
+    (shape passive)
+    (at 119.38 80.01 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "f3c37ba1-9216-55f2-b5a3-604efbfef753")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 80.01 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_5V"
+    (shape passive)
+    (at 160.02 90.17 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "f4a80b31-cd48-5e35-8c9f-e41c4c010699")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 69.85 170.18 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "fb6b75ab-a7a1-5785-b69c-d92105845c4d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 69.85 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (global_label "c18::BL_VLDO"
+    (shape passive)
+    (at 160.02 82.55 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "fdca0823-decd-5a86-8f69-27114b435727")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 82.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1)))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_7_C308")
+    (at 139.7 209.55 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "003e059a-7e93-5d76-a323-892f047464e8")
+    (property "Reference" "C18_C308"
+      (at 139.7 201.93 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100nF"
+      (at 139.7 204.47 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C308"
+      (at 139.7 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+      (at 139.7 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 139.7 209.55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 139.7 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "3eb8d036-4721-5d3d-8235-3cecd2f0edcd"))
+    (pin "2"
+      (uuid "cc14fc47-8199-5f37-a1da-73553cade618"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C308")
+          (unit 1))))
+    (property "MPN" "CL05B104KO5NNNC"
+      (at 139.7 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 139.7 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 139.7 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_20_TP302")
+    (at 245.11 229.87 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "0bd44cf0-563d-5d29-8bd3-f7db8159b9c8")
+    (property "Reference" "C18_TP302"
+      (at 245.11 222.25 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "GND"
+      (at 245.11 224.79 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_TP302"
+      (at 245.11 229.87 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" ""
+      (at 245.11 229.87 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 229.87 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" ""
+      (at 245.11 229.87 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "9a0a693a-987b-566d-9b06-0d7d39779965"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_TP302")
+          (unit 1))))
+    (property "Assembly" "Bare copper feature - no component"
+      (at 245.11 229.87 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_23_U303")
+    (at 245.11 160.02 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "0c183256-b655-574e-bef5-f0fb2d2aa2cc")
+    (property "Reference" "C18_U303"
+      (at 245.11 151.13 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "SN74LVC1G11DBVR"
+      (at 245.11 153.67 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U303"
+      (at 245.11 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g11"
+      (at 245.11 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 160.02 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C22046"
+      (at 245.11 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "5cedcb3b-7597-5b1d-9d38-c7e27918eb5e"))
+    (pin "2"
+      (uuid "c7671e5a-d3b9-582f-b3b2-2fa5debe7ace"))
+    (pin "3"
+      (uuid "d58564a0-f2c8-58b4-8979-a72e2b80fade"))
+    (pin "4"
+      (uuid "987a0739-6c6b-577a-b8b2-9c8b38335e0e"))
+    (pin "5"
+      (uuid "fa56b00c-ad2e-56a4-8a59-6ad9be25b10c"))
+    (pin "6"
+      (uuid "32e0f0c5-a1fd-5b3a-a4de-ae135936e1e5"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_U303")
+          (unit 1))))
+    (property "MPN" "SN74LVC1G11DBVR"
+      (at 245.11 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 245.11 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "SOT-23-6"
+      (at 245.11 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_22_U302")
+    (at 139.7 160.02 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "11a5f2f0-a5e6-5d5b-98b0-2b5edfe94262")
+    (property "Reference" "C18_U302"
+      (at 139.7 151.13 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "SN74LVC1G14DBVR"
+      (at 139.7 153.67 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U302"
+      (at 139.7 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g14"
+      (at 139.7 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 139.7 160.02 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C7835"
+      (at 139.7 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "f07b303e-5df5-57c9-bf54-c38e69fede95"))
+    (pin "2"
+      (uuid "80377bbb-9f11-5ed3-9bcc-c070fef4797a"))
+    (pin "3"
+      (uuid "c257af2c-1958-5150-85a8-d07ab7fb162a"))
+    (pin "4"
+      (uuid "acd54543-3e81-5484-8b90-49bc6e16a5e6"))
+    (pin "5"
+      (uuid "5cce0a7b-c971-5b57-a4f0-e1bad7a11b8d"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_U302")
+          (unit 1))))
+    (property "MPN" "SN74LVC1G14DBVR"
+      (at 139.7 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 139.7 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "SOT-23-5"
+      (at 139.7 160.02 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_6_C307")
+    (at 139.7 190.5 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "18a5380f-fe62-5060-93c7-de6f2febc546")
+    (property "Reference" "C18_C307"
+      (at 139.7 182.88 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100nF"
+      (at 139.7 185.42 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C307"
+      (at 139.7 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+      (at 139.7 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 139.7 190.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 139.7 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "83894463-be99-5a6f-bf4b-bc2931af80a9"))
+    (pin "2"
+      (uuid "aeb3ebc3-e5ed-53b6-b9cf-808c4f73fbb5"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C307")
+          (unit 1))))
+    (property "MPN" "CL05B104KO5NNNC"
+      (at 139.7 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 139.7 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 139.7 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_18_R307")
+    (at 245.11 190.5 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "3d36411f-395f-5fa0-ab5c-efbb6aa86c2e")
+    (property "Reference" "C18_R307"
+      (at 245.11 182.88 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k"
+      (at 245.11 185.42 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R307"
+      (at 245.11 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25741.pdf"
+      (at 245.11 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 190.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 245.11 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "bc9584d0-a386-571b-a4a7-5f4ffa6f8073"))
+    (pin "2"
+      (uuid "69c90b35-efef-579e-8cd0-4d41bede780d"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R307")
+          (unit 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 245.11 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 245.11 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 245.11 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_2_C303")
+    (at 245.11 110.49 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "40c6cf38-7c42-5b63-ace7-897f51948793")
+    (property "Reference" "C18_C303"
+      (at 245.11 102.87 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uF 50V X7R"
+      (at 245.11 105.41 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C303"
+      (at 245.11 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H106K250AC"
+      (at 245.11 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 110.49 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C432929"
+      (at 245.11 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "c253e80a-814a-509a-a050-a4950cfe9ef0"))
+    (pin "2"
+      (uuid "f379cd3c-bc1d-5b52-bce5-2b03b6b26fd9"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C303")
+          (unit 1))))
+    (property "Manufacturer" "TDK"
+      (at 245.11 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "C3225X7R1H106KT000E"
+      (at 245.11 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "1210"
+      (at 245.11 110.49 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_13_R302")
+    (at 49.53 149.86 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "429646f0-e9f1-5cc3-94aa-8d0530585fb6")
+    (property "Reference" "C18_R302"
+      (at 49.53 142.24 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k"
+      (at 49.53 144.78 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R302"
+      (at 49.53 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25741.pdf"
+      (at 49.53 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 149.86 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 49.53 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "d03e8281-2fef-583b-adab-1b6abe6a60a6"))
+    (pin "2"
+      (uuid "fcec3350-0d9f-528d-996d-cb9cffaff0b5"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R302")
+          (unit 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 49.53 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 49.53 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 49.53 149.86 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_15_R304")
+    (at 49.53 190.5 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "5688d58a-b7cb-5a35-b3c8-d1759c1b38f4")
+    (property "Reference" "C18_R304"
+      (at 49.53 182.88 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k"
+      (at 49.53 185.42 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R304"
+      (at 49.53 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25741.pdf"
+      (at 49.53 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 190.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 49.53 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "edfff3b8-a6c7-59a9-b3a5-0a49ad1d3880"))
+    (pin "2"
+      (uuid "8c58cbe3-873f-5112-8b5a-60d23743198c"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R304")
+          (unit 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 49.53 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 49.53 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 49.53 190.5 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_11_PowerFlag0")
+    (at 330.2 30.48 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "5fbf3da2-8cf1-55eb-beb5-e21c7750b12c")
+    (property "Reference" "#C18FLG301"
+      (at 330.2 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Value" "PWR_FLAG"
+      (at 330.2 27.94 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1 1))))
+    (property "Footprint" ""
+      (at 330.2 30.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 330.2 30.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" ""
+      (at 330.2 30.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "4b7e311f-5bb3-4fd2-ba01-2ce526586321"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "#C18FLG301")
+          (unit 1)))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_9_F301")
+    (at 49.53 30.48 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "714df5ff-b62d-5a27-835a-552f24d29b1f")
+    (property "Reference" "C18_F301"
+      (at 49.53 22.86 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "0.75A 63V fast acting"
+      (at 49.53 25.4 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_F301"
+      (at 49.53 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_466_datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f"
+      (at 49.53 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 30.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C187594"
+      (at 49.53 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "6a739b8a-61c7-5bd4-ad15-1c1af46d8bf4"))
+    (pin "2"
+      (uuid "9ef94360-b267-57ed-980c-2c81d8d3925d"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_F301")
+          (unit 1))))
+    (property "Manufacturer" "Littelfuse"
+      (at 49.53 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "0466.750NRHF"
+      (at 49.53 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "1206"
+      (at 49.53 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_3_C304")
+    (at 245.11 129.54 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "744c4ab2-adab-5789-8f54-de1a677a9475")
+    (property "Reference" "C18_C304"
+      (at 245.11 121.92 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uF 50V X7R"
+      (at 245.11 124.46 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C304"
+      (at 245.11 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H106K250AC"
+      (at 245.11 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 129.54 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C432929"
+      (at 245.11 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "477421f1-0b5c-50f6-9994-1b830ef16d33"))
+    (pin "2"
+      (uuid "65b04d1b-b863-5d8a-b1c0-8f78df823491"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C304")
+          (unit 1))))
+    (property "Manufacturer" "TDK"
+      (at 245.11 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "C3225X7R1H106KT000E"
+      (at 245.11 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "1210"
+      (at 245.11 129.54 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_16_R305")
+    (at 245.11 30.48 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "7fed8090-6288-5e7a-8e39-413ba2449e76")
+    (property "Reference" "C18_R305"
+      (at 245.11 22.86 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "4.7k"
+      (at 245.11 25.4 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R305"
+      (at 245.11 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25900.pdf"
+      (at 245.11 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 30.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25900"
+      (at 245.11 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "5fda1dd8-9ec4-5fab-b4d9-7a67ea646f8b"))
+    (pin "2"
+      (uuid "e01b419c-c55f-5a3c-91d7-d294cb46fca0"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R305")
+          (unit 1))))
+    (property "MPN" "0402WGF4701TCE"
+      (at 245.11 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 245.11 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 245.11 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_10_L301")
+    (at 49.53 49.53 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "8a9ccf93-5d70-5424-9127-5e004fb3e547")
+    (property "Reference" "C18_L301"
+      (at 49.53 41.91 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uH 2.8A min-rating"
+      (at 49.53 44.45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_L301"
+      (at 49.53 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/32af2183bdd67e2b3e88428d2f37731f.pdf?productCode=C5298229"
+      (at 49.53 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" "FAUL0530: 10uH +/-20%, DCR <=125mohm; 2.8A conservative Isat/Irms rating, 3.0mm max height"
+      (at 49.53 49.53 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C5298168"
+      (at 49.53 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "262658fb-5a80-5bb4-b1cc-47fbe9365a86"))
+    (pin "2"
+      (uuid "5a2ce44c-de06-5163-9608-b7e59c9182c3"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_L301")
+          (unit 1))))
+    (property "Manufacturer" "cjiang (Changjiang Microelectronics Tech)"
+      (at 49.53 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "FAUL0530-100MT"
+      (at 49.53 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "SMD,5.4x5.2mm"
+      (at 49.53 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_1_C302")
+    (at 245.11 90.17 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "8db281e7-e528-56fa-8697-edbab61a761d")
+    (property "Reference" "C18_C302"
+      (at 245.11 82.55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uF 25V X5R"
+      (at 245.11 85.09 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C302"
+      (at 245.11 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
+      (at 245.11 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 90.17 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C15850"
+      (at 245.11 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "bbce2c77-d16b-5a10-bd24-14a3ec8720de"))
+    (pin "2"
+      (uuid "2266cb66-a19f-5c50-9ff5-a79633b71a9d"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C302")
+          (unit 1))))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 245.11 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "CL21A106KAYNNNE"
+      (at 245.11 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "0805"
+      (at 245.11 90.17 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_19_TP301")
+    (at 245.11 209.55 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "9b4fa26c-fb93-5413-bc61-548551c3da01")
+    (property "Reference" "C18_TP301"
+      (at 245.11 201.93 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "LCD_VAD"
+      (at 245.11 204.47 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_TP301"
+      (at 245.11 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" ""
+      (at 245.11 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 209.55 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" ""
+      (at 245.11 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "fc855c96-ad0e-503d-97b0-2e6e1a097edd"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_TP301")
+          (unit 1))))
+    (property "Assembly" "Bare copper feature - no component"
+      (at 245.11 209.55 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_21_U301")
+    (at 139.7 85.09 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "a04d47dd-ea35-5bc3-83c1-03bd2a67e6cc")
+    (property "Reference" "C18_U301"
+      (at 139.7 63.5 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "LP8556SQX-E08/NOPB"
+      (at 139.7 66.04 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U301"
+      (at 139.7 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.ti.com/lit/gpn/lp8556"
+      (at 139.7 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 139.7 85.09 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C701971"
+      (at 139.7 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "85ee08f9-ce20-5436-900e-0fedb04b963a"))
+    (pin "2"
+      (uuid "ddb2f636-2459-5fae-86ae-75de3d6163f4"))
+    (pin "3"
+      (uuid "1970683e-db93-50d0-bae3-be4314c04f88"))
+    (pin "4"
+      (uuid "6911bc92-44d7-5f77-b635-8f6971a28ed5"))
+    (pin "5"
+      (uuid "24f0bae9-faba-5bfe-a280-349c20a9c3c8"))
+    (pin "6"
+      (uuid "65a8cc33-996f-5808-b40f-033bb32132a0"))
+    (pin "7"
+      (uuid "202fc3cb-4c15-5703-9337-3706ad0acdfd"))
+    (pin "8"
+      (uuid "c355d71c-b204-5cc8-a45c-0ad0000794dc"))
+    (pin "9"
+      (uuid "7193456c-b7f9-51d7-9dc5-cbd4b6cf9d83"))
+    (pin "10"
+      (uuid "894fc38c-a7e5-510c-a2b8-456cf8529806"))
+    (pin "11"
+      (uuid "4326cf31-1826-5701-9a5e-2c7fee806e69"))
+    (pin "12"
+      (uuid "1e1b4000-f390-5c91-a59b-aa19a9214359"))
+    (pin "13"
+      (uuid "eeab51e6-c39c-5889-9769-f423e4938a87"))
+    (pin "14"
+      (uuid "da51cb04-e237-56be-aa55-8ec305714732"))
+    (pin "15"
+      (uuid "4bdedecc-566b-5c40-9f7c-79274defcf82"))
+    (pin "16"
+      (uuid "54f16edc-2929-5f1a-ac98-41878f6c667f"))
+    (pin "17"
+      (uuid "f05b2e2a-970f-5f01-8af0-ab7940df673f"))
+    (pin "18"
+      (uuid "1c9f14f3-d0ac-590b-bfed-00bc2f5165e3"))
+    (pin "19"
+      (uuid "5a9d3be4-de99-58f1-90e6-493aef53d536"))
+    (pin "20"
+      (uuid "f1a47108-ef1d-53ca-8a83-5e838569f6bc"))
+    (pin "21"
+      (uuid "45df5a8d-dbbb-5690-9d14-17e4960be63c"))
+    (pin "22"
+      (uuid "f5f6342c-9fb5-5f55-93d8-655a5b1ce6df"))
+    (pin "23"
+      (uuid "c7d3827c-a2da-5f92-bd58-80fa4940d189"))
+    (pin "25"
+      (uuid "e99276dd-4443-5c47-88ac-70f7c830df35"))
+    (pin "24"
+      (uuid "2038dca3-ab3b-5cd1-aa4a-86af422be2eb"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_U301")
+          (unit 1))))
+    (property "MPN" "LP8556SQX-E08/NOPB"
+      (at 139.7 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 139.7 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "WQFN-24-EP(4x4)"
+      (at 139.7 85.09 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_17_R306")
+    (at 245.11 49.53 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "aa026a4e-512e-517b-8db1-3e4c3a2cdc73")
+    (property "Reference" "C18_R306"
+      (at 245.11 41.91 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "4.7k"
+      (at 245.11 44.45 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R306"
+      (at 245.11 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25900.pdf"
+      (at 245.11 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 49.53 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25900"
+      (at 245.11 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "d7b4ff86-d56e-594a-8aaa-4c515f60258c"))
+    (pin "2"
+      (uuid "b771f0ba-9508-5e0a-a72e-d2af55d3e7d6"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R306")
+          (unit 1))))
+    (property "MPN" "0402WGF4701TCE"
+      (at 245.11 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 245.11 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 245.11 49.53 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_4_C305")
+    (at 49.53 115.57 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "bf614aea-a4f2-53f6-a798-874ead664fc9")
+    (property "Reference" "C18_C305"
+      (at 49.53 107.95 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uF 25V X5R"
+      (at 49.53 110.49 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C305"
+      (at 49.53 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
+      (at 49.53 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 115.57 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C15850"
+      (at 49.53 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "8d2a6896-13d8-50f6-b788-638fc105fbb5"))
+    (pin "2"
+      (uuid "4e797f6a-4ceb-5bd4-b0ae-4890ae691ba0"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C305")
+          (unit 1))))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 49.53 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "CL21A106KAYNNNE"
+      (at 49.53 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "0805"
+      (at 49.53 115.57 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_12_R301")
+    (at 49.53 95.25 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "ccbc30d6-0dde-5428-9d90-d21c89e97ec5")
+    (property "Reference" "C18_R301"
+      (at 49.53 87.63 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "47.5k 1%"
+      (at 49.53 90.17 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R301"
+      (at 49.53 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0402FR-0747K5L"
+      (at 49.53 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 95.25 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C137974"
+      (at 49.53 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "335b0724-b1ad-5356-8b9c-c47526de433b"))
+    (pin "2"
+      (uuid "df350716-7965-544a-a31f-0bf32c8f2a03"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R301")
+          (unit 1))))
+    (property "Manufacturer" "YAGEO"
+      (at 49.53 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "RC0402FR-0747K5L"
+      (at 49.53 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "0402"
+      (at 49.53 95.25 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_8_D301")
+    (at 49.53 69.85 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "cde3e889-d37a-5096-b45a-dff30d88a9cb")
+    (property "Reference" "C18_D301"
+      (at 49.53 62.23 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "RB160M-60"
+      (at 49.53 64.77 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_D301"
+      (at 49.53 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C77343.pdf"
+      (at 49.53 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 69.85 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C77343"
+      (at 49.53 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "7644ea2c-b01e-5836-9a18-7e6d54dba7a8"))
+    (pin "2"
+      (uuid "4dc12ee2-8901-53b1-83ce-ed904410aef4"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_D301")
+          (unit 1))))
+    (property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+      (at 49.53 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "RB160M-60"
+      (at 49.53 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "SOD-123"
+      (at 49.53 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_0_C301")
+    (at 245.11 69.85 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "d3a20da2-443f-5767-b7e2-7a94d5160460")
+    (property "Reference" "C18_C301"
+      (at 245.11 62.23 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uF 25V X5R"
+      (at 245.11 64.77 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C301"
+      (at 245.11 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
+      (at 245.11 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 245.11 69.85 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C15850"
+      (at 245.11 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "56a42ce7-deca-52ff-8776-534d4a16672d"))
+    (pin "2"
+      (uuid "36669348-dc51-5753-a2af-18459a8ccb0a"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C301")
+          (unit 1))))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 245.11 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "MPN" "CL21A106KAYNNNE"
+      (at 245.11 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "AssemblyPackage" "0805"
+      (at 245.11 69.85 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_5_C306")
+    (at 139.7 30.48 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "e0f28d89-7698-50d1-b18f-ab18fcb2694a")
+    (property "Reference" "C18_C306"
+      (at 139.7 22.86 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100nF 10V"
+      (at 139.7 25.4 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C306"
+      (at 139.7 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C1525.pdf"
+      (at 139.7 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 139.7 30.48 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 139.7 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "f72d2949-4e6f-5eda-a6ed-47f3aeff5356"))
+    (pin "2"
+      (uuid "622e47ca-e86f-5d98-a18a-853e326ad595"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_C306")
+          (unit 1))))
+    (property "MPN" "CL05B104KO5NNNC"
+      (at 139.7 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 139.7 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 139.7 30.48 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_backlight_14_R303")
+    (at 49.53 170.18 0)
+    (unit 1)
+    (body_style 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (in_pos_files yes)
+    (dnp no)
+    (uuid "ef3f3e01-0677-5f3f-941b-d8118329dc9b")
+    (property "Reference" "C18_R303"
+      (at 49.53 162.56 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k"
+      (at 49.53 165.1 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R303"
+      (at 49.53 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C25741.pdf"
+      (at 49.53 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Description" ""
+      (at 49.53 170.18 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 49.53 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (pin "1"
+      (uuid "f428c50a-906f-5860-8b9d-b75ca4d085f4"))
+    (pin "2"
+      (uuid "492892e9-713c-5e7d-bd72-9d7848d3bba1"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/83b60b54-be4f-55d9-a3d1-f2e9a464a441"
+          (reference "C18_R303")
+          (unit 1))))
+    (property "MPN" "0402WGF1003TCE"
+      (at 49.53 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 49.53 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "AssemblyPackage" "0402"
+      (at 49.53 170.18 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))))

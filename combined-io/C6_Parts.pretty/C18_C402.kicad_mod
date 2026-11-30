@@ -1,0 +1,148 @@
+(footprint "C18_C402"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "capacitor")
+  (property "Reference" "C18_C402"
+    (at -0.765367 -3.00776 0)
+    (layer "F.Fab")
+    (uuid "807c9fe3-30b0-42dd-891e-9066413abfd0")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "100nF 16V X7R"
+    (at 0 1.16 0)
+    (layer "F.Fab")
+    (uuid "5b73909c-d867-406d-b650-2687dcf41040")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "4d72c878-38ca-49ba-8d29-a2f99c685d0b")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "50d5832e-d353-43bb-a371-6a1d1180b742")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "d40f89b9-9fab-4193-a459-47471472b273")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Manufacturer" "Samsung Electro-Mechanics"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "adbfaa4e-169b-4258-b663-479285bbabdc")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MPN" "CL05B104KO5NNNC"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3429749d-4160-4224-859a-70f2eb8f9e72")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C1525"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "b6ebc441-3211-4664-9e68-a2431db25480")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "0402"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "a0935f23-5261-483b-80a8-eb1d4e535445")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.107836 -0.36)
+    (end 0.107836 -0.36)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "61a03f0c-1af5-4237-970b-7fb5a8a5d79c"))
+  (fp_line
+    (start -0.107836 0.36)
+    (end 0.107836 0.36)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "b7fcf7fe-93fe-45f5-9464-d70438bfdedc"))
+  (fp_rect
+    (start -0.91 -0.46)
+    (end 0.91 0.46)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "b70cc23c-6d7a-42bf-bdbd-8018a045584c"))
+  (fp_rect
+    (start -0.5 -0.25)
+    (end 0.5 0.25)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "06788836-be4f-47f8-92ae-d2826a9b0516"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "a382b237-7228-4f52-99cd-c22f4d2bbaf8")
+    (effects
+      (font
+        (size 0.25 0.25)
+        (thickness 0.04))))
+  (pad "1" smd roundrect
+    (at -0.48 0 0)
+    (size 0.56 0.62)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "aee79eff-32f1-451c-a4b4-a83b4a9bd1e2"))
+  (pad "2" smd roundrect
+    (at 0.48 0 0)
+    (size 0.56 0.62)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "79a3123b-5136-42d1-b332-1b8e46078570"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/vendor-kicad/C_0402_1005Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

@@ -1,0 +1,3140 @@
+(kicad_sch
+  (version 20250114)
+  (generator eeschema)
+  (uuid "ca4633e9-80e2-5ff5-ba2f-0e7fc28fdfed")
+  (title_block
+    (title "Combined I/O C1.8 - Power Control")
+    (date "2026-09-12")
+    (rev "C1.8")
+    (comment 1 "Prototype fabrication and assembly")
+    (comment 2 "Powered and physical commissioning after assembly"))
+  (paper "A3")
+  (lib_symbols
+    (symbol "OriginalSymbols:C18_power_control_0_U201"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U201"
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TPS62821DLCR"
+        (at 0 -7.619999999999999 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "C1_Reviewed:TI_DLC0008B_1.5x2mm"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps62821.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_0_U201_0_1"
+        (rectangle
+          (start -10.16 6.35)
+          (end 10.16 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_0_U201_1_1"
+        (pin input line
+          (at -15.24 3.81 0)
+          (length 5.08)
+          (name "EN"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 1.27 0)
+          (length 5.08)
+          (name "FB"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 -1.27 0)
+          (length 5.08)
+          (name "AGND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin no_connect line
+          (at -15.24 -3.81 0)
+          (length 5.08)
+          (name "NC"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 3.81 180)
+          (length 5.08)
+          (name "PGND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at 15.24 1.27 180)
+          (length 5.08)
+          (name "SW"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at 15.24 -1.27 180)
+          (length 5.08)
+          (name "VIN"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "7"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin open_collector line
+          (at 15.24 -3.81 180)
+          (length 5.08)
+          (name "PG"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "8"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_1_U202"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U202"
+        (at 0 -8.89 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TPS22918DBVR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22918.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_1_U202_0_1"
+        (rectangle
+          (start -10.16 5.08)
+          (end 10.16 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_1_U202_1_1"
+        (pin power_in line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "VIN"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "ON"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "CT"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "QOD"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_out line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "VOUT"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_2_U402"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U402"
+        (at 0 -8.89 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "TPL5010DDCR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpl5010.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_2_U402_0_1"
+        (rectangle
+          (start -10.16 5.08)
+          (end 10.16 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_2_U402_1_1"
+        (pin power_in line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "VDD"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin power_in line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "DELAY/M_RST"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin input line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "DONE"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin output line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "WAKE"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin open_collector line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "RSTn"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_3_L201"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "L201"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "470nH 4.5A"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "C1_Reviewed:TDK_TFM201610ALM"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C501954.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_3_L201_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_3_L201_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_4_C207"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C207"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10uF 25V X5R"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_4_C207_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_4_C207_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_5_C208"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C208"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "22uF 25V X5R"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C45783.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_5_C208_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_5_C208_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_6_C209"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C209"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1nF 50V X7R"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C1523.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_6_C209_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_6_C209_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_7_C210"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C210"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "1nF 50V X7R"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C1523.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_7_C210_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_7_C210_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_8_C402"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C402"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100nF 16V X7R"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_8_C402_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_8_C402_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_9_R203"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R203"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "32.4k 1%"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C4201742.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_9_R203_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_9_R203_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_10_R204"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R204"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "10k 1%"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_10_R204_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_10_R204_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_11_R205"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R205"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100R 1%"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_11_R205_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_11_R205_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_12_R404"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R404"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "2k 1%"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C4109.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_12_R404_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_12_R404_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_13_R405"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R405"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "100k 1%"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_13_R405_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_13_R405_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_14_F302"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "F302"
+        (at 0 -7.62 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Value" "750mA fast"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1 1))))
+      (property "Footprint" "C1_Reviewed:C1_F301_Fuse_1206_3216Metric"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/product-detail/C18759.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1))
+          (hide yes)))
+      (symbol "C18_power_control_14_F302_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "C18_power_control_14_F302_1_1"
+        (pin passive line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "1"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)))))
+        (pin passive line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "2"
+            (effects
+              (font
+                (size 0.9 0.9))))
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)))))))
+    (symbol "OriginalSymbols:C18_power_control_15_PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C18_power_control_15_PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "C18_power_control_15_PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no)))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_0_U201")
+    (at 55.88 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3a7e61dd-e703-5d03-afde-57426fefb3ea")
+    (property "Reference" "C18_U201"
+      (at 55.88 30.48 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "TPS62822DLCR"
+      (at 55.88 33.02 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U201"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps62821.pdf"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "TPS62822DLCR"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C473385"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "571980bf-4e28-5c36-a117-c1c0d49ea316"))
+    (pin "2"
+      (uuid "9df99534-21ba-54d1-bfef-a1e21d16a091"))
+    (pin "3"
+      (uuid "563cce8d-b5f5-5981-b5bb-81553d194d84"))
+    (pin "4"
+      (uuid "669befdf-945c-5b04-86f9-bc85961d63d9"))
+    (pin "5"
+      (uuid "7b916022-5599-5150-b25e-507ec24a8777"))
+    (pin "6"
+      (uuid "2e26e6f8-745f-5897-9164-347e95520eda"))
+    (pin "7"
+      (uuid "a7b3121b-e30b-5823-a19c-54e709271fa8"))
+    (pin "8"
+      (uuid "a5636cf0-9299-5946-ae36-f5d18b0fd08f"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_U201")
+          (unit 1))))
+    (property "AssemblyPackage" "VSON-8(1.5x2)"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Description" "TPS62822 2A DLC8, 3.7A maximum peak limit; panel budget remains 300mA; L201 TFM201610ALM-R47MTAA"
+      (at 55.88 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 40.64 36.83)
+      (xy 35.56 36.83))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ab0199dc-86aa-5472-b690-7c1465db09cb"))
+  (global_label "c18::LCD_5V_FUSED"
+    (shape passive)
+    (at 35.56 36.83 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c19076be-3bc3-575a-8886-65768aadf3ea")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 36.83 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 40.64 39.37)
+      (xy 35.56 39.37))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bdfd1d15-283f-5c24-bc9b-2a352733640b"))
+  (global_label "c18::LCD_BUCK_FB"
+    (shape passive)
+    (at 35.56 39.37 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "009afc76-4b6e-5d14-9cce-7169361be958")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 39.37 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 40.64 41.91)
+      (xy 35.56 41.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c0292b0b-92a6-5c4e-b3fb-6b1f57aaf641"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 35.56 41.91 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9a59da28-dcd0-5467-9b93-99db11f8b674")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 41.91 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (no_connect
+    (at 40.64 44.45)
+    (uuid "f882addb-2aac-521e-a6b6-0eafb105c10b"))
+  (wire
+    (pts
+      (xy 71.12 36.83)
+      (xy 76.2 36.83))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "76f5f11f-113e-527e-a0aa-756ebeff3051"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 76.2 36.83 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "b054cdbc-11e7-5075-946a-16096f0614f3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 36.83 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 71.12 39.37)
+      (xy 76.2 39.37))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4731c18c-da3d-5869-b65e-709e496f812a"))
+  (global_label "c18::LCD_BUCK_SW"
+    (shape passive)
+    (at 76.2 39.37 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "1e0da35d-0a0e-5da5-a5ec-cd7652044684")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 39.37 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 71.12 41.91)
+      (xy 76.2 41.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9c205535-a2ea-54d5-b853-ce32c3e63723"))
+  (global_label "c18::LCD_5V_FUSED"
+    (shape passive)
+    (at 76.2 41.91 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "5b8b1391-5c7e-5a0f-b11f-0ffd0fff4ff5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 41.91 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (no_connect
+    (at 71.12 44.45)
+    (uuid "b035fc6c-35a6-547d-adee-022eaf0e16ad"))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_1_U202")
+    (at 154.94 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "18de9cca-04c9-5765-9bce-e3e6cfdd2a09")
+    (property "Reference" "C18_U202"
+      (at 154.94 31.75 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "TPS22918DBVR"
+      (at 154.94 34.29 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U202"
+      (at 154.94 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22918.pdf"
+      (at 154.94 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 154.94 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "TPS22918DBVR"
+      (at 154.94 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C131941"
+      (at 154.94 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "b4d9a15e-5b78-51ec-ad43-5434cd387350"))
+    (pin "2"
+      (uuid "3de5b206-1e10-5687-b4c5-3e40d1df2021"))
+    (pin "3"
+      (uuid "8d4d19d2-fa1a-5b75-94d0-2368b10e4f61"))
+    (pin "4"
+      (uuid "4c98be51-fc8a-58c7-8efa-464efaffb776"))
+    (pin "5"
+      (uuid "06f51c8e-6a0f-53c1-a4a4-8e8f477adfcc"))
+    (pin "6"
+      (uuid "31607951-dfdd-5be6-afcf-b9fd2a66da71"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_U202")
+          (unit 1))))
+    (property "AssemblyPackage" "SOT-23-6"
+      (at 154.94 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 139.7 38.1)
+      (xy 134.62 38.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c1cce404-fe6e-5fd0-a4d6-c3595df3dc41"))
+  (global_label "c18::LCD_+2V5_RAW"
+    (shape passive)
+    (at 134.62 38.1 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a8db0f04-0249-5461-9a1e-5727c043addc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 38.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 139.7 40.64)
+      (xy 134.62 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fcef8798-fe2e-5638-b209-0f5cc3d6464c"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 134.62 40.64 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "2d02d801-978b-5e09-8b8a-283b323ad88a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 40.64 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 139.7 43.18)
+      (xy 134.62 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a7f8a36b-c599-5e9f-97c8-b28e03eb3ffe"))
+  (global_label "c18::CTRL_P5"
+    (shape passive)
+    (at 134.62 43.18 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c6fa822d-7624-5b3d-b6ec-3f08e38b2075")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 43.18 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 170.18 38.1)
+      (xy 175.26 38.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "62314140-dc69-5397-be66-c271ccc4d268"))
+  (global_label "c18::LCD_PANEL_CT"
+    (shape passive)
+    (at 175.26 38.1 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "5b59b9f8-5ada-5aac-8af2-40b68dcd413b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 175.26 38.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 170.18 40.64)
+      (xy 175.26 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d0e59f62-fb54-5fbc-9f82-1cadee8de030"))
+  (global_label "c18::LCD_PANEL_QOD"
+    (shape passive)
+    (at 175.26 40.64 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "04f6471a-311f-50b9-b450-6789a5b4f115")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 175.26 40.64 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 170.18 43.18)
+      (xy 175.26 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3b6cac9a-43da-552b-bad3-4c7751fe5474"))
+  (global_label "c18::LCD_+2V5"
+    (shape passive)
+    (at 175.26 43.18 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "6bc2316b-fbd9-5579-a1e6-97a9669f51d8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 175.26 43.18 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_2_U402")
+    (at 254.0 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "dd6f0bbd-2c10-5eaf-aa27-0c9b2a8726d1")
+    (property "Reference" "C18_U402"
+      (at 254.0 31.75 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "TPL5010DDCR"
+      (at 254.0 34.29 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_U402"
+      (at 254.0 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpl5010.pdf"
+      (at 254.0 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Texas Instruments"
+      (at 254.0 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "TPL5010DDCR"
+      (at 254.0 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C473912"
+      (at 254.0 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "728cbf84-e6cd-5736-a6eb-c595436e51ba"))
+    (pin "2"
+      (uuid "67174d9a-e829-5bf5-909d-27d1626608cd"))
+    (pin "3"
+      (uuid "cf0445ae-998e-535d-b177-6b8c393fbc2a"))
+    (pin "4"
+      (uuid "6a8488b1-8e7b-52b8-95a2-4301645cfb3e"))
+    (pin "5"
+      (uuid "a66f0af6-7e65-5d68-8584-cf61bf5b10d1"))
+    (pin "6"
+      (uuid "589cb87e-85cd-5b34-bde2-de4337b513ba"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_U402")
+          (unit 1))))
+    (property "AssemblyPackage" "SOT-23-Thin-6"
+      (at 254.0 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 238.76 38.1)
+      (xy 233.68 38.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1699f995-3cd3-5f97-b265-d61498e35d07"))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 233.68 38.1 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "ede83406-ad54-5b7f-99ae-7ec83297906f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 233.68 38.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 238.76 40.64)
+      (xy 233.68 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a373eab5-4370-59ba-bcd0-0cae570751b2"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 233.68 40.64 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "c830400a-98bc-56c7-8cc2-ecbba6888864")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 233.68 40.64 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 238.76 43.18)
+      (xy 233.68 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2ccb7dbd-d74a-5026-a69b-b4a7676f0a0e"))
+  (global_label "c18::CTRL_WD_DELAY"
+    (shape passive)
+    (at 233.68 43.18 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "0c0180f1-3298-5fc9-8cb7-3464abeba6a1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 233.68 43.18 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 269.24 38.1)
+      (xy 274.32 38.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e9737d1b-61b8-54f1-885f-2e954889b1dc"))
+  (global_label "c18::CTRL_P7"
+    (shape passive)
+    (at 274.32 38.1 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "6f2e2299-c8e5-5e78-bb73-59ab2bc23d33")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 38.1 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (no_connect
+    (at 269.24 40.64)
+    (uuid "066f21f5-3c4d-5ab8-beb1-753ab79c9208"))
+  (wire
+    (pts
+      (xy 269.24 43.18)
+      (xy 274.32 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8d891875-631c-510e-8f2b-bcf6fb00cca5"))
+  (global_label "c18::CTRL_RESET_N"
+    (shape passive)
+    (at 274.32 43.18 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "7486cff9-7428-5e72-b29f-3cee7c98512a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 43.18 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_3_L201")
+    (at 353.06 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "06253cb8-9fc8-578d-a27c-61d748f6006e")
+    (property "Reference" "C18_L201"
+      (at 353.06 33.02 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "470nH 4.5A"
+      (at 353.06 35.56 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_L201"
+      (at 353.06 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C501954.html"
+      (at 353.06 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "TDK"
+      (at 353.06 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "TFM201610ALM-R47MTAA"
+      (at 353.06 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C501954"
+      (at 353.06 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "8fccead5-a581-53c1-aaff-936ef4f5e120"))
+    (pin "2"
+      (uuid "2df8b558-74c0-580c-b50f-49e5baa9f966"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_L201")
+          (unit 1))))
+    (property "AssemblyPackage" "0806"
+      (at 353.06 40.64 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 337.82 40.64)
+      (xy 332.74 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1d861f4b-3abc-5d5e-9749-ad6e8e3c7c0f"))
+  (global_label "c18::LCD_BUCK_SW"
+    (shape passive)
+    (at 332.74 40.64 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "47d18ca4-1f77-5766-a5c9-e1bfafd2676f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 332.74 40.64 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 368.3 40.64)
+      (xy 373.38 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a601368e-9d89-5f44-8f83-454e2d63a43d"))
+  (global_label "c18::LCD_+2V5_RAW"
+    (shape passive)
+    (at 373.38 40.64 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "c9e6f7c0-3f2b-51cc-8e89-aad73878b080")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 373.38 40.64 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_4_C207")
+    (at 55.88 93.98 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d3b0ff7f-190e-5c56-bcb7-113d71146877")
+    (property "Reference" "C18_C207"
+      (at 55.88 86.36 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10uF 25V X5R"
+      (at 55.88 88.9 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C207"
+      (at 55.88 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
+      (at 55.88 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 55.88 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "CL21A106KAYNNNE"
+      (at 55.88 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C15850"
+      (at 55.88 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "e80269b8-169d-595f-9448-21b09df6d903"))
+    (pin "2"
+      (uuid "4e1490a6-9e20-5f19-b15c-2afe93185b5e"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_C207")
+          (unit 1))))
+    (property "AssemblyPackage" "0805"
+      (at 55.88 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 40.64 93.98)
+      (xy 35.56 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f2fe3685-f525-5c65-8248-9e3912bad390"))
+  (global_label "c18::LCD_5V_FUSED"
+    (shape passive)
+    (at 35.56 93.98 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "05dcb9fa-fa9a-549a-99d7-935ed5b6d695")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 71.12 93.98)
+      (xy 76.2 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "28242c3e-fe0e-501c-a8e7-409334bdd959"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 76.2 93.98 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "02db4faf-0593-558e-9419-02e572dc8d0a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_5_C208")
+    (at 154.94 93.98 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e8c2c3ed-9e7e-595e-aeec-039f34fb7ba2")
+    (property "Reference" "C18_C208"
+      (at 154.94 86.36 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "22uF 25V X5R"
+      (at 154.94 88.9 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C208"
+      (at 154.94 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C45783.html"
+      (at 154.94 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 154.94 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "CL21A226MAQNNNE"
+      (at 154.94 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C45783"
+      (at 154.94 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "5fa5b9d7-46ef-593d-a28e-1365c851f546"))
+    (pin "2"
+      (uuid "0c0aba50-18f2-5c05-87ed-077106102927"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_C208")
+          (unit 1))))
+    (property "AssemblyPackage" "0805"
+      (at 154.94 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 139.7 93.98)
+      (xy 134.62 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7cbb3774-a98b-5dad-83d8-9979e9f30ce5"))
+  (global_label "c18::LCD_+2V5_RAW"
+    (shape passive)
+    (at 134.62 93.98 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9e475227-6062-56c3-af1d-fe84646c9288")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 170.18 93.98)
+      (xy 175.26 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3878ebca-92bc-5bee-a808-471bc54da4c0"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 175.26 93.98 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "a8ed8765-71bc-5fc7-9238-5eb045b1c10c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 175.26 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_6_C209")
+    (at 254.0 93.98 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "abf969a7-54d9-57f0-93b1-7c44c630323c")
+    (property "Reference" "C18_C209"
+      (at 254.0 86.36 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "1nF 50V X7R"
+      (at 254.0 88.9 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C209"
+      (at 254.0 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C1523.html"
+      (at 254.0 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+      (at 254.0 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "0402B102K500NT"
+      (at 254.0 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C1523"
+      (at 254.0 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "e2dd822f-c4c9-561d-8222-a92e42de6b4f"))
+    (pin "2"
+      (uuid "1a859898-af64-543b-8610-0355e715e863"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_C209")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 254.0 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 238.76 93.98)
+      (xy 233.68 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "001a230f-fd16-5a99-bebc-f9949975c8fd"))
+  (global_label "c18::LCD_PANEL_CT"
+    (shape passive)
+    (at 233.68 93.98 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9fd0c758-ae3c-5103-97ad-5d0230324b49")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 233.68 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 269.24 93.98)
+      (xy 274.32 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e2b75cee-6690-5f4b-bbbe-d9ad8b25a312"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 274.32 93.98 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "12e52bba-2775-5d41-9e93-d305b843d540")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_7_C210")
+    (at 353.06 93.98 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "00fc2afe-d4f4-5c4d-aa20-b6a2fcd7ef80")
+    (property "Reference" "C18_C210"
+      (at 353.06 86.36 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "1nF 50V X7R"
+      (at 353.06 88.9 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C210"
+      (at 353.06 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C1523.html"
+      (at 353.06 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+      (at 353.06 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "0402B102K500NT"
+      (at 353.06 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C1523"
+      (at 353.06 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "add1dc2f-3a64-51bc-80ea-9e1a456a3ee8"))
+    (pin "2"
+      (uuid "e65821eb-d4ce-540c-8ae6-1dea762b0169"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_C210")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 353.06 93.98 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 337.82 93.98)
+      (xy 332.74 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0d5d3032-1b4e-5a64-89d2-8bc66365e795"))
+  (global_label "c18::LCD_+2V5_RAW"
+    (shape passive)
+    (at 332.74 93.98 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "dc8535d8-60af-5969-8028-ff37118cd1ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 332.74 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 368.3 93.98)
+      (xy 373.38 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2b14be01-fd07-5f46-a661-d65879683d01"))
+  (global_label "c18::LCD_BUCK_FB"
+    (shape passive)
+    (at 373.38 93.98 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "e5a0a8dc-8aed-5ebe-b9b9-57f50b4d86a9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 373.38 93.98 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_8_C402")
+    (at 55.88 147.32 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9941acda-6633-5396-a5d3-8dc6e3404d3b")
+    (property "Reference" "C18_C402"
+      (at 55.88 139.7 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100nF 16V X7R"
+      (at 55.88 142.23999999999998 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_C402"
+      (at 55.88 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+      (at 55.88 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 55.88 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "CL05B104KO5NNNC"
+      (at 55.88 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C1525"
+      (at 55.88 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "f442b68b-80cd-5611-8e1c-92a42d9046fd"))
+    (pin "2"
+      (uuid "c43f70ab-114c-54b3-8414-69c4fec21cf4"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_C402")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 55.88 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 40.64 147.32)
+      (xy 35.56 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b9de8ef2-bbdb-5382-bfd5-050e0cf9ada5"))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 35.56 147.32 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "5d98c8e6-8cc1-5476-b1bc-f2fb13a4722f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 71.12 147.32)
+      (xy 76.2 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "81c89a50-015e-56db-bdf9-135fa115db70"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 76.2 147.32 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "fc90a713-d44f-528c-81ad-562c9456168d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_9_R203")
+    (at 154.94 147.32 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "68e76819-06f2-54bd-8a06-bf96d77433b6")
+    (property "Reference" "C18_R203"
+      (at 154.94 139.7 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "33k 0.1%"
+      (at 154.94 142.23999999999998 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R203"
+      (at 154.94 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RT0402BRD0733KL"
+      (at 154.94 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "YAGEO"
+      (at 154.94 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "RT0402BRD0733KL"
+      (at 154.94 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C728559"
+      (at 154.94 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "bee971b0-9c25-52f9-8e11-201737ab1071"))
+    (pin "2"
+      (uuid "de9771d3-4740-5ec1-ba3e-2589a19cbad6"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_R203")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 154.94 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 139.7 147.32)
+      (xy 134.62 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "89e2e2fc-fc11-5cbf-96e3-5bfb08e28b2f"))
+  (global_label "c18::LCD_+2V5_RAW"
+    (shape passive)
+    (at 134.62 147.32 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "7c0c29aa-8bb3-50d6-950d-8a3afbff2604")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 170.18 147.32)
+      (xy 175.26 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e8d3f990-6453-54c2-b998-d086e6c6d89e"))
+  (global_label "c18::LCD_BUCK_FB"
+    (shape passive)
+    (at 175.26 147.32 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "87bbb602-e095-5609-bbda-b2ea0390dcad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 175.26 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_10_R204")
+    (at 254.0 147.32 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b0583b75-2b6d-5818-b259-e040c7cc3bbf")
+    (property "Reference" "C18_R204"
+      (at 254.0 139.7 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "10k 0.1%"
+      (at 254.0 142.23999999999998 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R204"
+      (at 254.0 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RT0402BRD0710KL"
+      (at 254.0 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "YAGEO"
+      (at 254.0 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "RT0402BRD0710KL"
+      (at 254.0 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C190095"
+      (at 254.0 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "a80b8a6c-0730-56a1-98e9-985ed2286df8"))
+    (pin "2"
+      (uuid "3fd9442e-ecbc-5578-8e2b-1150b67a5c21"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_R204")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 254.0 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 238.76 147.32)
+      (xy 233.68 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "da1df16f-7835-5bd7-95c1-323fb78e3ed9"))
+  (global_label "c18::LCD_BUCK_FB"
+    (shape passive)
+    (at 233.68 147.32 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "942b75af-62cf-594b-9d91-3a9b5460b5e6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 233.68 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 269.24 147.32)
+      (xy 274.32 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "13ea667c-6a33-5b9d-87a0-d32e99a25309"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 274.32 147.32 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "1a9deb7c-60bc-5718-a3b8-3711510d2eb7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_11_R205")
+    (at 353.06 147.32 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "18fe7338-e1f1-5f7c-9de0-d334d5c5b89f")
+    (property "Reference" "C18_R205"
+      (at 353.06 139.7 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100R 1%"
+      (at 353.06 142.23999999999998 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R205"
+      (at 353.06 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
+      (at 353.06 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 353.06 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "0402WGF1000TCE"
+      (at 353.06 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C25076"
+      (at 353.06 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "32fd58ff-9ef9-54a9-9de9-ba50295f6838"))
+    (pin "2"
+      (uuid "cd4ea271-9db5-5188-a6e9-70ac2af74b4f"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_R205")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 353.06 147.32 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 337.82 147.32)
+      (xy 332.74 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "79552bee-19a9-59bb-9556-e339086d5995"))
+  (global_label "c18::LCD_+2V5"
+    (shape passive)
+    (at 332.74 147.32 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "56c95c41-9135-5af5-ace3-49d58a357b3b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 332.74 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 368.3 147.32)
+      (xy 373.38 147.32))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "844ada91-07ef-5c22-8aeb-2ce483908e53"))
+  (global_label "c18::LCD_PANEL_QOD"
+    (shape passive)
+    (at 373.38 147.32 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "3ffb785c-778f-5951-8f45-400437420513")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 373.38 147.32 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_12_R404")
+    (at 55.88 200.66000000000003 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3f117441-0b5b-5eda-a690-15bf3416a679")
+    (property "Reference" "C18_R404"
+      (at 55.88 193.04000000000002 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "2k 1%"
+      (at 55.88 195.58 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R404"
+      (at 55.88 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C4109.html"
+      (at 55.88 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 55.88 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "0402WGF2001TCE"
+      (at 55.88 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C4109"
+      (at 55.88 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "d1e9dd84-94a2-5126-9009-149728798346"))
+    (pin "2"
+      (uuid "97d1e61b-0d92-5653-b5c5-2bba6999a9cd"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_R404")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 55.88 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 40.64 200.66)
+      (xy 35.56 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8b52a308-9179-5e16-809d-922132712228"))
+  (global_label "c18::CTRL_WD_DELAY"
+    (shape passive)
+    (at 35.56 200.66 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4f3c885c-3585-5381-802d-6629fea2da00")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 200.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 71.12 200.66)
+      (xy 76.2 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cba88d08-684f-5012-a779-bd69d4fdbdef"))
+  (global_label "IO_GND"
+    (shape passive)
+    (at 76.2 200.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "b1ba8c97-ae7f-5148-942b-c796fc774eb1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 200.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_13_R405")
+    (at 154.94 200.66000000000003 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "22ebc78c-1dfe-5bab-bf51-d48edd09e8de")
+    (property "Reference" "C18_R405"
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "100k 1%"
+      (at 154.94 195.58 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_R405"
+      (at 154.94 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
+      (at 154.94 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+      (at 154.94 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "0402WGF1003TCE"
+      (at 154.94 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C25741"
+      (at 154.94 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "7ea8fa0e-f738-5504-9f16-9b9d2ea7b167"))
+    (pin "2"
+      (uuid "3cbcc381-f2b1-5396-9b11-4205c721c347"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_R405")
+          (unit 1))))
+    (property "AssemblyPackage" "0402"
+      (at 154.94 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 139.7 200.66)
+      (xy 134.62 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a53a6e42-da9e-5d94-acc6-6d740a8b9857"))
+  (global_label "c18::LCD_+3V3"
+    (shape passive)
+    (at 134.62 200.66 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b88f7a9e-f434-5277-8fe4-c3494c906f47")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 200.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 170.18 200.66)
+      (xy 175.26 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4377385d-9d4d-538f-994a-525b75dd85d5"))
+  (global_label "c18::CTRL_RESET_N"
+    (shape passive)
+    (at 175.26 200.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "f60a7f25-deea-5bd3-b0d1-156c2865f174")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 175.26 200.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_14_F302")
+    (at 254.0 200.66000000000003 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "37e2c502-bcc6-5695-a0cb-c1a17bbac500")
+    (property "Reference" "C18_F302"
+      (at 254.0 193.04000000000002 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Value" "750mA fast"
+      (at 254.0 195.58 0)
+      (effects
+        (font
+          (size 0.9 0.9))))
+    (property "Footprint" "C6_Parts:C18_F302"
+      (at 254.0 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C187594.pdf"
+      (at 254.0 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "Manufacturer" "Littelfuse"
+      (at 254.0 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "MPN" "0466.750NRHF"
+      (at 254.0 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (property "LCSC" "C187594"
+      (at 254.0 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes)))
+    (pin "1"
+      (uuid "c67594de-34c4-5422-a363-d23ef61e8920"))
+    (pin "2"
+      (uuid "ec25c2c9-9edc-5e04-9d34-56a2454e6208"))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "C18_F302")
+          (unit 1))))
+    (property "AssemblyPackage" "1206"
+      (at 254.0 200.66000000000003 0)
+      (effects
+        (font
+          (size 0.9 0.9))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 238.76 200.66)
+      (xy 233.68 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f5a59a40-3a8b-50cd-91b6-1dc3775486a1"))
+  (global_label "c18::LCD_+5V"
+    (shape passive)
+    (at 233.68 200.66 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "8213dcd1-0e78-53e6-955a-cda91aa985f2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 233.68 200.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 269.24 200.66)
+      (xy 274.32 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "588ddb4d-61e6-56d4-b4bf-c1e443acf7fb"))
+  (global_label "c18::LCD_5V_FUSED"
+    (shape passive)
+    (at 274.32 200.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "3dacf7a0-f711-5942-991b-f85f47ad4695")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 200.66 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (text "Panel buck: 2.580 V nominal, 300 mA provisional steady-load envelope; 500 mA dummy-load test target; actual panel load and waveforms require bench validation.\nTPL5010 nominal 400 ms interval resets U401 if CTRL_P7 heartbeat stops. Reset defaults all enables low.\nC209 sets panel slew; R205 limits discharge current. U401 address changes to 0x70.\nControlled shutdown timing and emergency watchdog reset are distinct operating cases."
+    (at 25.4 248.92 0)
+    (effects
+      (font
+        (size 1 1))
+      (justify left top))
+    (uuid "2fadd781-9111-5010-95d1-e2ba60d2eacd"))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_15_PWR_FLAG")
+    (at 60.96 233.68 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "67643b9e-7e39-5bca-8027-3bc55d08da80")
+    (property "Reference" "#C18FLG201"
+      (at 60.96000000000001 233.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "PWR_FLAG"
+      (at 60.96000000000001 229.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "#C18FLG201")
+          (unit 1)))))
+  (global_label "c18::LCD_5V_FUSED"
+    (shape passive)
+    (at 60.96 233.68 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "083fc0a9-8da6-541b-8529-82c3b5a4bdb0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 60 232 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes))))
+  (symbol
+    (lib_id "OriginalSymbols:C18_power_control_15_PWR_FLAG")
+    (at 160.02 233.68 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "805c4bed-2554-5ab5-8911-b83085f9b896")
+    (property "Reference" "#C18FLG202"
+      (at 160.01999999999998 233.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "PWR_FLAG"
+      (at 160.01999999999998 229.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (instances
+      (project "C6"
+        (path "/b3e4658a-853e-89d9-40f1-039eea512c73/230d7503-fd49-ae10-2d34-93b8f5f611b5/223cfb81-27e3-565b-9c57-29781b2ae1f2"
+          (reference "#C18FLG202")
+          (unit 1)))))
+  (global_label "c18::LCD_+2V5_RAW"
+    (shape passive)
+    (at 160.02 233.68 180)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "952f0958-d3f2-50f5-afde-7a7760d060ef")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160 232 0)
+      (effects
+        (font
+          (size 1 1))
+        (hide yes)))))

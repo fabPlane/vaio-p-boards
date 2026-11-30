@@ -1,0 +1,128 @@
+(footprint "A74_C48"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "capacitor")
+  (property "Reference" "A74_C48"
+    (at 0 -1.85 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "ce164ca5-537d-40d7-9b0e-30d9f7d9819c")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "47uF 10V"
+    (at 0 1.85 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "ca9812fc-eb13-4141-985b-2f9d6ad3dfb4")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "906fcd80-104d-467e-ae90-a80699bd9a1a")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "144beca4-6977-43ae-a559-0977a5a5a6e1")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "1f742572-3a17-490b-9a80-64b5bea302f5")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.711252 -0.91)
+    (end 0.711252 -0.91)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "082bc082-4d81-4645-a0eb-b001c83a5f5e"))
+  (fp_line
+    (start -0.711252 0.91)
+    (end 0.711252 0.91)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "ec2400be-a8db-4f00-9f4b-73743153b4d8"))
+  (fp_rect
+    (start -2.3 -1.15)
+    (end 2.3 1.15)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "127dcaed-7426-4613-be6b-e46ff7fe9c9e"))
+  (fp_rect
+    (start -1.6 -0.8)
+    (end 1.6 0.8)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "6d0a1063-0298-42e1-8285-0107dc369930"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "f425a3eb-0c28-42e0-a359-5af9c6415ca0")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (pad "1" smd roundrect
+    (at -1.475 0 0)
+    (size 1.15 1.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.217391)
+    (uuid "71b41465-814f-46e8-9644-f4ac2ef65753"))
+  (pad "2" smd roundrect
+    (at 1.475 0 0)
+    (size 1.15 1.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.217391)
+    (uuid "6e2e55de-1495-48b1-ab96-d22804037384"))
+  (embedded_fonts no)
+  (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0)))
+  (property "LCSC" "C96123"
+    (at 350.52 483.87 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab"))
+  (property "MPN" "CL31A476MPHNNNE"
+    (at 350.52 483.87 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab")))

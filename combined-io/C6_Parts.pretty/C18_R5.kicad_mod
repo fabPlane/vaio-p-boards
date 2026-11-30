@@ -1,0 +1,150 @@
+(footprint "C18_R5"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "resistor")
+  (property "Reference" "C18_R5"
+    (at -0.923879 1.682684 0)
+    (layer "F.SilkS")
+    (uuid "64e16937-4c1d-49f2-8da7-d0f1cc850a20")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "2.7k"
+    (at 0 1.43 0)
+    (layer "F.Fab")
+    (uuid "5dcdca2f-3da1-4328-b789-d4595ee1f1e6")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://www.lcsc.com/datasheet/C13167.pdf"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3e52778c-3b55-49d8-9cd7-4b5cb0797420")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "FE1.1s REXT bias — MUST be 1%; place at pin 14 + GND ref"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3cedbe51-b0f8-4891-9c06-c20011014f66")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "d82deae9-1e94-45f8-bc3a-b5bc4ce6af7b")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C13167"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "947b83de-27e9-495b-89fe-5847bcc4354f")
+    (effects
+      (font
+        (size 1 1)
+        (line_spacing 0)
+        (thickness 0.15))))
+  (property "MPN" "0603WAF2701T5E"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "52d5ec48-e3a6-4da6-ba27-869275ef2375")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d267bcd4-976c-4090-9041-c6e9db8d5f9a")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "0603"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "4d23ec52-e8fe-44dc-84da-82b66618bbf9")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.237258 -0.5225)
+    (end 0.237258 -0.5225)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "613fb663-95ea-4eef-8dc4-d39b46fc6fb2"))
+  (fp_line
+    (start -0.237258 0.5225)
+    (end 0.237258 0.5225)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "9829fa11-e300-4880-9ed6-58f6634325cf"))
+  (fp_rect
+    (start 1.48 0.73)
+    (end -1.48 -0.73)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "1d748c14-5ee4-41f4-9277-11174ae803d2"))
+  (fp_rect
+    (start 0.8 0.4125)
+    (end -0.8 -0.4125)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "a2f2b5d7-af42-4b93-a5b3-bf37091b116a"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "fe857a33-4bb1-459b-bccb-942b3174f0a1")
+    (effects
+      (font
+        (size 0.4 0.4)
+        (thickness 0.06))))
+  (pad "1" smd roundrect
+    (at -0.825 0 0)
+    (size 0.8 0.95)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "35cfc2c2-797d-4043-8dd2-8ba3d63cf107"))
+  (pad "2" smd roundrect
+    (at 0.825 0 0)
+    (size 0.8 0.95)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "b3028898-9702-41c4-bf5c-b06162938915"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/kicad/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

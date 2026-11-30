@@ -1,0 +1,64 @@
+(footprint "FIT_P2"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (property "Reference" "FIT_P2"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d6c94f77-fafc-4d7d-9494-a67ca1bf5a48")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Value" "Locator_P2_2x1.8mm_NPTH"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "f02782c2-3b8d-4db2-8c3e-90aad0d2e8b1")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "08fa4391-b342-4ba5-b56d-41ca79b97b4f")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "739878f9-270b-4773-9e5c-de76cb820b0e")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_rect
+    (start -1.25 -1.15)
+    (end 1.25 1.15)
+    (stroke
+      (width 0.05)
+      (type default))
+    (fill no)
+    (layer "B.CrtYd")
+    (uuid "00937f5c-81f1-47ae-860d-bef8b605f470"))
+  (fp_rect
+    (start -1.25 -1.15)
+    (end 1.25 1.15)
+    (stroke
+      (width 0.05)
+      (type default))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "d7b1bb26-05a4-48c3-9737-8c529541ced1"))
+  (pad "" np_thru_hole oval
+    (at 0 0)
+    (size 2 1.8)
+    (drill oval 2 1.8)
+    (layers "*.Cu" "*.Mask")
+    (uuid "9ad61a8e-5805-455c-b5f0-2bebb09620cd"))
+  (embedded_fonts no))

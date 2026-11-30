@@ -1,0 +1,148 @@
+(footprint "C18_R204"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+  (tags "resistor")
+  (property "Reference" "C18_R204"
+    (at -3.695518 -2.700734 0)
+    (layer "F.Fab")
+    (uuid "7b05b918-6c06-46dc-b4aa-5d95c6a251a7")
+    (effects
+      (font
+        (size 0.8 0.8)
+        (thickness 0.12))))
+  (property "Value" "10k 0.1%"
+    (at 0 1.17 0)
+    (layer "F.Fab")
+    (uuid "1c73befe-7cb4-459b-a1a4-a3649a8af583")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RT0402BRD0710KL"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "58b6b283-a257-4f93-abe3-d47a3de221d7")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "0ffe8b47-01f8-446d-8a55-3c9848822307")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "SMD_2terminal_chip_molded"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "b98b422d-bf6a-4c4c-b825-0e60b5adc39e")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Manufacturer" "YAGEO"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "e56b8114-fabf-4be5-9e7a-0af45a6d1d25")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "MPN" "RT0402BRD0710KL"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "cb07efbc-4e35-4960-b9fa-0db80ef28e23")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "LCSC" "C190095"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "e360ca76-a585-469a-9f1c-4e2257c6aaf3")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "AssemblyPackage" "0402"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "6176d1a9-2302-4d07-8490-52d986bbead9")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -0.153641 -0.38)
+    (end 0.153641 -0.38)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "4db43663-f2b3-4397-8917-d099c82f2c4f"))
+  (fp_line
+    (start -0.153641 0.38)
+    (end 0.153641 0.38)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "47a49e82-73a1-464a-a316-6456ec2249d5"))
+  (fp_rect
+    (start 0.93 -0.47)
+    (end -0.93 0.47)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "8a15d16c-b74d-46dc-ab9c-134e882c6502"))
+  (fp_rect
+    (start 0.525 -0.27)
+    (end -0.525 0.27)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "c05539f7-8bd8-4694-8b81-216d8ad9fd1d"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "53e88cab-c550-445d-a5d8-59cdad559c57")
+    (effects
+      (font
+        (size 0.26 0.26)
+        (thickness 0.04))))
+  (pad "1" smd roundrect
+    (at -0.51 0 0)
+    (size 0.54 0.64)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "98985031-28c8-4705-9d8e-df3449aa65c8"))
+  (pad "2" smd roundrect
+    (at 0.51 0 0)
+    (size 0.54 0.64)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.25)
+    (uuid "eb35e857-aca9-4830-b825-607c4bfec11e"))
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/vendor-kicad/R_0402_1005Metric.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

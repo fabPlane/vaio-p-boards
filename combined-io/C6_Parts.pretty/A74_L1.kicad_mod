@@ -1,0 +1,247 @@
+(footprint "A74_L1"
+  (version 20260831)
+  (generator "pcbnew")
+  (generator_version "10.99")
+  (layer "F.Cu")
+  (descr "Inductor, Changjiang, FXL0530, 4.85x5.2x2.8mm, (https://www.lcsc.com/datasheet/lcsc_datasheet_2404260921_cjiang--Changjiang-Microelectronics-Tech-FXL0420-2R2-M_C167206.pdf)")
+  (tags "power shielded cjiang fxl")
+  (property "Reference" "A74_L1"
+    (at 0 -3.55 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "afe8e421-f642-4c62-bd6a-7f9c5fc0f444")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "2.2uH 7A"
+    (at 0 3.55 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "73e57164-eaae-44e1-bfc2-020ed1027f66")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "bdaf7f1c-4778-4e80-b683-d0b370479526")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" "Charger buck-boost inductor, 750 kHz"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "0b29b411-d04b-4e93-a6b2-0116626a2dd7")
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "KiLib_Generator" "inductor/SMD"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "98620579-3b9a-4de2-bd26-ed2f4fec6dfa")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_line
+    (start -2.535 -2.71)
+    (end 2.535 -2.71)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "5c36c963-394e-4926-8232-7de2a698eb8b"))
+  (fp_line
+    (start -2.535 -1.51)
+    (end -2.535 -2.71)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "42f30b31-9cc4-46cd-88f4-597da4b93567"))
+  (fp_line
+    (start -2.535 2.71)
+    (end -2.535 1.51)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "f26d66f6-856b-45b5-ad0e-ea5b41951319"))
+  (fp_line
+    (start 2.535 -2.71)
+    (end 2.535 -1.51)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "a4005b6e-5a67-47ac-acdc-e17b45023ad6"))
+  (fp_line
+    (start 2.535 1.51)
+    (end 2.535 2.71)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "a4f6071f-b7c2-4b22-8ff2-aa0abc85734d"))
+  (fp_line
+    (start 2.535 2.71)
+    (end -2.535 2.71)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (layer "F.SilkS")
+    (uuid "0f40f2d9-36f1-4541-ad7b-90e7afc363ae"))
+  (fp_line
+    (start -3.25 -1.5)
+    (end -2.68 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "0f200a92-ab4f-4ecd-9f6d-193fe940ea7e"))
+  (fp_line
+    (start -3.25 1.5)
+    (end -3.25 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "f0d47078-dc52-4ea6-8d42-74ff6ba3ad3f"))
+  (fp_line
+    (start -2.68 -2.85)
+    (end 2.68 -2.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "513b30e5-83cd-4f4c-93a3-fb76eba336bb"))
+  (fp_line
+    (start -2.68 -1.5)
+    (end -2.68 -2.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "f6f68810-a514-4cc0-a40e-8841b721aa30"))
+  (fp_line
+    (start -2.68 1.5)
+    (end -3.25 1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "066306d8-e846-43cf-aab4-7821e8dd2d62"))
+  (fp_line
+    (start -2.68 2.85)
+    (end -2.68 1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "dc780475-cec8-4aba-9e2c-fb266159f513"))
+  (fp_line
+    (start 2.68 -2.85)
+    (end 2.68 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "d149d3c5-f6f4-4685-b41a-81013e36116a"))
+  (fp_line
+    (start 2.68 -1.5)
+    (end 3.25 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "fd4bb43e-cb34-4c65-86c7-f6eda2eb0dad"))
+  (fp_line
+    (start 2.68 1.5)
+    (end 2.68 2.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "9804c66b-33ab-4051-9d94-49cc2a922f29"))
+  (fp_line
+    (start 2.68 2.85)
+    (end -2.68 2.85)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "f2311e18-8e38-4737-a1ba-6524158c847d"))
+  (fp_line
+    (start 3.25 -1.5)
+    (end 3.25 1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "ad21990f-7437-4d91-8065-cb4824b834cf"))
+  (fp_line
+    (start 3.25 1.5)
+    (end 2.68 1.5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (uuid "4b9c3b8e-5e23-4ff0-ba75-43f1c7c5d839"))
+  (fp_rect
+    (start -2.425 -2.6)
+    (end 2.425 2.6)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "58289586-497a-4604-8233-406540b19f1e"))
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "196583f9-0efb-4c56-a15f-d4dadcf1080c")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" smd roundrect
+    (at -2.05 0 0)
+    (size 1.9 2.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.131579)
+    (uuid "2759eccf-0fe2-452b-b3a2-72fb789f90be"))
+  (pad "2" smd roundrect
+    (at 2.05 0 0)
+    (size 1.9 2.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.131579)
+    (uuid "2d69177e-e981-423c-9654-f3d019132c3b"))
+  (embedded_fonts no)
+  (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FXL0530.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0)))
+  (property "LCSC" "C177247"
+    (at 175.26 417.83 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab"))
+  (property "MPN" "FXL0530-2R2-M"
+    (at 175.26 417.83 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))
+    (layer "F.Fab")))

@@ -1,0 +1,42 @@
+(footprint "MECH_NVME"
+  (version 20261018)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (property "Reference" "MECH_NVME"
+    (at -0.05 0.05 0)
+    (layer "User.1")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "NVME 2230 VISUAL PROXY - DNP"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27))))
+  (attr board_only exclude_from_pos_files exclude_from_bom dnp)
+  (duplicate_pad_numbers_are_jumpers no)
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/B2_MODELS.3dshapes/nvme-2230-mechanical-proxy.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

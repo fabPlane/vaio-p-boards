@@ -1,0 +1,210 @@
+(footprint "H104"
+  (version 20261018)
+  (generator "pcbnew")
+  (locked yes)
+  (layer "F.Cu")
+  (descr "Mounting Hole 2.2mm, M2, DIN965")
+  (tags "mounting hole 2.2mm m2 din965")
+  (property "Reference" "H104"
+    (at 2.45 -0.7 90)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "2.7mm NPTH SUPPORT"
+    (at 3 59.4 360)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Description" "Chassis support/locating hole; no screw or fitted insert"
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Availability" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Check_prices" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "DATA-RATE" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "DATASHEET-URL" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Description_1" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "LED" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "MF" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "MOUNT" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "MP" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "PART-NUMBER" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "POE" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "PORTS" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "Price" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "SnapEDA_Link" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property "USB" ""
+    (at 0 0 360)
+    (unlocked yes)
+    (layer "B.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (property ki_fp_filters "MountingHole*Pad*")
+  (attr board_only exclude_from_pos_files exclude_from_bom dnp)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_text user "${REFERENCE}"
+    (at 3 56.5 360)
+    (layer "B.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))
+      (justify mirror)))
+  (pad "" np_thru_hole circle
+    (at 0 0 360)
+    (size 2.7 2.7)
+    (drill 2.7)
+    (layers "*.Cu" "*.Mask")
+    (pinfunction "1_1")
+    (pintype "input"))
+  (embedded_fonts no))

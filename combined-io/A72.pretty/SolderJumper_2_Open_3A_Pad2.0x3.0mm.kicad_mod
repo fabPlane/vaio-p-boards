@@ -1,0 +1,90 @@
+(footprint "SolderJumper_2_Open_3A_Pad2.0x3.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Normally open 3 A solder jumper; 2.0 x 3.0 mm pads, 0.5 mm gap; bridge with solder to connect")
+	(tags "solder jumper open 3A")
+	(property "Reference" "REF**"
+		(at 0 -2.3 0)
+		(layer "F.SilkS")
+		(uuid "b3553735-bfcb-5171-b304-335988554c48")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SolderJumper_2_Open_3A_Pad2.0x3.0mm"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "94cf87b4-8741-586c-8ada-147d2c6ea504")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2c25f86a-36c0-57fa-b846-ec03b2898707")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95fb440b-6127-5bba-840d-9ba0b623f326")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(fp_rect
+		(start -2.55 -1.8)
+		(end 2.55 1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "182575bb-53df-5512-8710-b0ba8adc8794")
+	)
+	(fp_rect
+		(start -2.75 -2)
+		(end 2.75 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "36df3b05-66e0-5958-9ea5-79f6f3e079ae")
+	)
+	(pad "1" smd rect
+		(at -1.25 0)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "84ecadf2-9cae-50b4-8057-2ffc1fd03219")
+	)
+	(pad "2" smd rect
+		(at 1.25 0)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask")
+		(uuid "03e0105d-bb3f-54a8-9f86-475cfcc0c238")
+	)
+	(embedded_fonts no)
+)
