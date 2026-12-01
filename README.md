@@ -12,6 +12,14 @@ original panel, keyboard, pointing stick and chassis.
 | `rh-port-board/` | Right-hand port board: two external USB-C host sockets on a 12-pin USB 2 link | RH-A21.8 | 81.55 × 19.8 mm | 4 |
 | `battery-test-board/` | Bench battery board: charger, power path and Sony pack interface, used to prove the battery circuit before it was merged into C6 | SV-Test A7.4 | 74 × 92 mm | 4 |
 
+| | |
+| --- | --- |
+| ![CM5 carrier R1N](cm5-carrier/renders/perspective.png) **CM5 carrier** | ![Combined I/O C6](combined-io/renders/perspective.png) **Combined I/O** |
+| ![Right-hand port board RH-A21.8](rh-port-board/renders/perspective.png) **Right-hand port board** | ![Battery test board A7.4](battery-test-board/renders/perspective.png) **Battery test board** |
+
+Each board directory has a `renders/` folder with top, bottom and perspective
+views from KiCad's 3D renderer.
+
 The carrier, combined I/O board and port board are the three boards that go
 in the machine. The battery test board is a bench board; its circuit now lives
 on the combined I/O board.
