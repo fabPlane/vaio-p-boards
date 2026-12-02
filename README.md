@@ -11,7 +11,8 @@ original panel, keyboard, pointing stick and chassis.
 | ![Right-hand port board RH-A21.8](rh-port-board/renders/perspective.png) **Right-hand port board** | ![Battery test board A7.4](battery-test-board/renders/perspective.png) **Battery test board** |
 
 Each board directory has a `renders/` folder with top, bottom and perspective
-views from KiCad's 3D renderer.
+views from KiCad's 3D renderer. The carrier's top and perspective views show it
+with a Compute Module 5 fitted.
 
 | Directory | Board | Revision | Size | Layers |
 | --- | --- | --- | --- | --- |
