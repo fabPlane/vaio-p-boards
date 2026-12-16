@@ -34307,7 +34307,7 @@
 		(layer "F.Cu")
 		(uuid "bd4f2dc6-126e-4d96-bb1c-0a0a7e3f2fa6")
 		(transform
-			(translate 115.5 9.05)
+			(translate 115.5 11.55)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -38265,7 +38265,7 @@
 		(layer "F.Cu")
 		(uuid "d9d03cd0-483b-4781-b656-412e5e93e9f8")
 		(transform
-			(translate 118.5 9.05)
+			(translate 118.5 11.55)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -71640,6 +71640,22 @@
 		(layer "F.Cu")
 		(net "+5V")
 		(uuid "9f4563e1-7b4b-4b9b-9e70-2f81b4e435c6")
+	)
+(segment
+		(start 118.5 9.05)
+		(end 118.5 11.55)
+		(width 0.33)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "6f0c1d5e-2b7a-4c1e-9a53-5d2f8e7b1a01")
+	)
+(segment
+		(start 115.5 9.05)
+		(end 115.5 11.55)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "+3V3_PI")
+		(uuid "b3a9e4c2-7d15-4f86-8c0b-1e6a2f9d4c02")
 	)
 (segment
 		(start 118.5 9.05)
