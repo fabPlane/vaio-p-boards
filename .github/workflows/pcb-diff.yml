@@ -1,0 +1,28 @@
+# Comments before/after drawings on pull requests that change a board.
+# https://github.com/fabPlane/pcb-diff-action
+name: PCB diff
+
+on:
+  pull_request:
+    paths:
+      - "**/*.kicad_pcb"
+      - ".github/workflows/pcb-diff.yml"
+
+concurrency:
+  group: pcb-diff-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write # push drawings to the pcb-diff-assets branch
+  pull-requests: write # keep the report comment up to date
+
+jobs:
+  diff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      # Switch to @v1 once the action's first release is tagged.
+      - uses: fabPlane/pcb-diff-action@main
